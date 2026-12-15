@@ -389,3 +389,48 @@ body[data-design="game"] .card-face[data-category="nomination"] .category-tag { 
   body[data-design="game"] .card-number { min-height:38px; min-width:72px; font-size:12px; }
   body[data-design="game"] .progress-track { height:10px; }
 }
+
+/* Card frame and game HUD: one illustrated frame with a safe content area. */
+body[data-design="game"] .card-stage { padding: 4px 0 6px; align-items: stretch; }
+body[data-design="game"] .card-face {
+  min-width: 0;
+  min-height: min(56dvh, 500px);
+  padding: clamp(24px, 7vw, 36px) clamp(27px, 8vw, 39px) clamp(28px, 7vw, 36px);
+  gap: 10px;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+  overflow: visible;
+}
+body[data-design="game"] .card-face::before { display: none; }
+body[data-design="game"] .card-face::after { inset: 0; background-size: 100% 100%; }
+body[data-design="game"] .card-meta { min-width: 0; min-height: 48px; align-items: center; gap: 8px; }
+body[data-design="game"] .category-tag { max-width: 68%; flex: 0 1 auto; min-width: 135px; min-height: 45px; font-size: 12px; }
+body[data-design="game"] .card-face[data-category="nomination"] .category-tag { min-width: 150px; min-height: 48px; font-size: 13px; }
+body[data-design="game"] .card-number { flex: 0 0 auto; min-width: 70px; min-height: 38px; padding: 0 10px; font-size: 12px; }
+body[data-design="game"] #cardArt { width: 100%; height: clamp(115px, 18dvh, 165px); object-fit: contain; object-position: 80% center; flex: 0 0 auto; }
+body[data-design="game"] .card-title { font-size: clamp(20px, 5.2vw, 25px); line-height: 1.12; }
+body[data-design="game"] .card-question { font-size: clamp(17px, 4.7vw, 20px); line-height: 1.32; }
+body[data-design="game"] .card-title,
+body[data-design="game"] .card-question,
+body[data-design="game"] .card-instruction { overflow-wrap: break-word; }
+body[data-design="game"] .participation-tag { flex: 0 0 auto; max-width: 100%; margin-top: auto; }
+body[data-design="game"] .game-head { gap: 8px; }
+body[data-design="game"] .session-label { min-width: 100px; justify-content: center; }
+body[data-design="game"] .shuffle-button { min-width: 145px; }
+body[data-design="game"] .game-stats { gap: 8px; }
+body[data-design="game"] .game-nav { gap: 8px; }
+body[data-design="game"] #nextCard { width: 100%; max-width: 100%; aspect-ratio: auto; }
+@media (max-width: 360px) {
+  body[data-design="game"] .card-face { padding-inline: 25px; }
+  body[data-design="game"] .category-tag { min-width: 120px; font-size: 11px; }
+  body[data-design="game"] .card-face[data-category="nomination"] .category-tag { min-width: 130px; font-size: 11px; }
+  body[data-design="game"] .game-nav { grid-template-columns: 52px minmax(0, 1fr); }
+  body[data-design="game"] #prevCard { width: 52px; }
+  body[data-design="game"] #nextCard { padding-inline: 24px; font-size: 15px; }
+}
+@media (max-height: 740px) {
+  body[data-design="game"] .card-face { min-height: 420px; padding-top: 24px; padding-bottom: 27px; }
+  body[data-design="game"] #cardArt { height: 118px; }
+}
