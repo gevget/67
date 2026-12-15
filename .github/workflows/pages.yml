@@ -18,14 +18,15 @@ jobs:
       - uses: actions/configure-pages@v5
       - name: Assemble static site
         run: |
-          mkdir -p _site/assets/cards _site/assets/decor _site/assets/textures _site/data _site/scripts _site/styles
+          mkdir -p _site/assets/cards _site/assets/decor _site/assets/textures _site/assets/ui _site/data _site/scripts _site/styles
           cp index.html _site/
           cp -r assets/cards/lite assets/cards/mid assets/cards/hard assets/cards/couple _site/assets/cards/
           cp -r assets/decor/* _site/assets/decor/
           cp -r assets/textures/* _site/assets/textures/
+          cp -r assets/ui/v2 _site/assets/ui/
           cp data/lite.json data/mid.json data/hard.json data/couple.json _site/data/
           cp scripts/app.js _site/scripts/
-          cp styles/app.css styles/tokens.css _site/styles/
+          cp styles/app.css styles/tokens.css styles/game-mode.css _site/styles/
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -39,4 +40,3 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
-
