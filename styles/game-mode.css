@@ -160,7 +160,7 @@ body[data-design="game"] .deck-choice[data-select-deck="mid"] .deck-mode { backg
 body[data-design="game"] .deck-choice[data-select-deck="hard"] .deck-mode { background-position: 0 33.333%; }
 body[data-design="game"] .deck-choice[data-select-deck="couple"] .deck-mode { background-position: 100% 33.333%; }
 body[data-design="game"] #skipCard { font-size: 0; display: flex; align-items: center; justify-content: center; gap: 8px; }
-body[data-design="game"] #skipCard::before { content: '�ய�����'; font: 900 12px/1 var(--font-body); }
+body[data-design="game"] #skipCard::before { content: 'Пропустить'; font: 900 12px/1 var(--font-body); }
 body[data-design="game"] #skipCard::after { content: ''; display: inline-block; width: 26px; height: 26px; background: var(--game-icon-atlas) 100% 100%/300% 300% no-repeat; }
 body[data-design="game"] .back-link { display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 4px 11px; color: var(--game-ink); text-decoration: none; background: var(--game-tag-atlas) 100% 66.667%/200% 400% no-repeat; }
 body[data-design="game"] .back-link::before { content: ''; width: 20px; height: 20px; background: var(--game-utility-atlas) 100% 100%/300% 300% no-repeat; }
@@ -317,7 +317,7 @@ body[data-design="game"] .game-nav .skip-button {
   font-size: 0;
   aspect-ratio: 6 / 1;
 }
-body[data-design="game"] #skipCard::before { display: inline-block; content: '�ய�����'; font-size: 14px; line-height: 1; }
+body[data-design="game"] #skipCard::before { display: inline-block; content: 'Пропустить'; font-size: 14px; line-height: 1; }
 body[data-design="game"] #skipCard::after { width: 30px; height: 30px; }
 body[data-design="game"] .back-link { width: 150px; min-height: 48px; padding: 5px 18px; gap: 9px; aspect-ratio: 3 / 1; }
 body[data-design="game"] .back-link::before { flex: 0 0 24px; width: 24px; height: 24px; }
@@ -361,110 +361,31 @@ body[data-design="game"] .deck-mode { min-width: 75px; min-height: 25px; padding
   body[data-design="game"] .game-nav .skip-button { min-height: 48px; }
 }
 
-/* Layout pass from the annotated mobile review. */
-body[data-design="game"] .game-head {
-  min-height: 54px;
-  margin-top: 2px;
-  padding: 3px 2px 6px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  border-bottom: 1px solid #51476f;
+/* Game HUD and card layout tuned from the annotated mobile review. */
+body[data-design="game"] .game-head { min-height:54px; margin-top:2px; padding:3px 2px 6px; display:flex; align-items:center; justify-content:space-between; gap:12px; border-bottom:1px solid #51476f; }
+body[data-design="game"] .session-label { display:inline-flex; min-height:34px; align-items:center; padding:0 14px; color:#f7f3ff; background:#211e34; border:1px solid #7763ae; border-radius:11px 4px 11px 4px; font-size:11px; letter-spacing:.12em; }
+body[data-design="game"] .shuffle-button { min-height:40px; display:inline-flex; align-items:center; justify-content:center; gap:7px; padding:0 14px; border:1px solid #9e72ff; border-radius:4px 12px 4px 12px; color:#f7f3ff; background:#211e34; box-shadow:0 3px 0 #090812; font:900 11px/1 var(--font-body); letter-spacing:.04em; cursor:pointer; }
+body[data-design="game"] .shuffle-button span { color:#caff4e; font-size:22px; line-height:.8; }
+body[data-design="game"] .shuffle-button:hover { background:#34284f; }
+body[data-design="game"] .progress-row { gap:13px; margin:8px 0 6px; }
+body[data-design="game"] .progress-track { height:12px; border:1px solid #68588f; background:#29233d; }
+body[data-design="game"] .progress-fill { min-width:0; border-radius:999px; background:linear-gradient(90deg,#caff4e 0%,#9e72ff 100%); filter:drop-shadow(0 0 5px #bd75ff); }
+body[data-design="game"] .progress-fill::after { display:none; }
+body[data-design="game"] .progress-row strong { min-width:64px; min-height:34px; display:inline-flex; justify-content:center; align-items:center; color:#caff4e; background:#211e34; border:1px solid #7763ae; border-radius:4px 11px 4px 11px; font-size:12px; }
+body[data-design="game"] .card-stage { padding:4px 0 3px; }
+body[data-design="game"] .card-face { padding:18px 22px 20px; gap:9px; min-height:min(53vh,455px); }
+body[data-design="game"] .card-meta { min-height:50px; gap:14px; }
+body[data-design="game"] .category-tag { min-width:148px; min-height:48px; padding-inline:20px; font-size:13px; }
+body[data-design="game"] .card-number { min-width:82px; min-height:44px; padding:0 12px; display:inline-flex; align-items:center; justify-content:center; color:#f7f3ff; background:#302748; border:1px solid #b69aff; border-radius:4px 13px 4px 13px; font-size:14px; letter-spacing:.08em; filter:drop-shadow(0 3px 0 #0b0912); }
+body[data-design="game"] #cardArt { height:clamp(120px,16vh,138px); margin:-1px 0 0; object-position:right center; }
+body[data-design="game"] .card-title { font-size:clamp(22px,6vw,27px); line-height:1.08; }
+body[data-design="game"] .card-question { font-size:clamp(18px,5vw,21px); line-height:1.28; }
+body[data-design="game"] .participation-tag { margin-top:auto; }
+body[data-design="game"] .card-face[data-category="nomination"] .category-tag { min-width:168px; min-height:52px; font-size:14px; }
+@media (max-height:740px) {
+  body[data-design="game"] .card-face { min-height:0; padding:16px 18px 18px; gap:8px; }
+  body[data-design="game"] #cardArt { height:clamp(128px,20vh,158px); }
+  body[data-design="game"] .category-tag { min-height:40px; min-width:120px; font-size:11px; }
+  body[data-design="game"] .card-number { min-height:38px; min-width:72px; font-size:12px; }
+  body[data-design="game"] .progress-track { height:10px; }
 }
-body[data-design="game"] .session-label {
-  display: inline-flex;
-  min-height: 34px;
-  align-items: center;
-  padding: 0 14px;
-  color: #f7f3ff;
-  background: #211e34;
-  border: 1px solid #7763ae;
-  border-radius: 11px 4px 11px 4px;
-  font-size: 11px;
-  letter-spacing: .12em;
-}
-body[data-design="game"] .shuffle-button {
-  min-height: 40px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 7px;
-  padding: 0 14px;
-  border: 1px solid #9e72ff;
-  border-radius: 4px 12px 4px 12px;
-  color: #f7f3ff;
-  background: #211e34;
-  box-shadow: 0 3px 0 #090812;
-  font: 900 11px/1 var(--font-body);
-  letter-spacing: .04em;
-  cursor: pointer;
-}
-body[data-design="game"] .shuffle-button span { color: #caff4e; font-size: 22px; line-height: .8; }
-body[data-design="game"] .shuffle-button:hover { background: #34284f; }
-body[data-design="game"] .progress-row { gap: 13px; margin: 8px 0 6px; }
-body[data-design="game"] .progress-track { height: 12px; border: 1px solid #68588f; background: #29233d; }
-body[data-design="game"] .progress-fill {
-  min-width: 0;
-  border-radius: 999px;
-  background: linear-gradient(90deg, #caff4e 0%, #9e72ff 100%);
-  filter: drop-shadow(0 0 5px #bd75ff);
-}
-body[data-design="game"] .progress-fill::after { display: none; }
-body[data-design="game"] .progress-row strong {
-  min-width: 64px;
-  min-height: 34px;
-  display: inline-flex;
-  justify-content: center;
-  align-items: center;
-  color: #caff4e;
-  background: #211e34;
-  border: 1px solid #7763ae;
-  border-radius: 4px 11px 4px 11px;
-  font-size: 12px;
-}
-body[data-design="game"] .card-stage { padding: 4px 0 3px; }
-body[data-design="game"] .card-face {
-  padding: 18px 22px 20px;
-  gap: 9px;
-  min-height: min(53vh, 455px);
-}
-body[data-design="game"] .card-meta { min-height: 50px; gap: 14px; }
-body[data-design="game"] .category-tag {
-  min-width: 148px;
-  min-height: 48px;
-  padding-inline: 20px;
-  font-size: 13px;
-}
-body[data-design="game"] .card-number {
-  min-width: 82px;
-  min-height: 44px;
-  padding: 0 12px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  color: #f7f3ff;
-  background: #302748;
-  border: 1px solid #b69aff;
-  border-radius: 4px 13px 4px 13px;
-  font-size: 14px;
-  letter-spacing: .08em;
-  filter: drop-shadow(0 3px 0 #0b0912);
-}
-body[data-design="game"] #cardArt {
-  height: clamp(120px, 16vh, 138px);
-  margin: -1px 0 0;
-  object-position: right center;
-}
-body[data-design="game"] .card-title { font-size: clamp(22px, 6vw, 27px); line-height: 1.08; }
-body[data-design="game"] .card-question { font-size: clamp(18px, 5vw, 21px); line-height: 1.28; }
-body[data-design="game"] .participation-tag { margin-top: auto; }
-body[data-design="game"] .card-face[data-category="nomination"] .category-tag { min-width: 168px; min-height: 52px; font-size: 14px; }
-@media (max-height: 740px) {
-  body[data-design="game"] .card-face { min-height: 0; padding: 16px 18px 18px; gap: 8px; }
-  body[data-design="game"] #cardArt { height: clamp(128px, 20vh, 158px); }
-  body[data-design="game"] .category-tag { min-height: 40px; min-width: 120px; font-size: 11px; }
-  body[data-design="game"] .card-number { min-height: 38px; min-width: 72px; font-size: 12px; }
-  body[data-design="game"] .progress-track { height: 10px; }
-}
-
