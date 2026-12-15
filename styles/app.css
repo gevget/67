@@ -71,7 +71,7 @@
 .deck-choice i { font-style:normal; font-size:18px; font-weight:900; }
 .progress-track { height:14px; padding:2px; border:1.5px solid #080808; border-radius:999px 5px 999px 5px; background:#403b3a url('../assets/textures/grain-dark.png') repeat; box-shadow:2px 3px #000; }
 .progress-fill { position:relative; border:1px solid #171717; border-radius:999px 4px 999px 4px; background:var(--lime) url('../assets/textures/grain-light.png') repeat; background-blend-mode:multiply; transition:width .32s cubic-bezier(.2,.8,.2,1); }
-.progress-fill::after { content:'✦'; position:absolute; right:-6px; top:-7px; color:var(--paper); font-size:15px; text-shadow:1px 2px #171717; }
+.progress-fill::after { content:'?'; position:absolute; right:-6px; top:-7px; color:var(--paper); font-size:15px; text-shadow:1px 2px #171717; }
 .card-meta { gap:8px; }
 .category-tag { width:max-content; max-width:76%; padding:8px 13px; border:0; background-color:#b8a0f5; background-image:url('../assets/decor/paint-labels.png'); background-size:300% 200%; background-repeat:no-repeat; color:#171717; filter:drop-shadow(2px 3px #0006); }
 .card-face[data-category="personal"] .category-tag { background-position:50% 0; }
@@ -84,6 +84,9 @@
 .participation-tag { min-height:42px; display:grid; place-items:center; padding:10px 24px; background:#fff5e1 url('../assets/decor/paint-labels.png') 100% 100%/300% 200% no-repeat; border:0; box-shadow:none; color:#171717; filter:drop-shadow(2px 3px #0005); }
 .game-head { justify-content:center; }
 #game .game-head .back-link,#game .game-head #settingsGame { display:none; }
+.game-head { justify-content:space-between; gap:12px; }
+.shuffle-button { min-height:38px; display:inline-flex; align-items:center; justify-content:center; gap:7px; padding:0 12px; border:1px solid #716d67; border-radius:8px; color:inherit; background:transparent; font:800 11px/1 var(--font-body); cursor:pointer; }
+.shuffle-button span { font-size:20px; line-height:.8; }
 .close-x { display:grid; place-items:center; width:30px; height:30px; color:#fff5e1; font:500 27px/1 var(--font-body); }
 .settings-sheet .icon-button { display:grid; place-items:center; background:#171717; color:#fff5e1; border:1.5px solid #fff5e16b; }
 .primary { min-height:60px; font-size:17px; }
@@ -91,4 +94,5 @@
 .danger-button { min-height:52px; }
 .skip-button { width:max-content; justify-self:center; padding:0 18px; background:#302b29 url('../assets/textures/grain-dark.png') repeat; border:1px solid #777; border-radius:3px 14px 4px 12px; }
 @media(max-height:700px) { .hero { min-height:185px; } .hero-mascot { width:112px; } .deck-choice { min-height:94px; } .deck-art { width:64px; height:64px; } }
+
 
