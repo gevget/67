@@ -1,0 +1,39 @@
+{
+  "kit": "67-game-ui-v2",
+  "version": 1,
+  "mode": "game",
+  "transparent_png": true,
+  "atlases": {
+    "game-icons.png": {
+      "grid": { "columns": 3, "rows": 3, "cell_ratio": "1:1" },
+      "items": ["lite-brain", "mid-scrapbook", "hard-flame", "couple-faces", "answer-single", "answer-all", "answer-duo", "choose", "skip"]
+    },
+    "utility-icons.png": {
+      "grid": { "columns": 3, "rows": 3, "cell_ratio": "1:1" },
+      "items": ["menu", "close", "settings", "home", "trophy", "star", "sparkle", "next", "back"]
+    },
+    "button-skins.png": {
+      "grid": { "columns": 1, "rows": 6, "cell_ratio": "6:1" },
+      "items": ["primary", "secondary", "continue", "danger", "skip", "disabled"],
+      "states": { "hover": "brightness", "pressed": "translate", "disabled": "disabled row" }
+    },
+    "tag-skins.png": {
+      "grid": { "columns": 2, "rows": 4, "cell_ratio": "3:1" },
+      "items": ["lime-swipe", "violet-ribbon", "coral-ticket", "pink-starburst", "cyan-swipe", "cream-paper", "lavender-tab", "layered-pink-lime"]
+    },
+    "progress-skins.png": {
+      "grid": { "columns": 1, "rows": 2, "items": ["track", "fill"] },
+      "render": { "background_size": "100% 560%", "track_position_y": "29%", "fill_position_y": "56%" },
+      "dynamic_fill": "width is set from game cursor; background uses the full texture tile"
+    }
+  },
+  "single_assets": {
+    "card-frame.png": { "ratio": "3:4", "use": "transparent portrait border; live content stays in the center" }
+  },
+  "rules": {
+    "text_baked_into_art": false,
+    "cell_crop": "uniform mathematical grid only",
+    "game_assets_load_from": "https://gevget.github.io/67/assets/ui/v2/",
+    "classic_mode_uses_v2_assets": false
+  }
+}

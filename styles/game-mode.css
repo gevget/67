@@ -1,4 +1,24 @@
 /* Persistent mode selector. The default look stays in app.css; this file is the visual branch for Game mode. */
+:root {
+  --game-icon-atlas: url('https://gevget.github.io/67/assets/ui/v2/game-icons.png');
+  --game-utility-atlas: url('https://gevget.github.io/67/assets/ui/v2/utility-icons.png');
+  --game-button-atlas: url('https://gevget.github.io/67/assets/ui/v2/button-skins.png');
+  --game-tag-atlas: url('https://gevget.github.io/67/assets/ui/v2/tag-skins.png');
+  --game-progress-atlas: url('https://gevget.github.io/67/assets/ui/v2/progress-skins.png');
+  --game-card-frame: url('https://gevget.github.io/67/assets/ui/v2/card-frame.png');
+  --game-ink: #11101b;
+  --game-surface: #211e34;
+  --game-paper: #f7f3ff;
+  --game-violet: #9e72ff;
+  --game-cyan: #63e9ff;
+  --game-lime: #caff4e;
+  --game-coral: #ff786f;
+  --game-pink: #ef65df;
+  --game-icon-size: 30px;
+  --game-button-row: 600%;
+  --game-tag-columns: 200%;
+  --game-tag-rows: 400%;
+}
 .design-toggle {
   width: 100%;
   min-height: 64px;
@@ -40,18 +60,75 @@ body[data-design="game"] .deck-choice { background: #191729; color: #f7f3ff; bor
 body[data-design="game"] .deck-choice small { color: #c1bbd2; }
 body[data-design="game"] .deck-choice.selected { background: color-mix(in srgb,var(--choice-color,var(--lavender)) 28%,#211e34); border: 2px solid var(--choice-color,var(--lavender)); box-shadow: 0 0 18px color-mix(in srgb,var(--choice-color,var(--lavender)) 38%,transparent),inset 0 0 20px #fff1; }
 body[data-design="game"] .deck-mode { background: var(--choice-color,var(--lavender)); color: #11101b; }
-body[data-design="game"] .primary { background: linear-gradient(110deg,#caff4e,#8fffc4 72%,#63e9ff); color: #10101a; border-color: #0a0910; box-shadow: 0 4px 0 #08070c,0 0 20px #a8ff7330; }
-body[data-design="game"] .secondary { border-color: #7363a0; background: #211e34; color: #f7f3ff; }
+body[data-design="game"] .primary,
+body[data-design="game"] .secondary,
+body[data-design="game"] .danger-button,
+body[data-design="game"] .skip-button {
+  border: 0;
+  background-color: transparent;
+  background-image: var(--game-button-atlas);
+  background-repeat: no-repeat;
+  background-size: 100% var(--game-button-row);
+  filter: drop-shadow(0 4px 0 #08070c);
+}
+body[data-design="game"] .primary { background-position: 0 0; color: var(--game-ink); }
+body[data-design="game"] .secondary { background-position: 0 20%; color: var(--game-paper); }
+body[data-design="game"] .danger-button { background-position: 0 60%; color: var(--game-ink); }
+body[data-design="game"] .skip-button { background-position: 0 80%; color: var(--game-paper); }
+body[data-design="game"] button:hover:not(:disabled) { filter: brightness(1.12) drop-shadow(0 5px 0 #08070c); }
+body[data-design="game"] button:active:not(:disabled) { transform: translateY(2px) scale(.99); }
+body[data-design="game"] button:disabled { background-position: 0 100%; filter: grayscale(.75) opacity(.68); }
+body[data-design="game"] .primary span,
+body[data-design="game"] #prevCard,
+body[data-design="game"] .deck-choice i,
+body[data-design="game"] #settingsOpen { font-size: 0; }
+body[data-design="game"] .primary span { display: inline-block; width: var(--game-icon-size); height: var(--game-icon-size); background-image: var(--game-utility-atlas); background-size: 300% 300%; background-position: 50% 100%; background-repeat: no-repeat; }
+body[data-design="game"] #nextCard[data-action="back"] span { background-position: 100% 100%; }
+body[data-design="game"] #nextCard[data-action="finish"] span { background-position: 100% 50%; }
+body[data-design="game"] #prevCard { position: relative; background: transparent; border: 1px solid #7363a0; }
+body[data-design="game"] #prevCard::before { content: ''; width: var(--game-icon-size); height: var(--game-icon-size); background: var(--game-utility-atlas) 100% 100%/300% 300% no-repeat; }
+body[data-design="game"] #settingsOpen { background: var(--game-utility-atlas) 0 0/300% 300% no-repeat; }
+body[data-design="game"] #settingsClose .close-x { color: transparent; font-size: 0; background: var(--game-utility-atlas) 50% 0/300% 300% no-repeat; }
+body[data-design="game"] .deck-choice i { width: var(--game-icon-size); height: var(--game-icon-size); background-image: var(--game-utility-atlas); background-size: 300% 300%; background-repeat: no-repeat; }
+body[data-design="game"] .deck-choice[aria-pressed="true"] i { background-position: 100% 50%; }
+body[data-design="game"] .deck-choice[aria-pressed="false"] i { background-position: 50% 100%; }
 body[data-design="game"] .text-button { color: #d8d1ec; }
-body[data-design="game"] .progress-track { height: 15px; border: 1px solid #65548c; border-radius: 999px; background: #211e34; box-shadow: inset 0 2px 6px #06050c; }
-body[data-design="game"] .progress-fill { border: 0; border-radius: inherit; background: linear-gradient(90deg,#9e72ff,#ef65df 48%,#63e9ff); box-shadow: 0 0 12px #bd75ff; }
-body[data-design="game"] .progress-fill:after { content: '✦'; top: -8px; color: #f7f3ff; text-shadow: 0 0 10px #63e9ff; }
+body[data-design="game"] .progress-track { height: 16px; border: 0; border-radius: 999px; background: var(--game-progress-atlas) 0 29%/100% 560% no-repeat; box-shadow: none; }
+body[data-design="game"] .progress-fill { border: 0; border-radius: inherit; background: var(--game-progress-atlas) 0 56%/100% 560% no-repeat; filter: drop-shadow(0 0 5px #bd75ff); }
+body[data-design="game"] .progress-fill:after { content: ''; width: 20px; height: 20px; top: -4px; background: var(--game-utility-atlas) 0 100%/300% 300% no-repeat; }
 body[data-design="game"] .card-face { --card-color: #211e34; color: #f7f3ff; border: 1px solid #816ac0; border-radius: 22px 10px 22px 10px; box-shadow: 0 0 0 3px #100f19,0 0 25px #8e6dff36; }
 body[data-design="game"] .card-face:before { background-image: url('../assets/textures/halftone-dark.svg'); opacity: .25; }
 body[data-design="game"] .card-number { color: #c2b9db; }
-body[data-design="game"] .category-tag { border: 1px solid #ffffff44; border-radius: 6px 12px 6px 12px; box-shadow: 0 2px 12px #0005; }
-body[data-design="game"] .participation-tag { border: 1px solid #8d7ab8; border-radius: 10px; background: #171528; color: #f7f3ff; box-shadow: inset 0 0 16px #9e72ff15; }
-body[data-design="game"] .skip-button { color: #d7caff; border-color: #665687; background-color: #211e34; }
+body[data-design="game"] .card-face:after { content: ''; position: absolute; inset: 0; z-index: 1; background: var(--game-card-frame) center/100% 100% no-repeat; pointer-events: none; }
+body[data-design="game"] .card-face > * { position: relative; z-index: 2; }
+body[data-design="game"] .category-tag,
+body[data-design="game"] .participation-tag { border: 0; border-radius: 0; color: var(--game-ink); background-image: var(--game-tag-atlas); background-size: var(--game-tag-columns) var(--game-tag-rows); background-repeat: no-repeat; filter: none; }
+body[data-design="game"] .card-face[data-category="story"] .category-tag { background-position: 0 0; }
+body[data-design="game"] .card-face[data-category="dilemma"] .category-tag { background-position: 100% 0; }
+body[data-design="game"] .card-face[data-category="personal"] .category-tag { background-position: 0 33.333%; }
+body[data-design="game"] .card-face[data-category="nomination"] .category-tag { background-position: 100% 33.333%; }
+body[data-design="game"] .card-face[data-category="roast"] .category-tag { background-position: 0 66.667%; }
+body[data-design="game"] .card-face[data-category="task"] .category-tag { background-position: 100% 66.667%; }
+body[data-design="game"] .card-face[data-category="all"] .category-tag,
+body[data-design="game"] .card-face[data-category="future"] .category-tag { background-position: 0 100%; }
+body[data-design="game"] .card-face[data-type="single"] .participation-tag { background-position: 100% 66.667%; }
+body[data-design="game"] .card-face[data-type="all"] .participation-tag { background-position: 0 0; }
+body[data-design="game"] .card-face[data-type="duo"] .participation-tag { background-position: 100% 100%; }
+body[data-design="game"] .card-face[data-type="vote"] .participation-tag { background-position: 0 33.333%; }
+body[data-design="game"] .card-face[data-type="choose"] .participation-tag { background-position: 100% 0; }
+body[data-design="game"] .deck-art { background-image: var(--game-icon-atlas); background-size: 300% 300%; background-repeat: no-repeat; }
+body[data-design="game"] .deck-choice[data-select-deck="lite"] .deck-art { background-position: 0 0; }
+body[data-design="game"] .deck-choice[data-select-deck="mid"] .deck-art { background-position: 50% 0; }
+body[data-design="game"] .deck-choice[data-select-deck="hard"] .deck-art { background-position: 100% 0; }
+body[data-design="game"] .deck-choice[data-select-deck="couple"] .deck-art { background-position: 0 50%; }
+body[data-design="game"] .deck-mode { padding: 5px 9px; color: var(--game-ink); background-image: var(--game-tag-atlas); background-size: var(--game-tag-columns) var(--game-tag-rows); }
+body[data-design="game"] .deck-choice[data-select-deck="lite"] .deck-mode { background-position: 0 0; }
+body[data-design="game"] .deck-choice[data-select-deck="mid"] .deck-mode { background-position: 100% 0; }
+body[data-design="game"] .deck-choice[data-select-deck="hard"] .deck-mode { background-position: 0 33.333%; }
+body[data-design="game"] .deck-choice[data-select-deck="couple"] .deck-mode { background-position: 100% 33.333%; }
+body[data-design="game"] #skipCard { font-size: 0; display: flex; align-items: center; justify-content: center; gap: 8px; }
+body[data-design="game"] #skipCard::before { content: 'Пропустить'; font: 900 12px/1 var(--font-body); }
+body[data-design="game"] #skipCard::after { content: ''; display: inline-block; width: 26px; height: 26px; background: var(--game-icon-atlas) 100% 100%/300% 300% no-repeat; }
 body[data-design="game"] .rules-content li b { color: #caff4e; }
 body[data-design="game"] .end-stats { border-color: #51476f; color: #63e9ff; }
 body[data-design="game"] .settings-sheet { background-color: #211e34; background-image: url('../assets/textures/grain-dark.png'); color: #f7f3ff; border-color: #7763ae; }
