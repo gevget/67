@@ -48,3 +48,47 @@
 .deck-choice[data-select-deck="couple"] .deck-index { color:#a51b72; }
 .deck-choice i { font-style:normal; font-size:17px; font-weight:900; text-align:center; }
 #deckChoices { display:grid; }
+/* Four tactile, illustrated deck tiles and reusable sticker surfaces */
+.hero { min-height:clamp(210px,29dvh,270px); padding-top:16px; }
+.hero h1 { margin-top:10px; font-size:clamp(42px,11vw,56px); }
+.hero-copy { margin-top:8px; }
+.hero-mascot { width:clamp(118px,35vw,158px); right:-8px; bottom:0; }
+.deck-panel { padding:14px; }
+#deckChoices { display:grid; gap:9px; }
+.deck-choice { position:relative; isolation:isolate; display:grid; grid-template-columns:78px minmax(0,1fr) 24px; gap:11px; align-items:center; min-height:112px; padding:9px 12px; overflow:hidden; background:#fffaf0; border:2px solid #171717; border-radius:17px 7px 15px 8px; box-shadow:3px 4px #171717; transition:transform .18s ease,background .18s ease; }
+.deck-choice:hover { transform:translateY(-2px) rotate(-.35deg); }
+.deck-choice.selected { background:var(--choice-color,var(--lavender)); transform:rotate(-.4deg); box-shadow:4px 5px #171717; }
+.deck-art { width:76px; height:76px; display:block; background-image:url('../assets/decor/deck-picker.png'); background-repeat:no-repeat; background-size:200% 200%; filter:drop-shadow(2px 3px #171717); }
+.deck-choice[data-select-deck="lite"] .deck-art { background-position:0 0; }
+.deck-choice[data-select-deck="mid"] .deck-art { background-position:100% 0; }
+.deck-choice[data-select-deck="hard"] .deck-art { background-position:0 100%; }
+.deck-choice[data-select-deck="couple"] .deck-art { background-position:100% 100%; }
+.deck-copy { min-width:0; display:grid; justify-items:start; gap:4px; }
+.deck-mode { display:inline-block; padding:3px 6px; background:#171717; color:var(--choice-color,#fff5e1); font:900 9px/1 var(--font-body); font-style:normal; letter-spacing:.12em; }
+.deck-choice b { font:400 16px/1.1 var(--font-display); }
+.deck-choice small { font-size:10px; line-height:1.2; }
+.deck-index { display:none; }
+.deck-choice i { font-style:normal; font-size:18px; font-weight:900; }
+.progress-track { height:14px; padding:2px; border:1.5px solid #080808; border-radius:999px 5px 999px 5px; background:#403b3a url('../assets/textures/grain-dark.png') repeat; box-shadow:2px 3px #000; }
+.progress-fill { position:relative; border:1px solid #171717; border-radius:999px 4px 999px 4px; background:var(--lime) url('../assets/textures/grain-light.png') repeat; background-blend-mode:multiply; transition:width .32s cubic-bezier(.2,.8,.2,1); }
+.progress-fill::after { content:'✦'; position:absolute; right:-6px; top:-7px; color:var(--paper); font-size:15px; text-shadow:1px 2px #171717; }
+.card-meta { gap:8px; }
+.category-tag { width:max-content; max-width:76%; padding:8px 13px; border:0; background-color:#b8a0f5; background-image:url('../assets/decor/paint-labels.png'); background-size:300% 200%; background-repeat:no-repeat; color:#171717; filter:drop-shadow(2px 3px #0006); }
+.card-face[data-category="personal"] .category-tag { background-position:50% 0; }
+.card-face[data-category="story"] .category-tag { background-position:0 0; }
+.card-face[data-category="dilemma"] .category-tag { background-position:50% 100%; }
+.card-face[data-category="nomination"] .category-tag { background-position:0 100%; }
+.card-face[data-category="roast"] .category-tag { background-position:100% 0; }
+.card-face[data-category="task"] .category-tag { background-position:50% 100%; }
+.card-face[data-category="all"] .category-tag,.card-face[data-category="future"] .category-tag { background-position:100% 100%; }
+.participation-tag { min-height:42px; display:grid; place-items:center; padding:10px 24px; background:#fff5e1 url('../assets/decor/paint-labels.png') 100% 100%/300% 200% no-repeat; border:0; box-shadow:none; color:#171717; filter:drop-shadow(2px 3px #0005); }
+.game-head { justify-content:center; }
+#game .game-head .back-link,#game .game-head #settingsGame { display:none; }
+.close-x { display:grid; place-items:center; width:30px; height:30px; color:#fff5e1; font:500 27px/1 var(--font-body); }
+.settings-sheet .icon-button { display:grid; place-items:center; background:#171717; color:#fff5e1; border:1.5px solid #fff5e16b; }
+.primary { min-height:60px; font-size:17px; }
+.secondary { min-height:52px; }
+.danger-button { min-height:52px; }
+.skip-button { width:max-content; justify-self:center; padding:0 18px; background:#302b29 url('../assets/textures/grain-dark.png') repeat; border:1px solid #777; border-radius:3px 14px 4px 12px; }
+@media(max-height:700px) { .hero { min-height:185px; } .hero-mascot { width:112px; } .deck-choice { min-height:94px; } .deck-art { width:64px; height:64px; } }
+
