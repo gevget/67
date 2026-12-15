@@ -58,7 +58,7 @@
 .deck-choice { position:relative; isolation:isolate; display:grid; grid-template-columns:78px minmax(0,1fr) 24px; gap:11px; align-items:center; min-height:112px; padding:9px 12px; overflow:hidden; background:#fffaf0; border:2px solid #171717; border-radius:17px 7px 15px 8px; box-shadow:3px 4px #171717; transition:transform .18s ease,background .18s ease; }
 .deck-choice:hover { transform:translateY(-2px) rotate(-.35deg); }
 .deck-choice.selected { background:var(--choice-color,var(--lavender)); transform:rotate(-.4deg); box-shadow:4px 5px #171717; }
-.deck-art { width:76px; height:76px; display:block; background-image:url('../assets/decor/deck-picker.png'); background-repeat:no-repeat; background-size:200% 200%; filter:drop-shadow(2px 3px #171717); }
+.deck-art { width:76px; height:76px; display:block; filter:drop-shadow(2px 3px #171717); }
 .deck-choice[data-select-deck="lite"] .deck-art { background-position:0 0; }
 .deck-choice[data-select-deck="mid"] .deck-art { background-position:100% 0; }
 .deck-choice[data-select-deck="hard"] .deck-art { background-position:0 100%; }
