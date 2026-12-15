@@ -86,7 +86,7 @@ body[data-design="game"] .primary span { display: inline-block; width: var(--gam
 body[data-design="game"] #nextCard[data-action="back"] span { background-position: 100% 100%; }
 body[data-design="game"] #nextCard[data-action="finish"] span { background-position: 100% 50%; }
 body[data-design="game"] #prevCard { position: relative; background: transparent; border: 1px solid #7363a0; }
-body[data-design="game"] #prevCard::before { content: ''; width: var(--game-icon-size); height: var(--game-icon-size); background: var(--game-utility-atlas) 100% 100%/300% 300% no-repeat; }
+body[data-design="game"] #prevCard::before { display: block; content: ''; width: var(--game-icon-size); height: var(--game-icon-size); background: var(--game-utility-atlas) 100% 100%/300% 300% no-repeat; }
 body[data-design="game"] #settingsOpen { background: var(--game-utility-atlas) 0 0/300% 300% no-repeat; }
 body[data-design="game"] #settingsClose .close-x { color: transparent; font-size: 0; background: var(--game-utility-atlas) 50% 0/300% 300% no-repeat; }
 body[data-design="game"] .deck-choice i { width: var(--game-icon-size); height: var(--game-icon-size); background-image: var(--game-utility-atlas); background-size: 300% 300%; background-repeat: no-repeat; }
@@ -116,6 +116,7 @@ body[data-design="game"] .card-face[data-type="all"] .participation-tag { backgr
 body[data-design="game"] .card-face[data-type="duo"] .participation-tag { background-position: 100% 100%; }
 body[data-design="game"] .card-face[data-type="vote"] .participation-tag { background-position: 0 33.333%; }
 body[data-design="game"] .card-face[data-type="choose"] .participation-tag { background-position: 100% 0; }
+body[data-design="game"] .card-face[data-type="neighbor"] .participation-tag { background-position: 0 66.667%; }
 body[data-design="game"] .deck-art { background-image: var(--game-icon-atlas); background-size: 300% 300%; background-repeat: no-repeat; }
 body[data-design="game"] .deck-choice[data-select-deck="lite"] .deck-art { background-position: 0 0; }
 body[data-design="game"] .deck-choice[data-select-deck="mid"] .deck-art { background-position: 50% 0; }
