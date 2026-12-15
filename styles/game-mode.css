@@ -1,0 +1,78 @@
+/* Persistent mode selector. The default look stays in app.css; this file is the visual branch for Game mode. */
+.design-toggle {
+  width: 100%;
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 0;
+  border: 0;
+  border-top: 1px solid #ccc2b2;
+  background: transparent;
+  color: #171717;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+}
+.design-toggle-copy { display: grid; gap: 4px; }
+.design-toggle-copy small { color: #70695f; font-size: 9px; font-weight: 900; letter-spacing: .14em; }
+.design-toggle-copy strong { font-size: 15px; font-weight: 900; }
+.design-switch-track { width: 50px; height: 28px; flex: 0 0 50px; padding: 3px; border: 1.5px solid #171717; border-radius: 999px; background: #d7d0c3; transition: background .2s ease; }
+.design-switch-track i { display: block; width: 20px; height: 20px; border-radius: 50%; background: #171717; transition: transform .2s cubic-bezier(.2,.8,.2,1); }
+.design-toggle[aria-pressed="true"] .design-switch-track { background: #b8a0f5; }
+.design-toggle[aria-pressed="true"] .design-switch-track i { transform: translateX(21px); }
+.design-description { margin: -4px 0 10px; color: #777064; font-size: 11px; }
+
+/* V2: arcade cabinet, high contrast and electric deck colors. */
+body[data-design="game"] { background: #11101b; color: #f7f3ff; }
+body[data-design="game"] .app { background: #141322; box-shadow: 0 0 48px #05040d; }
+body[data-design="game"] .app:before { background-image: url('../assets/textures/halftone-dark.svg'); opacity: .25; }
+body[data-design="game"] .topbar { border-color: #51476f; }
+body[data-design="game"] .edition,
+body[data-design="game"] .session-label,
+body[data-design="game"] .game-stats { color: #b9b2ce; }
+body[data-design="game"] .hero:after { content: ''; position: absolute; width: 230px; height: 230px; right: -85px; top: 24px; border: 1px solid #8e6dff55; border-radius: 50%; box-shadow: 0 0 0 20px #8e6dff0c,0 0 0 42px #8e6dff09; pointer-events: none; }
+body[data-design="game"] .hero-stamp { border-color: #63e9ff; color: #63e9ff; background: #25213b; box-shadow: 3px 4px 0 #07060c; }
+body[data-design="game"] .deck-panel { background: #211e34; color: #f7f3ff; border-color: #7763ae; border-radius: 16px; box-shadow: 0 0 0 3px #100f19,0 0 24px #8e6dff30; }
+body[data-design="game"] .panel-kicker { color: #b9b2ce; }
+body[data-design="game"] .deck-choice { background: #191729; color: #f7f3ff; border: 1px solid #51476f; border-radius: 13px; box-shadow: inset 0 0 18px #09081270; }
+body[data-design="game"] .deck-choice small { color: #c1bbd2; }
+body[data-design="game"] .deck-choice.selected { background: color-mix(in srgb,var(--choice-color,var(--lavender)) 28%,#211e34); border: 2px solid var(--choice-color,var(--lavender)); box-shadow: 0 0 18px color-mix(in srgb,var(--choice-color,var(--lavender)) 38%,transparent),inset 0 0 20px #fff1; }
+body[data-design="game"] .deck-mode { color: #11101b; }
+body[data-design="game"] .primary { background: linear-gradient(110deg,#caff4e,#8fffc4 72%,#63e9ff); color: #10101a; border-color: #0a0910; box-shadow: 0 4px 0 #08070c,0 0 20px #a8ff7330; }
+body[data-design="game"] .secondary { border-color: #7363a0; background: #211e34; color: #f7f3ff; }
+body[data-design="game"] .text-button { color: #d8d1ec; }
+body[data-design="game"] .progress-track { height: 15px; border: 1px solid #65548c; border-radius: 999px; background: #211e34; box-shadow: inset 0 2px 6px #06050c; }
+body[data-design="game"] .progress-fill { border: 0; border-radius: inherit; background: linear-gradient(90deg,#9e72ff,#ef65df 48%,#63e9ff); box-shadow: 0 0 12px #bd75ff; }
+body[data-design="game"] .progress-fill:after { content: '✦'; top: -8px; color: #f7f3ff; text-shadow: 0 0 10px #63e9ff; }
+body[data-design="game"] .card-face { --card-color: #211e34; color: #f7f3ff; border: 1px solid #816ac0; border-radius: 22px 10px 22px 10px; box-shadow: 0 0 0 3px #100f19,0 0 25px #8e6dff36; }
+body[data-design="game"] .card-face:before { background-image: url('../assets/textures/halftone-dark.svg'); opacity: .25; }
+body[data-design="game"] .card-number { color: #c2b9db; }
+body[data-design="game"] .category-tag { border: 1px solid #ffffff44; border-radius: 6px 12px 6px 12px; box-shadow: 0 2px 12px #0005; }
+body[data-design="game"] .participation-tag { border: 1px solid #8d7ab8; border-radius: 10px; background: #171528; color: #f7f3ff; box-shadow: inset 0 0 16px #9e72ff15; }
+body[data-design="game"] .skip-button { color: #d7caff; border-color: #665687; background-color: #211e34; }
+body[data-design="game"] .rules-content li b { color: #caff4e; }
+body[data-design="game"] .end-stats { border-color: #51476f; color: #63e9ff; }
+body[data-design="game"] .settings-sheet { background-color: #211e34; background-image: url('../assets/textures/grain-dark.png'); color: #f7f3ff; border-color: #7763ae; }
+body[data-design="game"] .sheet-top .icon-button { background: #11101b; color: #fff; }
+body[data-design="game"] .sheet-link,
+body[data-design="game"] .motion-control,
+body[data-design="game"] .design-toggle { color: #f7f3ff; border-color: #51476f; }
+body[data-design="game"] .sheet-note,
+body[data-design="game"] .design-description,
+body[data-design="game"] .design-toggle-copy small { color: #b9b2ce; }
+body[data-design="game"] .design-switch-track { border-color: #8270ad; background: #3a3157; }
+body[data-design="game"] .design-switch-track i { background: #f7f3ff; }
+body[data-design="game"] .design-toggle[aria-pressed="true"] .design-switch-track { background: #9e72ff; }
+body[data-design="game"] .switch { background: #51476f; }
+body[data-design="game"] .motion-control input:checked + .switch { background: #9e72ff; }
+body[data-design="game"] .dialog { background: #211e34; color: #f7f3ff; border-color: #7763ae; }
+body[data-design="game"] .dialog-actions .secondary { color: #f7f3ff; }
+body[data-design="game"] .toast { background: #caff4e; }
+@media (prefers-reduced-motion:no-preference) {
+  body[data-design="game"] .progress-fill { background-size: 180% 100%; animation: gameCharge 2.8s linear infinite; }
+  body[data-design="game"] .deck-choice.selected { animation: gameSelect .35s ease-out both; }
+}
+@keyframes gameCharge { to { background-position: -180% 0; } }
+@keyframes gameSelect { from { filter: brightness(1.35); } to { filter: brightness(1); } }
