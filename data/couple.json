@@ -1,0 +1,1493 @@
+[
+  {
+    "id": "couple_001",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "personal",
+    "title": "Мой любимый кадр",
+    "prompt": "Какой момент с партнёром в этом году ты хотел бы сохранить как кадр из фильма? Расскажи, почему выбрал именно его.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "couple_001",
+      "brief": "Two heart mascots posing in a cherished film frame",
+      "sheet": "couple_sheet_01",
+      "row": 1,
+      "column": 1,
+      "src": "assets/cards/couple/couple_001.webp"
+    }
+  },
+  {
+    "id": "couple_002",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "personal",
+    "title": "Заметил, но промолчал",
+    "prompt": "Какую мелочь в поведении партнёра ты заметил в этом году, но ни разу не сказал, насколько она тебе нравится?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "couple_002",
+      "brief": "One little heart noticing a tiny star on another heart",
+      "sheet": "couple_sheet_01",
+      "row": 1,
+      "column": 2,
+      "src": "assets/cards/couple/couple_002.webp"
+    }
+  },
+  {
+    "id": "couple_003",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "personal",
+    "title": "Батарейка на двоих",
+    "prompt": "Когда рядом с партнёром тебе особенно легко перестать быть сильным, продуктивным и всё контролировать?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective",
+      "warm"
+    ],
+    "art": {
+      "key": "couple_003",
+      "brief": "Two batteries resting together under a cozy blanket",
+      "sheet": "couple_sheet_01",
+      "row": 1,
+      "column": 3,
+      "src": "assets/cards/couple/couple_003.webp"
+    }
+  },
+  {
+    "id": "couple_004",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "personal",
+    "title": "Скрытый плейлист",
+    "prompt": "Какая песня лучше всего описывает то, что ты чувствовал рядом с партнёром в один из моментов этого года?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "couple_004",
+      "brief": "Two cassette mascots sharing headphones with a tiny heart",
+      "sheet": "couple_sheet_01",
+      "row": 2,
+      "column": 1,
+      "src": "assets/cards/couple/couple_004.webp"
+    }
+  },
+  {
+    "id": "couple_005",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "personal",
+    "title": "Словарь нежности",
+    "prompt": "Какой способ проявлять заботу тебе особенно приятен, даже если со стороны это выглядит совершенно обыденно?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "couple_005",
+      "brief": "Two gloved hands offering a warm cup and a little flower",
+      "sheet": "couple_sheet_01",
+      "row": 2,
+      "column": 2,
+      "src": "assets/cards/couple/couple_005.webp"
+    }
+  },
+  {
+    "id": "couple_006",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "personal",
+    "title": "Вау без повода",
+    "prompt": "Какая черта партнёра продолжает приятно удивлять тебя? Приведи конкретный пример за 2026-й или за время знакомства.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "couple_006",
+      "brief": "Two heart mascots one surprising the other with a glowing star",
+      "sheet": "couple_sheet_01",
+      "row": 2,
+      "column": 3,
+      "src": "assets/cards/couple/couple_006.webp"
+    }
+  },
+  {
+    "id": "couple_007",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "personal",
+    "title": "Искра в бытовухе",
+    "prompt": "В какой совершенно неромантичной ситуации партнёр показался тебе особенно привлекательным?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "spicy",
+      "warm"
+    ],
+    "art": {
+      "key": "couple_007",
+      "brief": "Two kitchen utensil mascots exchanging a flirty glance while doing chores",
+      "sheet": "couple_sheet_01",
+      "row": 3,
+      "column": 1,
+      "src": "assets/cards/couple/couple_007.webp"
+    }
+  },
+  {
+    "id": "couple_008",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "personal",
+    "title": "Личное пространство",
+    "prompt": "Что тебе важно делать самостоятельно, чтобы в отношениях оставаться собой? Как партнёр может поддерживать это?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "couple_008",
+      "brief": "Two friendly planets orbiting with comfortable space between them",
+      "sheet": "couple_sheet_01",
+      "row": 3,
+      "column": 2,
+      "src": "assets/cards/couple/couple_008.webp"
+    }
+  },
+  {
+    "id": "couple_009",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "personal",
+    "title": "Секретный уровень",
+    "prompt": "Что о тебе партнёр пока знает меньше, чем ты хотел бы, но тебе приятно было бы рассказать сегодня?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "couple_009",
+      "brief": "Heart mascot opening a secret little treasure chest to another",
+      "sheet": "couple_sheet_01",
+      "row": 3,
+      "column": 3,
+      "src": "assets/cards/couple/couple_009.webp"
+    }
+  },
+  {
+    "id": "couple_010",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "personal",
+    "title": "Мой язык поддержки",
+    "prompt": "Когда ты устаёшь или нервничаешь, что помогает тебе больше всего: разговор, помощь с делами, объятия по желанию или время наедине? Расскажи почему.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective",
+      "warm"
+    ],
+    "art": {
+      "key": "couple_010",
+      "brief": "Two mascots choosing between speech bubble helping hand hug and quiet pillow",
+      "sheet": "couple_sheet_02",
+      "row": 1,
+      "column": 1,
+      "src": "assets/cards/couple/couple_010.webp"
+    }
+  },
+  {
+    "id": "couple_011",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "personal",
+    "title": "Хорошая неожиданность",
+    "prompt": "Что в отношениях оказалось для тебя приятнее, чем ты ожидал до знакомства или в начале года?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "couple_011",
+      "brief": "Two hearts opening a surprising little gift",
+      "sheet": "couple_sheet_02",
+      "row": 1,
+      "column": 2,
+      "src": "assets/cards/couple/couple_011.webp"
+    }
+  },
+  {
+    "id": "couple_012",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "personal",
+    "title": "Больше этого",
+    "prompt": "Какой момент близости — эмоциональной, романтической или просто смешной — тебе хотелось бы переживать чаще?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm",
+      "spicy"
+    ],
+    "art": {
+      "key": "couple_012",
+      "brief": "Two hearts laughing beneath a warm spotlight",
+      "sheet": "couple_sheet_02",
+      "row": 1,
+      "column": 3,
+      "src": "assets/cards/couple/couple_012.webp"
+    }
+  },
+  {
+    "id": "couple_013",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "story",
+    "title": "Первый трейлер",
+    "prompt": "Вспомните начало знакомства. Каждый рассказывает, какой эпизод тогда заставил подумать: «О, этот человек интересный».",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "couple_013",
+      "brief": "Two movie tickets meeting beneath a tiny clapperboard",
+      "sheet": "couple_sheet_02",
+      "row": 2,
+      "column": 1,
+      "src": "assets/cards/couple/couple_013.webp"
+    }
+  },
+  {
+    "id": "couple_014",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "story",
+    "title": "Бытовой блокбастер",
+    "prompt": "Вспомните совместное дело, которое стало гораздо смешнее или страннее, чем вы ожидали. Каждый добавляет свою версию событий.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "couple_014",
+      "brief": "Two household objects in a wildly funny domestic action scene",
+      "sheet": "couple_sheet_02",
+      "row": 2,
+      "column": 2,
+      "src": "assets/cards/couple/couple_014.webp"
+    }
+  },
+  {
+    "id": "couple_015",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "story",
+    "title": "Два свидетеля",
+    "prompt": "Выберите общий смешной эпизод 2026-го. Сначала один рассказывает свою версию, потом другой добавляет три детали, которые первый упустил.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "couple_015",
+      "brief": "Two magnifying glasses examining the same funny photograph",
+      "sheet": "couple_sheet_02",
+      "row": 2,
+      "column": 3,
+      "src": "assets/cards/couple/couple_015.webp"
+    }
+  },
+  {
+    "id": "couple_016",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "story",
+    "title": "Не по канону",
+    "prompt": "Расскажи о совместном моменте, который вообще не похож на романтическую сцену из кино, но для тебя почему-то очень романтичный.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "couple_016",
+      "brief": "Two boots sharing an umbrella in an ordinary street scene",
+      "sheet": "couple_sheet_02",
+      "row": 3,
+      "column": 1,
+      "src": "assets/cards/couple/couple_016.webp"
+    }
+  },
+  {
+    "id": "couple_017",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "story",
+    "title": "На одной волне",
+    "prompt": "Когда в этом году вы независимо друг от друга подумали, сказали или сделали почти одно и то же? Вспомните обстоятельства.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny",
+      "warm"
+    ],
+    "art": {
+      "key": "couple_017",
+      "brief": "Two radios emitting matching heart-shaped waves",
+      "sheet": "couple_sheet_02",
+      "row": 3,
+      "column": 2,
+      "src": "assets/cards/couple/couple_017.webp"
+    }
+  },
+  {
+    "id": "couple_018",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "story",
+    "title": "Герой без плаща",
+    "prompt": "Расскажи о случае, когда партнёр помог тебе маленьким действием, которое для тебя значило больше, чем он мог предположить.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "couple_018",
+      "brief": "A tiny heart in a cape helping another carry a bag",
+      "sheet": "couple_sheet_02",
+      "row": 3,
+      "column": 3,
+      "src": "assets/cards/couple/couple_018.webp"
+    }
+  },
+  {
+    "id": "couple_019",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "story",
+    "title": "Неловкий дебют",
+    "prompt": "Вспомните каждый один забавный момент, когда рядом друг с другом старались произвести впечатление, но получилось немного иначе.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "couple_019",
+      "brief": "Two nervous hearts trying to impress each other with silly flowers",
+      "sheet": "couple_sheet_03",
+      "row": 1,
+      "column": 1,
+      "src": "assets/cards/couple/couple_019.webp"
+    }
+  },
+  {
+    "id": "couple_020",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "story",
+    "title": "Кухонный хаос",
+    "prompt": "Расскажите о самом запоминающемся совместном завтраке, ужине или заказе еды. Что сделало его особенным, смешным или неожиданным?",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny",
+      "warm"
+    ],
+    "art": {
+      "key": "couple_020",
+      "brief": "Two bowls of noodles tangled in a shared kitchen adventure",
+      "sheet": "couple_sheet_03",
+      "row": 1,
+      "column": 2,
+      "src": "assets/cards/couple/couple_020.webp"
+    }
+  },
+  {
+    "id": "couple_021",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "story",
+    "title": "Поворот камеры",
+    "prompt": "Вспомни момент, когда после разговора с партнёром ты посмотрел на привычную вещь иначе. Что именно изменилось?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "couple_021",
+      "brief": "Two camera lenses seeing one object from different angles",
+      "sheet": "couple_sheet_03",
+      "row": 1,
+      "column": 3,
+      "src": "assets/cards/couple/couple_021.webp"
+    }
+  },
+  {
+    "id": "couple_022",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "story",
+    "title": "Наш маленький мир",
+    "prompt": "Расскажите о месте, которое теперь ассоциируется у вас друг с другом. У каждого может быть своё место.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "couple_022",
+      "brief": "Two tiny hearts marking a shared location with a map pin",
+      "sheet": "couple_sheet_03",
+      "row": 2,
+      "column": 1,
+      "src": "assets/cards/couple/couple_022.webp"
+    }
+  },
+  {
+    "id": "couple_023",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "dilemma",
+    "title": "Романтика в пижаме",
+    "prompt": "Идеальное свидание дома без единого обязательства или внезапная поездка в красивое место без плана? Выберите одновременно и объясните.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "couple_023",
+      "brief": "Two pillows choosing between cozy sofa and spontaneous suitcase",
+      "sheet": "couple_sheet_03",
+      "row": 2,
+      "column": 2,
+      "src": "assets/cards/couple/couple_023.webp"
+    }
+  },
+  {
+    "id": "couple_024",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "dilemma",
+    "title": "Режим кино",
+    "prompt": "Получить фильм обо всех ваших смешных моментах или документалку о том, как вы помогали друг другу расти? Что захотели бы посмотреть первыми?",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny",
+      "warm"
+    ],
+    "art": {
+      "key": "couple_024",
+      "brief": "Two film reels comedy mask versus tiny growing plant",
+      "sheet": "couple_sheet_03",
+      "row": 2,
+      "column": 3,
+      "src": "assets/cards/couple/couple_024.webp"
+    }
+  },
+  {
+    "id": "couple_025",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "dilemma",
+    "title": "Доступ к меню",
+    "prompt": "Уметь заранее угадывать, что партнёр хочет поесть, или точно знать, когда ему нужно побыть наедине? Выберите и объясните.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny",
+      "reflective"
+    ],
+    "art": {
+      "key": "couple_025",
+      "brief": "A menu and a quiet door with two hearts choosing",
+      "sheet": "couple_sheet_03",
+      "row": 3,
+      "column": 1,
+      "src": "assets/cards/couple/couple_025.webp"
+    }
+  },
+  {
+    "id": "couple_026",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "dilemma",
+    "title": "Два билета",
+    "prompt": "На год получить бесплатные совместные поездки или один дополнительный свободный вечер в неделю вдвоём?",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "couple_026",
+      "brief": "Two tickets beside a clock with two cozy hearts",
+      "sheet": "couple_sheet_03",
+      "row": 3,
+      "column": 2,
+      "src": "assets/cards/couple/couple_026.webp"
+    }
+  },
+  {
+    "id": "couple_027",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "dilemma",
+    "title": "Параллельные вселенные",
+    "prompt": "Один месяц жить в идеальном совместном отпуске или год по чуть-чуть улучшать обычную бытовую жизнь? Что сейчас нужнее каждому?",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "couple_027",
+      "brief": "Two hearts choosing between a tropical hammock and a cozy home",
+      "sheet": "couple_sheet_03",
+      "row": 3,
+      "column": 3,
+      "src": "assets/cards/couple/couple_027.webp"
+    }
+  },
+  {
+    "id": "couple_028",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "dilemma",
+    "title": "Романтический баг",
+    "prompt": "Чтобы любое ваше свидание начиналось с нелепого саундтрека или чтобы каждый совместный завтрак сопровождал голос диктора?",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "couple_028",
+      "brief": "Two breakfast cups with goofy musical notes",
+      "sheet": "couple_sheet_04",
+      "row": 1,
+      "column": 1,
+      "src": "assets/cards/couple/couple_028.webp"
+    }
+  },
+  {
+    "id": "couple_029",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "dilemma",
+    "title": "Суперсила для нас",
+    "prompt": "Уметь мгновенно решать бытовые споры или всегда находить время на приятные совместные дела? Выберите одновременно.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "couple_029",
+      "brief": "Two hearts fixing a tangled knot and making time on a clock",
+      "sheet": "couple_sheet_04",
+      "row": 1,
+      "column": 2,
+      "src": "assets/cards/couple/couple_029.webp"
+    }
+  },
+  {
+    "id": "couple_030",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "dilemma",
+    "title": "Подарок не в коробке",
+    "prompt": "Получить от партнёра идеально спланированный сюрприз или самому придумать день мечты, который он поможет воплотить?",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "couple_030",
+      "brief": "Two gift boxes one surprise one collaborative plan",
+      "sheet": "couple_sheet_04",
+      "row": 1,
+      "column": 3,
+      "src": "assets/cards/couple/couple_030.webp"
+    }
+  },
+  {
+    "id": "couple_031",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "dilemma",
+    "title": "Кнопка «пауза»",
+    "prompt": "Иметь один гарантированный час для себя каждый день или один гарантированный час для вас двоих? Если у вас разные ответы, попробуйте понять почему.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "couple_031",
+      "brief": "Two heart mascots balancing individual and shared hourglasses",
+      "sheet": "couple_sheet_04",
+      "row": 2,
+      "column": 1,
+      "src": "assets/cards/couple/couple_031.webp"
+    }
+  },
+  {
+    "id": "couple_032",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "nomination",
+    "title": "Кто главный NPC",
+    "prompt": "На счёт три покажите на того, кто чаще начинает спонтанные приключения. Приведите по одному смешному примеру, если есть.",
+    "type": "vote",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "couple_032",
+      "brief": "Two game characters pointing at each other as adventure leaders",
+      "sheet": "couple_sheet_04",
+      "row": 2,
+      "column": 2,
+      "src": "assets/cards/couple/couple_032.webp"
+    }
+  },
+  {
+    "id": "couple_033",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "nomination",
+    "title": "Чемпион по уюту",
+    "prompt": "Кто чаще создаёт атмосферу дома или встречи маленькими деталями? Покажите одновременно и назовите конкретное приятное действие каждого.",
+    "type": "vote",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "couple_033",
+      "brief": "Two cozy lamps pointing at each other with tiny heart sparkles",
+      "sheet": "couple_sheet_04",
+      "row": 2,
+      "column": 3,
+      "src": "assets/cards/couple/couple_033.webp"
+    }
+  },
+  {
+    "id": "couple_034",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "nomination",
+    "title": "Отдел мемологии",
+    "prompt": "Кто чаще первым превращает обычную ситуацию в шутку? Голосуйте и вспомните один удачный прикол.",
+    "type": "vote",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "couple_034",
+      "brief": "Two laughing speech bubbles exchanging a meme-like smile",
+      "sheet": "couple_sheet_04",
+      "row": 3,
+      "column": 1,
+      "src": "assets/cards/couple/couple_034.webp"
+    }
+  },
+  {
+    "id": "couple_035",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "nomination",
+    "title": "Режиссёр выходных",
+    "prompt": "Кто скорее предложит внезапно сменить планы ради чего-то интересного? Покажите одновременно и придумайте маленькую авантюру на двоих.",
+    "type": "vote",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "couple_035",
+      "brief": "Two boots spontaneously jumping through a weekend doorway",
+      "sheet": "couple_sheet_04",
+      "row": 3,
+      "column": 2,
+      "src": "assets/cards/couple/couple_035.webp"
+    }
+  },
+  {
+    "id": "couple_036",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "nomination",
+    "title": "Министерство вкуса",
+    "prompt": "Кто с большей вероятностью найдёт идеальную вкусняшку в незнакомом месте? Выберите одновременно, затем назовите любимое блюдо друг друга.",
+    "type": "vote",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "couple_036",
+      "brief": "Two food-loving hearts comparing favorite snacks",
+      "sheet": "couple_sheet_04",
+      "row": 3,
+      "column": 3,
+      "src": "assets/cards/couple/couple_036.webp"
+    }
+  },
+  {
+    "id": "couple_037",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "nomination",
+    "title": "Главный специалист",
+    "prompt": "Назови один навык партнёра, за который ты бы выдал ему медаль. Пусть он вручит тебе свою медаль за другой навык.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "couple_037",
+      "brief": "Two hearts awarding each other a tiny medal",
+      "sheet": "couple_sheet_05",
+      "row": 1,
+      "column": 1,
+      "src": "assets/cards/couple/couple_037.webp"
+    }
+  },
+  {
+    "id": "couple_038",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "nomination",
+    "title": "Лучший камбэк",
+    "prompt": "Кто чаще способен вернуть хорошее настроение после неудачного дня? Голосуйте, а затем назовите способ, которым каждый из вас помогает другому.",
+    "type": "vote",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "couple_038",
+      "brief": "Two hearts cheering up a sad little cloud",
+      "sheet": "couple_sheet_05",
+      "row": 1,
+      "column": 2,
+      "src": "assets/cards/couple/couple_038.webp"
+    }
+  },
+  {
+    "id": "couple_039",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "nomination",
+    "title": "Команда мечты",
+    "prompt": "За что ты бы номинировал вас обоих как команду в 2026-м? Партнёр добавляет ещё одну совместную номинацию.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "couple_039",
+      "brief": "Two team mascot hearts lifting a shared trophy",
+      "sheet": "couple_sheet_05",
+      "row": 1,
+      "column": 3,
+      "src": "assets/cards/couple/couple_039.webp"
+    }
+  },
+  {
+    "id": "couple_040",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "roast",
+    "title": "Реклама отношений",
+    "prompt": "Придумайте рекламный слоган ваших отношений и одну абсолютно абсурдную, но правдивую особенность продукта.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "couple_040",
+      "brief": "Two smiling hearts holding an absurd advertising megaphone",
+      "sheet": "couple_sheet_05",
+      "row": 2,
+      "column": 1,
+      "src": "assets/cards/couple/couple_040.webp"
+    }
+  },
+  {
+    "id": "couple_041",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "roast",
+    "title": "Нейросеть обучилась",
+    "prompt": "Если бы партнёр был ИИ, на каких трёх безобидных привычках его обучили? Партнёр придумывает твою модель в ответ.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "couple_041",
+      "brief": "Two robot hearts exchanging playful habit data symbols",
+      "sheet": "couple_sheet_05",
+      "row": 2,
+      "column": 2,
+      "src": "assets/cards/couple/couple_041.webp"
+    }
+  },
+  {
+    "id": "couple_042",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "roast",
+    "title": "Наш ситком",
+    "prompt": "Придумайте название ситкома про вас двоих и название серии про ваш обычный выходной.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "couple_042",
+      "brief": "Two television mascots starring in a cozy sitcom",
+      "sheet": "couple_sheet_05",
+      "row": 2,
+      "column": 3,
+      "src": "assets/cards/couple/couple_042.webp"
+    }
+  },
+  {
+    "id": "couple_043",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "roast",
+    "title": "Вечный квест",
+    "prompt": "Опиши одну совместную бытовую задачу как квест из видеоигры с нелепым финальным боссом. Партнёр добавляет награду.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "couple_043",
+      "brief": "Two gamepad mascots facing a laundry basket final boss",
+      "sheet": "couple_sheet_05",
+      "row": 3,
+      "column": 1,
+      "src": "assets/cards/couple/couple_043.webp"
+    }
+  },
+  {
+    "id": "couple_044",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "roast",
+    "title": "Экспонат нежности",
+    "prompt": "Придумайте музейную табличку для обычного предмета, который напоминает вам друг о друге. Чем пафоснее, тем лучше.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny",
+      "warm"
+    ],
+    "art": {
+      "key": "couple_044",
+      "brief": "Two hearts presenting a beloved tiny object in a museum case",
+      "sheet": "couple_sheet_05",
+      "row": 3,
+      "column": 2,
+      "src": "assets/cards/couple/couple_044.webp"
+    }
+  },
+  {
+    "id": "couple_045",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "roast",
+    "title": "Тариф «мы»",
+    "prompt": "Представь ваши отношения как подписку: назови три смешных бонуса, которые получил благодаря партнёру. Затем его очередь.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny",
+      "warm"
+    ],
+    "art": {
+      "key": "couple_045",
+      "brief": "Two heart mascots exchanging playful subscription perks",
+      "sheet": "couple_sheet_05",
+      "row": 3,
+      "column": 3,
+      "src": "assets/cards/couple/couple_045.webp"
+    }
+  },
+  {
+    "id": "couple_046",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "roast",
+    "title": "Фирменная фраза",
+    "prompt": "Назови безобидную фразу партнёра, которую можно сделать стикером. Пусть он выберет фразу для тебя и подтвердит, что обе шутки нравятся.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "couple_046",
+      "brief": "Two speech bubbles with matching funny expressions",
+      "sheet": "couple_sheet_06",
+      "row": 1,
+      "column": 1,
+      "src": "assets/cards/couple/couple_046.webp"
+    }
+  },
+  {
+    "id": "couple_047",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "roast",
+    "title": "Дуэт года",
+    "prompt": "Придумайте себе сценические псевдонимы как музыкальному дуэту, название первого альбома и его самого нелепого трека.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "couple_047",
+      "brief": "Two cassette mascots performing as a musical duo",
+      "sheet": "couple_sheet_06",
+      "row": 1,
+      "column": 2,
+      "src": "assets/cards/couple/couple_047.webp"
+    }
+  },
+  {
+    "id": "couple_048",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "task",
+    "title": "Три секунды телепатии",
+    "prompt": "На счёт три каждый называет блюдо, которое другой сейчас с удовольствием заказал бы. Раскройте свои настоящие варианты.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "couple_048",
+      "brief": "Two plates of different food with two guessing hearts",
+      "sheet": "couple_sheet_06",
+      "row": 1,
+      "column": 3,
+      "src": "assets/cards/couple/couple_048.webp"
+    }
+  },
+  {
+    "id": "couple_049",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "task",
+    "title": "Свидание за 30 секунд",
+    "prompt": "По очереди придумайте друг для друга свидание без дорогих подарков: место, занятие и приятная мелочь. Выберите то, что хотите попробовать.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm",
+      "funny"
+    ],
+    "art": {
+      "key": "couple_049",
+      "brief": "Two little hearts planning a low-cost picnic date",
+      "sheet": "couple_sheet_06",
+      "row": 2,
+      "column": 1,
+      "src": "assets/cards/couple/couple_049.webp"
+    }
+  },
+  {
+    "id": "couple_050",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "task",
+    "title": "Слепой кастинг",
+    "prompt": "Один называет три вымышленных персонажа, среди которых есть тот, кого он выбрал бы для совместного приключения. Второй угадывает, затем поменяйтесь.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "couple_050",
+      "brief": "Two film character figurines and a guessing heart",
+      "sheet": "couple_sheet_06",
+      "row": 2,
+      "column": 2,
+      "src": "assets/cards/couple/couple_050.webp"
+    }
+  },
+  {
+    "id": "couple_051",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "task",
+    "title": "Микроистория",
+    "prompt": "За 20 секунд опиши один ваш приятный момент как сказку, не называя ни места, ни даты. Партнёр угадывает событие, затем меняетесь.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm",
+      "funny"
+    ],
+    "art": {
+      "key": "couple_051",
+      "brief": "Two little storybook mascots sharing a fairy-tale memory",
+      "sheet": "couple_sheet_06",
+      "row": 2,
+      "column": 3,
+      "src": "assets/cards/couple/couple_051.webp"
+    }
+  },
+  {
+    "id": "couple_052",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "task",
+    "title": "Честный комплимент",
+    "prompt": "Каждый говорит другому комплимент из трёх частей: что замечает, почему это важно и какой момент особенно запомнился.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "couple_052",
+      "brief": "Two hearts exchanging shining compliment stars",
+      "sheet": "couple_sheet_06",
+      "row": 3,
+      "column": 1,
+      "src": "assets/cards/couple/couple_052.webp"
+    }
+  },
+  {
+    "id": "couple_053",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "task",
+    "title": "Флирт без сценария",
+    "prompt": "По очереди придумайте по одной смешной фразе для знакомства друг с другом, будто впервые встретились сегодня. Выберите самый обаятельный вариант.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "spicy",
+      "funny"
+    ],
+    "art": {
+      "key": "couple_053",
+      "brief": "Two shy heart mascots flirting with flowers and goofy smiles",
+      "sheet": "couple_sheet_06",
+      "row": 3,
+      "column": 2,
+      "src": "assets/cards/couple/couple_053.webp"
+    }
+  },
+  {
+    "id": "couple_054",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "task",
+    "title": "Дубляж на двоих",
+    "prompt": "Один играет голосом холодильник, второй — голосом диван. За 20 секунд они обсуждают вашу совместную жизнь как два добродушных свидетеля.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny",
+      "chaotic"
+    ],
+    "art": {
+      "key": "couple_054",
+      "brief": "A fridge mascot and sofa mascot talking into microphones",
+      "sheet": "couple_sheet_06",
+      "row": 3,
+      "column": 3,
+      "src": "assets/cards/couple/couple_054.webp"
+    }
+  },
+  {
+    "id": "couple_055",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "task",
+    "title": "Личное обещание",
+    "prompt": "Предложи партнёру одно маленькое приятное действие на ближайшую неделю. Пусть он скажет, хочется ли ему этого, или предложит альтернативу. Затем поменяйтесь.",
+    "type": "duo",
+    "instruction": "Это предложение, а не обязательство.",
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "couple_055",
+      "brief": "Two hands offering a tiny calendar promise with a heart",
+      "sheet": "couple_sheet_07",
+      "row": 1,
+      "column": 1,
+      "src": "assets/cards/couple/couple_055.webp"
+    }
+  },
+  {
+    "id": "couple_056",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "all",
+    "title": "Пять минут для нас",
+    "prompt": "Каждый называет одно простое занятие, которое ему особенно нравится делать вместе с другим. Найдите вариант для ближайшего свободного вечера.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "couple_056",
+      "brief": "Two hearts enjoying one cozy shared activity",
+      "sheet": "couple_sheet_07",
+      "row": 1,
+      "column": 2,
+      "src": "assets/cards/couple/couple_056.webp"
+    }
+  },
+  {
+    "id": "couple_057",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "all",
+    "title": "Разные настройки",
+    "prompt": "Каждый говорит, что для него означает хороший совместный отдых. Назовите одну общую черту и одно различие, которое можно уважать.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "couple_057",
+      "brief": "Two mismatched deckchairs with a shared sun",
+      "sheet": "couple_sheet_07",
+      "row": 1,
+      "column": 3,
+      "src": "assets/cards/couple/couple_057.webp"
+    }
+  },
+  {
+    "id": "couple_058",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "all",
+    "title": "Я выбираю тебя",
+    "prompt": "Каждый заканчивает фразу: «Одна из причин, по которым мне хорошо рядом с тобой, — …». Используйте конкретную деталь вместо общего комплимента.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "couple_058",
+      "brief": "Two hearts pointing to one another with warm sparkles",
+      "sheet": "couple_sheet_07",
+      "row": 2,
+      "column": 1,
+      "src": "assets/cards/couple/couple_058.webp"
+    }
+  },
+  {
+    "id": "couple_059",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "all",
+    "title": "Не телепаты",
+    "prompt": "Каждый называет одну свою потребность, которую хотел бы чаще озвучивать словами, а не надеяться, что партнёр догадается.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "couple_059",
+      "brief": "Two speech bubbles gently spelling out needs using abstract icons",
+      "sheet": "couple_sheet_07",
+      "row": 2,
+      "column": 2,
+      "src": "assets/cards/couple/couple_059.webp"
+    }
+  },
+  {
+    "id": "couple_060",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "all",
+    "title": "Тепло по-разному",
+    "prompt": "Каждый рассказывает, какой вид романтического внимания ему сейчас приятен: слова, время, сюрпризы, помощь или прикосновения по взаимному желанию. Что можно делать чаще?",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm",
+      "spicy"
+    ],
+    "art": {
+      "key": "couple_060",
+      "brief": "Two hearts choosing among a cup flower clock and helping hand",
+      "sheet": "couple_sheet_07",
+      "row": 2,
+      "column": 3,
+      "src": "assets/cards/couple/couple_060.webp"
+    }
+  },
+  {
+    "id": "couple_061",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "all",
+    "title": "Маленькие границы",
+    "prompt": "Каждый называет один способ, которым другой может уважать его личное время или пространство. Можно выбрать совсем бытовой пример.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "couple_061",
+      "brief": "Two doors respecting each other's personal space with friendly hearts",
+      "sheet": "couple_sheet_07",
+      "row": 3,
+      "column": 1,
+      "src": "assets/cards/couple/couple_061.webp"
+    }
+  },
+  {
+    "id": "couple_062",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "all",
+    "title": "Секрет хорошей ссоры",
+    "prompt": "Каждый говорит, что помогает ему спокойно вернуться к разговору после недопонимания. Обсуждать конкретные конфликты необязательно.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "couple_062",
+      "brief": "Two tangled speech bubbles untangling into a shared heart",
+      "sheet": "couple_sheet_07",
+      "row": 3,
+      "column": 2,
+      "src": "assets/cards/couple/couple_062.webp"
+    }
+  },
+  {
+    "id": "couple_063",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "future",
+    "title": "Наш 2027: тизер",
+    "prompt": "Каждый придумывает одну смешную и одну реалистичную сцену из вашей совместной жизни в следующем году. Сравните, какой сиквел вам обоим нравится.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny",
+      "warm"
+    ],
+    "art": {
+      "key": "couple_063",
+      "brief": "Two film projectors showing a funny and a hopeful future scene",
+      "sheet": "couple_sheet_07",
+      "row": 3,
+      "column": 3,
+      "src": "assets/cards/couple/couple_063.webp"
+    }
+  },
+  {
+    "id": "couple_064",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "future",
+    "title": "Новая традиция",
+    "prompt": "Придумайте один маленький ритуал для вас двоих в 2027-м, который не требует большого бюджета и сложного расписания.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "couple_064",
+      "brief": "Two hearts creating a tiny ritual with cups and stars",
+      "sheet": "couple_sheet_08",
+      "row": 1,
+      "column": 1,
+      "src": "assets/cards/couple/couple_064.webp"
+    }
+  },
+  {
+    "id": "couple_065",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "future",
+    "title": "Мечта без дедлайна",
+    "prompt": "Каждый называет одну личную мечту на следующий год и один способ, каким партнёр мог бы поддержать её, если захочет.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective",
+      "warm"
+    ],
+    "art": {
+      "key": "couple_065",
+      "brief": "Two little hearts supporting separate glowing dream stars",
+      "sheet": "couple_sheet_08",
+      "row": 1,
+      "column": 2,
+      "src": "assets/cards/couple/couple_065.webp"
+    }
+  },
+  {
+    "id": "couple_066",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "future",
+    "title": "Оставим за кадром",
+    "prompt": "Каждый называет одну привычку общения, которую сам хотел бы заменить на более добрую или ясную в 2027-м.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "couple_066",
+      "brief": "Two speech bubbles exchanging a thorn for a soft flower",
+      "sheet": "couple_sheet_08",
+      "row": 1,
+      "column": 3,
+      "src": "assets/cards/couple/couple_066.webp"
+    }
+  },
+  {
+    "id": "couple_067",
+    "edition": 2026,
+    "deck": "couple",
+    "category": "future",
+    "title": "Финальная сцена",
+    "prompt": "Посмотрите друг на друга, если комфортно, и по очереди скажите, за что благодарны друг другу сегодня и чего желаете на следующий год. На этом можно красиво завершить игру.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "couple_067",
+      "brief": "Two heart mascots looking at a bright new year doorway together",
+      "sheet": "couple_sheet_08",
+      "row": 2,
+      "column": 1,
+      "src": "assets/cards/couple/couple_067.webp"
+    }
+  }
+]

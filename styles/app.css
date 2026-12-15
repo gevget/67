@@ -41,3 +41,10 @@
 .dialog { background:var(--paper) url('../assets/textures/grain-light.png') repeat; background-blend-mode:multiply; border-radius:17px 6px 15px 7px; transform:rotate(-.35deg); }
 .dialog-actions .secondary { color:var(--paper); background:var(--ink); }
 @media (max-height:700px) { .hero { min-height:285px; } .hero h1 { margin-top:13px; font-size:clamp(39px,10.5vw,51px); } .hero h1 span { font-size:clamp(76px,21vw,104px); } .hero-mascot { width:clamp(132px,38vw,176px); } .hero-stamp { top:31px; } }
+.deck-choice.selected { background:var(--choice-color,var(--lavender)); }
+.deck-choice.selected .deck-index { color:var(--choice-color,var(--lavender)); }
+.deck-choice[data-select-deck="lite"] .deck-index { color:#71831d; }
+.deck-choice[data-select-deck="hard"] .deck-index { color:#b83d35; }
+.deck-choice[data-select-deck="couple"] .deck-index { color:#a51b72; }
+.deck-choice i { font-style:normal; font-size:17px; font-weight:900; text-align:center; }
+#deckChoices { display:grid; }

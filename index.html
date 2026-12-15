@@ -14,7 +14,7 @@
     <header class="topbar"><a class="wordmark" href="#home" aria-label="На главную">67<span>.</span></a><span class="edition">2026 · ИГРА ДЛЯ КОМПАНИИ</span><button class="icon-button" id="settingsOpen" aria-label="Настройки">☰</button></header>
     <section class="screen" id="home" aria-labelledby="heroTitle">
       <div class="hero"><div class="hero-kicker">КАРТОЧНАЯ ИГРА ДЛЯ КОМПАНИИ</div><div class="hero-stamp">ГОД<br>БЫЛ<br>НЕПРОСТОЙ</div><img class="hero-mascot" src="assets/cards/mid/mid_001.webp" alt="" aria-hidden="true"><h1 id="heroTitle"><span>67.</span><br>БЫЛО<br>И БЫЛО.</h1><p class="hero-copy">Вспоминаем, спорим, смеёмся.<br>И вытягиваем ещё одну.</p><div class="hero-scribble" aria-hidden="true">↘</div></div>
-      <div class="deck-panel"><div class="panel-kicker">ВЫБЕРИ КОЛОДУ</div><button class="deck-choice selected" data-select-deck="mid"><span class="deck-index">02</span><span><b>КАК ЭТО БЫЛО</b><small>Основная колода · 67 карточек</small></span><i>↗</i></button><button class="deck-choice unavailable" disabled><span class="deck-index">01</span><span><b>ЛАЙТ</b><small>Скоро появится</small></span><i>—</i></button><button class="deck-choice unavailable" disabled><span class="deck-index">03</span><span><b>ХАРД</b><small>Скоро появится</small></span><i>—</i></button><div class="home-actions"><button class="primary" id="startGame">Начать игру <span>→</span></button><button class="text-button" data-route="rules">Как играть <span>↗</span></button></div><div class="saved-line" id="savedLine"></div></div>
+      <div class="deck-panel"><div class="panel-kicker">ВЫБЕРИ КОЛОДУ</div><div id="deckChoices" aria-label="Выбор колоды"></div><div class="home-actions"><button class="primary" id="startGame">Начать игру <span>→</span></button><button class="text-button" data-route="rules">Как играть <span>↗</span></button></div><div class="saved-line" id="savedLine"></div></div>
       <footer class="home-footer"><span>СОБРАНО ИЗ ВОСПОМИНАНИЙ</span><span>67 / 2026</span></footer>
     </section>
     <section class="screen hidden" id="game" aria-label="Игра">
@@ -35,3 +35,5 @@
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
   </main><script type="module" src="scripts/app.js"></script>
 </body></html>
+
+

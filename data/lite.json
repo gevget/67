@@ -1,0 +1,1476 @@
+[
+  {
+    "id": "lite_001",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "personal",
+    "title": "Карманное счастье",
+    "prompt": "Какая мелочь в 2026-м стабильно улучшала тебе настроение, даже когда день был так себе?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "lite_001",
+      "brief": "Pocket smiling with a little sunshine tucked inside",
+      "sheet": "lite_sheet_01",
+      "row": 1,
+      "column": 1,
+      "src": "assets/cards/lite/lite_001.webp"
+    }
+  },
+  {
+    "id": "lite_002",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "personal",
+    "title": "Чек на радость",
+    "prompt": "На что из необязательных покупок года ты потратил деньги с чистой совестью и удовольствием?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_002",
+      "brief": "Receipt mascot hugging a glittery impulse-buy toy",
+      "sheet": "lite_sheet_01",
+      "row": 1,
+      "column": 2,
+      "src": "assets/cards/lite/lite_002.webp"
+    }
+  },
+  {
+    "id": "lite_003",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "personal",
+    "title": "Хобби без диплома",
+    "prompt": "Что ты попробовал в этом году просто из любопытства, даже если получалось смешно?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "lite_003",
+      "brief": "Paintbrush mascot wearing a crooked amateur beret",
+      "sheet": "lite_sheet_01",
+      "row": 1,
+      "column": 3,
+      "src": "assets/cards/lite/lite_003.webp"
+    }
+  },
+  {
+    "id": "lite_004",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "personal",
+    "title": "Личный чит-код",
+    "prompt": "Какой бытовой лайфхак оказался настолько хорош, что ты теперь рекомендуешь его всем?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_004",
+      "brief": "Game controller repairing a household lightbulb with a cheat-code sparkle",
+      "sheet": "lite_sheet_01",
+      "row": 2,
+      "column": 1,
+      "src": "assets/cards/lite/lite_004.webp"
+    }
+  },
+  {
+    "id": "lite_005",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "personal",
+    "title": "Песня на повторе",
+    "prompt": "Какой трек способен мгновенно перенести тебя в 2026-й? Назови конкретное воспоминание.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "lite_005",
+      "brief": "Cassette mascot on repeat with a tiny memory scene",
+      "sheet": "lite_sheet_01",
+      "row": 2,
+      "column": 2,
+      "src": "assets/cards/lite/lite_005.webp"
+    }
+  },
+  {
+    "id": "lite_006",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "personal",
+    "title": "Вкус сезона",
+    "prompt": "Какое блюдо, напиток или сочетание продуктов стало твоим личным вкусом года?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "lite_006",
+      "brief": "Dancing bowl of noodles and a grinning coffee cup",
+      "sheet": "lite_sheet_01",
+      "row": 2,
+      "column": 3,
+      "src": "assets/cards/lite/lite_006.webp"
+    }
+  },
+  {
+    "id": "lite_007",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "personal",
+    "title": "Микроотпуск",
+    "prompt": "Где в этом году ты особенно хорошо отдохнул хотя бы на час?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "lite_007",
+      "brief": "Tiny hammock relaxing inside an hourglass",
+      "sheet": "lite_sheet_01",
+      "row": 3,
+      "column": 1,
+      "src": "assets/cards/lite/lite_007.webp"
+    }
+  },
+  {
+    "id": "lite_008",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "personal",
+    "title": "Новая полка",
+    "prompt": "Какое увлечение, жанр или интерес неожиданно прописался в твоей жизни?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "lite_008",
+      "brief": "Bookshelf mascot excitedly welcoming a strange new book",
+      "sheet": "lite_sheet_01",
+      "row": 3,
+      "column": 2,
+      "src": "assets/cards/lite/lite_008.webp"
+    }
+  },
+  {
+    "id": "lite_009",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "personal",
+    "title": "Гаджет из народа",
+    "prompt": "Какая вещь из твоего дома заслуживает титула самого полезного изобретения года?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_009",
+      "brief": "Heroic electric kettle wearing a medal",
+      "sheet": "lite_sheet_01",
+      "row": 3,
+      "column": 3,
+      "src": "assets/cards/lite/lite_009.webp"
+    }
+  },
+  {
+    "id": "lite_010",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "personal",
+    "title": "На удивление взрослый",
+    "prompt": "Какое обычное дело ты наконец научился делать без помощи интернета или других людей?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_010",
+      "brief": "Proud wrench successfully assembling a small shelf",
+      "sheet": "lite_sheet_02",
+      "row": 1,
+      "column": 1,
+      "src": "assets/cards/lite/lite_010.webp"
+    }
+  },
+  {
+    "id": "lite_011",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "personal",
+    "title": "Режим батарейки",
+    "prompt": "Что в этом году быстрее всего возвращало тебе силы после длинного дня?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "lite_011",
+      "brief": "Smiling battery recharged by a cozy pillow",
+      "sheet": "lite_sheet_02",
+      "row": 1,
+      "column": 2,
+      "src": "assets/cards/lite/lite_011.webp"
+    }
+  },
+  {
+    "id": "lite_012",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "personal",
+    "title": "Скриншот настроения",
+    "prompt": "Какой цвет, погода и время суток лучше всего передают твой любимый период 2026-го?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_012",
+      "brief": "Camera mascot framing a sun and rainbow cloud",
+      "sheet": "lite_sheet_02",
+      "row": 1,
+      "column": 3,
+      "src": "assets/cards/lite/lite_012.webp"
+    }
+  },
+  {
+    "id": "lite_013",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "story",
+    "title": "Случайная доставка счастья",
+    "prompt": "Расскажи о приятном сюрпризе года, который никто специально не планировал.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "lite_013",
+      "brief": "Delivery parcel popping open with a smiling surprise star",
+      "sheet": "lite_sheet_02",
+      "row": 2,
+      "column": 1,
+      "src": "assets/cards/lite/lite_013.webp"
+    }
+  },
+  {
+    "id": "lite_014",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "story",
+    "title": "Турист у себя дома",
+    "prompt": "Вспомни место в своём городе, где ты побывал впервые и удивился, что не знал о нём раньше.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "lite_014",
+      "brief": "Tourist boot with a magnifying glass discovering a tiny city monument",
+      "sheet": "lite_sheet_02",
+      "row": 2,
+      "column": 2,
+      "src": "assets/cards/lite/lite_014.webp"
+    }
+  },
+  {
+    "id": "lite_015",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "story",
+    "title": "Маленький фейл",
+    "prompt": "Расскажи о безобидной ошибке, над которой ты сам потом долго смеялся.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_015",
+      "brief": "Banana slipping on its own peel and laughing",
+      "sheet": "lite_sheet_02",
+      "row": 2,
+      "column": 3,
+      "src": "assets/cards/lite/lite_015.webp"
+    }
+  },
+  {
+    "id": "lite_016",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "story",
+    "title": "Пять минут славы",
+    "prompt": "Когда в этом году тебя неожиданно похвалили за что-то совершенно обычное?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "lite_016",
+      "brief": "Plain sponge receiving a huge trophy on stage",
+      "sheet": "lite_sheet_02",
+      "row": 3,
+      "column": 1,
+      "src": "assets/cards/lite/lite_016.webp"
+    }
+  },
+  {
+    "id": "lite_017",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "story",
+    "title": "По дороге за кофе",
+    "prompt": "Расскажи, как короткая прогулка или поездка неожиданно подарила тебе хорошее воспоминание.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "lite_017",
+      "brief": "Coffee cup riding a scooter along a sunny path",
+      "sheet": "lite_sheet_02",
+      "row": 3,
+      "column": 2,
+      "src": "assets/cards/lite/lite_017.webp"
+    }
+  },
+  {
+    "id": "lite_018",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "story",
+    "title": "Обновление меню",
+    "prompt": "Вспомни блюдо, которое выглядело подозрительно, а оказалось вкусным, или наоборот.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_018",
+      "brief": "Suspicious alien-looking dumpling grinning with a delicious sparkle",
+      "sheet": "lite_sheet_02",
+      "row": 3,
+      "column": 3,
+      "src": "assets/cards/lite/lite_018.webp"
+    }
+  },
+  {
+    "id": "lite_019",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "story",
+    "title": "Великий спор о мелочах",
+    "prompt": "О чём совершенно неважном ты в этом году с кем-то спорил слишком увлечённо?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_019",
+      "brief": "Two passionate forks arguing over a tiny olive",
+      "sheet": "lite_sheet_03",
+      "row": 1,
+      "column": 1,
+      "src": "assets/cards/lite/lite_019.webp"
+    }
+  },
+  {
+    "id": "lite_020",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "story",
+    "title": "День рождения предмета",
+    "prompt": "Расскажи, как у тебя появилась вещь, к которой ты теперь странно привязан.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_020",
+      "brief": "Birthday cake celebrating a beloved old shoe",
+      "sheet": "lite_sheet_03",
+      "row": 1,
+      "column": 2,
+      "src": "assets/cards/lite/lite_020.webp"
+    }
+  },
+  {
+    "id": "lite_021",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "story",
+    "title": "Реакция века",
+    "prompt": "Вспомни случай, когда чужая фраза, жест или выражение лица идеально рассмешили тебя.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_021",
+      "brief": "Laughing speech bubble and a surprised face",
+      "sheet": "lite_sheet_03",
+      "row": 1,
+      "column": 3,
+      "src": "assets/cards/lite/lite_021.webp"
+    }
+  },
+  {
+    "id": "lite_022",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "story",
+    "title": "Идеальная пауза",
+    "prompt": "Расскажи про момент, когда ты неожиданно остался без планов и это оказалось прекрасно.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "lite_022",
+      "brief": "Happy empty calendar reclining in a deckchair",
+      "sheet": "lite_sheet_03",
+      "row": 2,
+      "column": 1,
+      "src": "assets/cards/lite/lite_022.webp"
+    }
+  },
+  {
+    "id": "lite_023",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "dilemma",
+    "title": "Кинотеатр или диван",
+    "prompt": "Год получать бесплатные билеты в кино или идеальные домашние киновечера с любыми вкусняшками? Выберите и объясните.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_023",
+      "brief": "Popcorn mascot choosing between cinema seat and sofa",
+      "sheet": "lite_sheet_03",
+      "row": 2,
+      "column": 2,
+      "src": "assets/cards/lite/lite_023.webp"
+    }
+  },
+  {
+    "id": "lite_024",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "dilemma",
+    "title": "Портал в выходные",
+    "prompt": "Каждые выходные телепортироваться в новое место или всегда иметь свободный дополнительный день дома?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_024",
+      "brief": "Doorway portal and a cozy house on a seesaw",
+      "sheet": "lite_sheet_03",
+      "row": 2,
+      "column": 3,
+      "src": "assets/cards/lite/lite_024.webp"
+    }
+  },
+  {
+    "id": "lite_025",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "dilemma",
+    "title": "Календарь подарков",
+    "prompt": "Получать каждую неделю маленький сюрприз или один огромный подарок в конце года?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "lite_025",
+      "brief": "Calendar showering little gifts beside one gigantic gift",
+      "sheet": "lite_sheet_03",
+      "row": 3,
+      "column": 1,
+      "src": "assets/cards/lite/lite_025.webp"
+    }
+  },
+  {
+    "id": "lite_026",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "dilemma",
+    "title": "Музей звуков",
+    "prompt": "Навсегда сохранить один смешной звук 2026-го или один красивый вид этого года?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_026",
+      "brief": "Museum display containing a musical note and a sunset",
+      "sheet": "lite_sheet_03",
+      "row": 3,
+      "column": 2,
+      "src": "assets/cards/lite/lite_026.webp"
+    }
+  },
+  {
+    "id": "lite_027",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "dilemma",
+    "title": "Переозвучка",
+    "prompt": "Чтобы все твои бытовые действия озвучивал спортивный комментатор или чтобы при твоём появлении играла музыка из заставки сериала?",
+    "type": "all",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_027",
+      "brief": "Microphone commentator and a dancing musical note",
+      "sheet": "lite_sheet_03",
+      "row": 3,
+      "column": 3,
+      "src": "assets/cards/lite/lite_027.webp"
+    }
+  },
+  {
+    "id": "lite_028",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "dilemma",
+    "title": "Бесплатная вкусняшка",
+    "prompt": "В 2027-м бесплатный кофе в любом месте или бесплатные десерты по выходным?",
+    "type": "all",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_028",
+      "brief": "Coffee cup and frosted cake in a friendly duel",
+      "sheet": "lite_sheet_04",
+      "row": 1,
+      "column": 1,
+      "src": "assets/cards/lite/lite_028.webp"
+    }
+  },
+  {
+    "id": "lite_029",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "dilemma",
+    "title": "Кнопка погоды",
+    "prompt": "Уметь вызывать идеальную погоду для прогулки или идеальную температуру в любой комнате?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_029",
+      "brief": "Weather remote controller between sun and thermometer",
+      "sheet": "lite_sheet_04",
+      "row": 1,
+      "column": 2,
+      "src": "assets/cards/lite/lite_029.webp"
+    }
+  },
+  {
+    "id": "lite_030",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "dilemma",
+    "title": "Суперсуббота",
+    "prompt": "Один идеальный день без телефона или день с телефоном, который умеет находить всё потерянное?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_030",
+      "brief": "Phone mascot with a magnifying glass facing a peaceful hammock",
+      "sheet": "lite_sheet_04",
+      "row": 1,
+      "column": 3,
+      "src": "assets/cards/lite/lite_030.webp"
+    }
+  },
+  {
+    "id": "lite_031",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "dilemma",
+    "title": "Сувенирный портал",
+    "prompt": "Взять домой один предмет из любого любимого фильма года или провести час внутри его декораций?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_031",
+      "brief": "Movie clapperboard opening a miniature magical doorway",
+      "sheet": "lite_sheet_04",
+      "row": 2,
+      "column": 1,
+      "src": "assets/cards/lite/lite_031.webp"
+    }
+  },
+  {
+    "id": "lite_032",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "nomination",
+    "title": "Министерство уюта",
+    "prompt": "Кто из компании лучше всего умеет превращать обычный вечер в приятный? Назови конкретную деталь.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "lite_032",
+      "brief": "Cozy lamp wearing a crown beside a blanket",
+      "sheet": "lite_sheet_04",
+      "row": 2,
+      "column": 2,
+      "src": "assets/cards/lite/lite_032.webp"
+    }
+  },
+  {
+    "id": "lite_033",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "nomination",
+    "title": "Гид без лицензии",
+    "prompt": "Кого бы вы отправили выбирать место для следующей общей прогулки? На счёт три укажите на кандидатов.",
+    "type": "vote",
+    "instruction": "При ничьей можно выбрать обоих.",
+    "intensity": 1,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "lite_033",
+      "brief": "Explorer compass mascot guiding tiny boots",
+      "sheet": "lite_sheet_04",
+      "row": 2,
+      "column": 3,
+      "src": "assets/cards/lite/lite_033.webp"
+    }
+  },
+  {
+    "id": "lite_034",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "nomination",
+    "title": "Человек с запасом",
+    "prompt": "Кто из присутствующих с наибольшей вероятностью достанет из сумки то, чего всем не хватает? Голосуйте и приведите пример.",
+    "type": "vote",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_034",
+      "brief": "Handbag mascot pulling out a useful umbrella and snacks",
+      "sheet": "lite_sheet_04",
+      "row": 3,
+      "column": 1,
+      "src": "assets/cards/lite/lite_034.webp"
+    }
+  },
+  {
+    "id": "lite_035",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "nomination",
+    "title": "Личный радиоэфир",
+    "prompt": "Кому из компании ты доверил бы составить плейлист на поездку? Какой трек ты от него ждёшь?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "lite_035",
+      "brief": "DJ cassette with headphones selecting music",
+      "sheet": "lite_sheet_04",
+      "row": 3,
+      "column": 2,
+      "src": "assets/cards/lite/lite_035.webp"
+    }
+  },
+  {
+    "id": "lite_036",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "nomination",
+    "title": "Амбассадор вкусного",
+    "prompt": "Кто вероятнее всех найдёт самое вкусное блюдо в незнакомом меню? Выберите одновременно и сравните версии.",
+    "type": "vote",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_036",
+      "brief": "Smiling menu mascot pointing to a delicious dish",
+      "sheet": "lite_sheet_04",
+      "row": 3,
+      "column": 3,
+      "src": "assets/cards/lite/lite_036.webp"
+    }
+  },
+  {
+    "id": "lite_037",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "nomination",
+    "title": "Добрый волшебник",
+    "prompt": "Поблагодари кого-то здесь за маленький жест, который тебе запомнился в этом году.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "lite_037",
+      "brief": "Little wizard star gifting a friend a flower",
+      "sheet": "lite_sheet_05",
+      "row": 1,
+      "column": 1,
+      "src": "assets/cards/lite/lite_037.webp"
+    }
+  },
+  {
+    "id": "lite_038",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "nomination",
+    "title": "Премия за атмосферу",
+    "prompt": "Кто из присутствующих умеет смешно рассказывать даже про поход в магазин? Назови любимую особенность его рассказов.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_038",
+      "brief": "Laughing shopping basket telling a story to popcorn",
+      "sheet": "lite_sheet_05",
+      "row": 1,
+      "column": 2,
+      "src": "assets/cards/lite/lite_038.webp"
+    }
+  },
+  {
+    "id": "lite_039",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "nomination",
+    "title": "Экспедиция в субботу",
+    "prompt": "Выбери того, с кем с удовольствием попробовал бы новый мастер-класс в 2027-м. Какой именно?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "lite_039",
+      "brief": "Paintbrush and compass setting out on a tiny adventure",
+      "sheet": "lite_sheet_05",
+      "row": 1,
+      "column": 3,
+      "src": "assets/cards/lite/lite_039.webp"
+    }
+  },
+  {
+    "id": "lite_040",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "roast",
+    "title": "Карманный персонаж",
+    "prompt": "Придумай человеку справа смешного, но симпатичного персонажа компьютерной игры на основе его любимого занятия.",
+    "type": "neighbor",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_040",
+      "brief": "Cute video-game hero figurine with hobby accessories",
+      "sheet": "lite_sheet_05",
+      "row": 2,
+      "column": 1,
+      "src": "assets/cards/lite/lite_040.webp"
+    }
+  },
+  {
+    "id": "lite_041",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "roast",
+    "title": "Новый логотип",
+    "prompt": "Если бы у твоего года был логотип из двух простых предметов, что бы на нём было? Объясни дизайн.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_041",
+      "brief": "Two abstract everyday objects forming a bold emblem",
+      "sheet": "lite_sheet_05",
+      "row": 2,
+      "column": 2,
+      "src": "assets/cards/lite/lite_041.webp"
+    }
+  },
+  {
+    "id": "lite_042",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "roast",
+    "title": "Модный показ",
+    "prompt": "Дай пафосное название самому обычному своему домашнему наряду 2026-го.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_042",
+      "brief": "Slipper mascot strutting down a fashion runway",
+      "sheet": "lite_sheet_05",
+      "row": 2,
+      "column": 3,
+      "src": "assets/cards/lite/lite_042.webp"
+    }
+  },
+  {
+    "id": "lite_043",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "roast",
+    "title": "Завод игрушек",
+    "prompt": "Выбери напарника. Придумайте друг другу коллекционную фигурку с двумя аксессуарами, которые отражают ваши привычки.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_043",
+      "brief": "Two toy figures holding quirky interchangeable accessories",
+      "sheet": "lite_sheet_05",
+      "row": 3,
+      "column": 1,
+      "src": "assets/cards/lite/lite_043.webp"
+    }
+  },
+  {
+    "id": "lite_044",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "roast",
+    "title": "Премиум-рутина",
+    "prompt": "Продай свою любимую бытовую мелочь как дорогущую люксовую услугу. У тебя 20 секунд.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_044",
+      "brief": "Fancy vacuum cleaner in a luxury velvet rope display",
+      "sheet": "lite_sheet_05",
+      "row": 3,
+      "column": 2,
+      "src": "assets/cards/lite/lite_044.webp"
+    }
+  },
+  {
+    "id": "lite_045",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "roast",
+    "title": "Великий музей селфи",
+    "prompt": "Представь, что обычное твоё селфи выставили в галерее. Придумай ему нелепое искусствоведческое название.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_045",
+      "brief": "Camera mascot with absurd framed selfie in gallery",
+      "sheet": "lite_sheet_05",
+      "row": 3,
+      "column": 3,
+      "src": "assets/cards/lite/lite_045.webp"
+    }
+  },
+  {
+    "id": "lite_046",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "roast",
+    "title": "Зоологический отчёт",
+    "prompt": "Какое дружелюбное животное напоминает человек справа, когда радуется выходным? Пусть он назовёт животное для тебя.",
+    "type": "neighbor",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_046",
+      "brief": "Happy weekend capybara wearing sunglasses",
+      "sheet": "lite_sheet_06",
+      "row": 1,
+      "column": 1,
+      "src": "assets/cards/lite/lite_046.webp"
+    }
+  },
+  {
+    "id": "lite_047",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "roast",
+    "title": "Реклама выходного",
+    "prompt": "Придумайте по одному рекламному слогану для своего типичного выходного 2026-го.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_047",
+      "brief": "Sun mascot holding a megaphone for a day off",
+      "sheet": "lite_sheet_06",
+      "row": 1,
+      "column": 2,
+      "src": "assets/cards/lite/lite_047.webp"
+    }
+  },
+  {
+    "id": "lite_048",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "task",
+    "title": "Звуковой эффект",
+    "prompt": "Изобрази звуком один предмет, который часто использовал в 2026-м. Остальные угадывают.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_048",
+      "brief": "Speaker mascot making funny sound waves",
+      "sheet": "lite_sheet_06",
+      "row": 1,
+      "column": 3,
+      "src": "assets/cards/lite/lite_048.webp"
+    }
+  },
+  {
+    "id": "lite_049",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "task",
+    "title": "Фотография вслепую",
+    "prompt": "Опиши забавную фотографию из своего года так, чтобы друзья представили её. Показывать оригинал необязательно.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_049",
+      "brief": "Camera with closed eyes describing a mystery snapshot",
+      "sheet": "lite_sheet_06",
+      "row": 2,
+      "column": 1,
+      "src": "assets/cards/lite/lite_049.webp"
+    }
+  },
+  {
+    "id": "lite_050",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "task",
+    "title": "Режиссёр на месте",
+    "prompt": "Выбери игрока: он называет любимое блюдо года, а ты озвучиваешь рекламу этого блюда голосом ведущего телемагазина.",
+    "type": "choose",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_050",
+      "brief": "TV presenter microphone selling a smiling dumpling",
+      "sheet": "lite_sheet_06",
+      "row": 2,
+      "column": 2,
+      "src": "assets/cards/lite/lite_050.webp"
+    }
+  },
+  {
+    "id": "lite_051",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "task",
+    "title": "Угадай эпоху",
+    "prompt": "Назови три вещи, которые ассоциируются у тебя с одним месяцем 2026-го. Пусть остальные угадают месяц.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_051",
+      "brief": "Calendar flipping through three tiny seasonal symbols",
+      "sheet": "lite_sheet_06",
+      "row": 2,
+      "column": 3,
+      "src": "assets/cards/lite/lite_051.webp"
+    }
+  },
+  {
+    "id": "lite_052",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "task",
+    "title": "Живой стикер",
+    "prompt": "На три секунды покажи лицом эмоцию, с которой ты обычно встречал пятницу. Пусть остальные предложат название стикера.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_052",
+      "brief": "Friday smiley face posing like a sticker",
+      "sheet": "lite_sheet_06",
+      "row": 3,
+      "column": 1,
+      "src": "assets/cards/lite/lite_052.webp"
+    }
+  },
+  {
+    "id": "lite_053",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "task",
+    "title": "Два голоса",
+    "prompt": "Выбери напарника и вместе за 20 секунд озвучьте диалог двух предметов, которые постоянно были рядом с вами в этом году.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "chaotic"
+    ],
+    "art": {
+      "key": "lite_053",
+      "brief": "Two talking household objects with shared microphone",
+      "sheet": "lite_sheet_06",
+      "row": 3,
+      "column": 2,
+      "src": "assets/cards/lite/lite_053.webp"
+    }
+  },
+  {
+    "id": "lite_054",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "task",
+    "title": "Слепой рейтинг",
+    "prompt": "Вслух расставь три вещи от самой любимой до наименее любимой: долгий завтрак, прогулка, сон без будильника. Остальные сначала угадывают твой порядок.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_054",
+      "brief": "Breakfast plate walking beside boot and sleeping pillow",
+      "sheet": "lite_sheet_06",
+      "row": 3,
+      "column": 3,
+      "src": "assets/cards/lite/lite_054.webp"
+    }
+  },
+  {
+    "id": "lite_055",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "task",
+    "title": "Микрокомплимент",
+    "prompt": "Выбери человека и скажи ему комплимент не про внешность, а про какое-то действие или привычку, которую замечал.",
+    "type": "choose",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "lite_055",
+      "brief": "A heart mascot giving a small shining compliment star",
+      "sheet": "lite_sheet_07",
+      "row": 1,
+      "column": 1,
+      "src": "assets/cards/lite/lite_055.webp"
+    }
+  },
+  {
+    "id": "lite_056",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "all",
+    "title": "Открытие сезона",
+    "prompt": "Каждый называет по одному фильму, игре, книге или сериалу, который стоит попробовать остальным.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "lite_056",
+      "brief": "Book gamepad and film reel high-fiving",
+      "sheet": "lite_sheet_07",
+      "row": 1,
+      "column": 2,
+      "src": "assets/cards/lite/lite_056.webp"
+    }
+  },
+  {
+    "id": "lite_057",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "all",
+    "title": "Чудо техники",
+    "prompt": "Каждый рассказывает про одну функцию телефона или приложения, которой реально пользовался весь год.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_057",
+      "brief": "Smartphone showing a helpful magic wand icon",
+      "sheet": "lite_sheet_07",
+      "row": 1,
+      "column": 3,
+      "src": "assets/cards/lite/lite_057.webp"
+    }
+  },
+  {
+    "id": "lite_058",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "all",
+    "title": "Своя погода",
+    "prompt": "Каждый называет месяц 2026-го, который хочется повторить по атмосфере, и объясняет почему.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "lite_058",
+      "brief": "Calendar hugging its favorite weather cloud",
+      "sheet": "lite_sheet_07",
+      "row": 2,
+      "column": 1,
+      "src": "assets/cards/lite/lite_058.webp"
+    }
+  },
+  {
+    "id": "lite_059",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "all",
+    "title": "Никогда не надоест",
+    "prompt": "По кругу: какое маленькое удовольствие вы готовы повторять хоть каждую неделю в 2027-м?",
+    "type": "all",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "lite_059",
+      "brief": "Tiny repeated treats circling a happy heart",
+      "sheet": "lite_sheet_07",
+      "row": 2,
+      "column": 2,
+      "src": "assets/cards/lite/lite_059.webp"
+    }
+  },
+  {
+    "id": "lite_060",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "all",
+    "title": "Ещё по одной истории",
+    "prompt": "Вспомните по одной фразе или шутке, которая часто звучала у вас в этом году. Контекст необязателен, но приветствуется.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_060",
+      "brief": "Two speech bubbles laughing around a table",
+      "sheet": "lite_sheet_07",
+      "row": 2,
+      "column": 3,
+      "src": "assets/cards/lite/lite_060.webp"
+    }
+  },
+  {
+    "id": "lite_061",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "all",
+    "title": "Антисписок дел",
+    "prompt": "Каждый называет одно необязательное дело, которое с радостью вычеркнет из идеального выходного.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_061",
+      "brief": "Checklist mascot crossing out a boring chore",
+      "sheet": "lite_sheet_07",
+      "row": 3,
+      "column": 1,
+      "src": "assets/cards/lite/lite_061.webp"
+    }
+  },
+  {
+    "id": "lite_062",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "all",
+    "title": "Общий плейлист",
+    "prompt": "По кругу назовите песню, под которую хорошо закончить эту встречу. Найдите вариант, который хочется включить всем.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "lite_062",
+      "brief": "A group of smiling musical notes holding a cassette",
+      "sheet": "lite_sheet_07",
+      "row": 3,
+      "column": 2,
+      "src": "assets/cards/lite/lite_062.webp"
+    }
+  },
+  {
+    "id": "lite_063",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "future",
+    "title": "Копилка приключений",
+    "prompt": "Назови одно недорогое приключение, которое хочешь устроить себе в 2027-м.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "lite_063",
+      "brief": "Piggy bank filled with little adventure tickets",
+      "sheet": "lite_sheet_07",
+      "row": 3,
+      "column": 3,
+      "src": "assets/cards/lite/lite_063.webp"
+    }
+  },
+  {
+    "id": "lite_064",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "future",
+    "title": "Идеальный вторник",
+    "prompt": "Придумай одну приятную мелочь для обычного буднего дня следующего года.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "lite_064",
+      "brief": "Coffee cup delivering a tiny flower to an ordinary weekday",
+      "sheet": "lite_sheet_08",
+      "row": 1,
+      "column": 1,
+      "src": "assets/cards/lite/lite_064.webp"
+    }
+  },
+  {
+    "id": "lite_065",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "future",
+    "title": "Традиция на подходе",
+    "prompt": "Предскажи смешную традицию, которая может появиться у вашей компании в 2027-м.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "lite_065",
+      "brief": "Three silly mascots starting a new ritual around a table",
+      "sheet": "lite_sheet_08",
+      "row": 1,
+      "column": 2,
+      "src": "assets/cards/lite/lite_065.webp"
+    }
+  },
+  {
+    "id": "lite_066",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "future",
+    "title": "Рекомендую себе",
+    "prompt": "Что хорошего из 2026-го ты хотел бы сознательно повторить в следующем году?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "lite_066",
+      "brief": "Calendar mascot carrying a treasured memory into a new doorway",
+      "sheet": "lite_sheet_08",
+      "row": 1,
+      "column": 3,
+      "src": "assets/cards/lite/lite_066.webp"
+    }
+  },
+  {
+    "id": "lite_067",
+    "edition": 2026,
+    "deck": "lite",
+    "category": "future",
+    "title": "До новой серии",
+    "prompt": "Каждый говорит, за какой момент сегодняшней встречи он бы поставил лайк. Закончите одним общим пожеланием на 2027-й.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 1,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "lite_067",
+      "brief": "Group of friendly mascots clinking cups beneath a glowing star",
+      "sheet": "lite_sheet_08",
+      "row": 2,
+      "column": 1,
+      "src": "assets/cards/lite/lite_067.webp"
+    }
+  }
+]

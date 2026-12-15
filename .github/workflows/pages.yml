@@ -20,10 +20,10 @@ jobs:
         run: |
           mkdir -p _site/assets/cards _site/assets/decor _site/assets/textures _site/data _site/scripts _site/styles
           cp index.html _site/
-          cp -r assets/cards/mid _site/assets/cards/
+          cp -r assets/cards/lite assets/cards/mid assets/cards/hard assets/cards/couple _site/assets/cards/
           cp -r assets/decor/* _site/assets/decor/
           cp -r assets/textures/* _site/assets/textures/
-          cp data/mid.json _site/data/
+          cp data/lite.json data/mid.json data/hard.json data/couple.json _site/data/
           cp scripts/app.js _site/scripts/
           cp styles/app.css styles/tokens.css _site/styles/
           touch _site/.nojekyll
@@ -39,3 +39,4 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+

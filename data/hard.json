@@ -1,0 +1,1504 @@
+[
+  {
+    "id": "hard_001",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "personal",
+    "title": "Сам себе мошенник",
+    "prompt": "Какую удобную ложь о себе ты в 2026-м продавал окружающим, а заодно и самому себе?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "spicy",
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_001",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_001.webp"
+    }
+  },
+  {
+    "id": "hard_002",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "personal",
+    "title": "Долбоёб с аргументами",
+    "prompt": "В каком вопросе ты упирался до последнего, хотя в глубине души уже понимал, что неправ?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny",
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_002",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_002.webp"
+    }
+  },
+  {
+    "id": "hard_003",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "personal",
+    "title": "Лицензия на зависть",
+    "prompt": "Чужому какому достижению ты в этом году завидовал? Чего тебе на самом деле хотелось для себя?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_003",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_003.webp"
+    }
+  },
+  {
+    "id": "hard_004",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "personal",
+    "title": "Продано за одобрение",
+    "prompt": "Что ты сделал ради чужого одобрения, хотя в одиночку выбрал бы совсем другое?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_004",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_004.webp"
+    }
+  },
+  {
+    "id": "hard_005",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "personal",
+    "title": "Премиум-отмазка",
+    "prompt": "Какую причину своей бездеятельности ты так хорошо отполировал, что она уже звучит как жизненная философия?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny",
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_005",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_005.webp"
+    }
+  },
+  {
+    "id": "hard_006",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "personal",
+    "title": "Цена принципов",
+    "prompt": "В какой ситуации ты поступился собственным принципом ради удобства, денег или внимания? Что ты теперь об этом думаешь?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_006",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_006.webp"
+    }
+  },
+  {
+    "id": "hard_007",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "personal",
+    "title": "Не тот человек",
+    "prompt": "Каким человеком ты пытался казаться в 2026-м? Что не совпадало с реальностью?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_007",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_007.webp"
+    }
+  },
+  {
+    "id": "hard_008",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "personal",
+    "title": "Непрошеный диагноз",
+    "prompt": "Какую свою привычку ты защищал словами «я просто такой», хотя это скорее мешало тебе самому?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "spicy",
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_008",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_008.webp"
+    }
+  },
+  {
+    "id": "hard_009",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "personal",
+    "title": "Дефицит яиц",
+    "prompt": "Какое решение ты не принял из страха, хотя вполне мог? Чего именно боялся?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "spicy",
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_009",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_009.webp"
+    }
+  },
+  {
+    "id": "hard_010",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "personal",
+    "title": "Чужая подписка",
+    "prompt": "Какое ожидание окружающих ты до сих пор выполняешь, не будучи уверенным, что оно вообще твоё?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_010",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_010.webp"
+    }
+  },
+  {
+    "id": "hard_011",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "personal",
+    "title": "Красивый пиздёж",
+    "prompt": "Какую часть своей жизни ты в этом году приукрашивал, потому что хотелось выглядеть успешнее или счастливее?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "spicy",
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_011",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_011.webp"
+    }
+  },
+  {
+    "id": "hard_012",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "personal",
+    "title": "Секретная симпатия",
+    "prompt": "Что тебе в 2026-м нравилось вопреки твоему привычному образу, репутации или заявлениям? Можно выбрать совершенно несерьёзную вещь.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny",
+      "spicy"
+    ],
+    "art": {
+      "key": "hard_012",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_012.webp"
+    }
+  },
+  {
+    "id": "hard_013",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "story",
+    "title": "Я же говорил",
+    "prompt": "Расскажи о случае, когда твоё предупреждение проигнорировали, всё пошло по пизде, а ты оказался прав. Как ты тогда себя повёл?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny",
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_013",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_013.webp"
+    }
+  },
+  {
+    "id": "hard_014",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "story",
+    "title": "Карма с доставкой",
+    "prompt": "Когда в этом году ты осуждал чужой поступок, а потом сам сделал что-то подозрительно похожее?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny",
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_014",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_014.webp"
+    }
+  },
+  {
+    "id": "hard_015",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "story",
+    "title": "Неудачный кастинг",
+    "prompt": "Расскажи о человеке или ситуации, которым ты приписал качества, которых там не оказалось. Имена не нужны.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_015",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_015.webp"
+    }
+  },
+  {
+    "id": "hard_016",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "story",
+    "title": "Извинение в черновиках",
+    "prompt": "Вспомни случай, когда стоило извиниться, но ты не сделал этого вовремя. Что тебя остановило?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_016",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_016.webp"
+    }
+  },
+  {
+    "id": "hard_017",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "story",
+    "title": "Полный контроль, ага",
+    "prompt": "Расскажи, как ты попытался всё проконтролировать и именно этим устроил себе дополнительные проблемы.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "hard_017",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_017.webp"
+    }
+  },
+  {
+    "id": "hard_018",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "story",
+    "title": "День финансового гения",
+    "prompt": "Какое решение с деньгами в этом году было эмоциональным, а потом ты придумал ему блестящее рациональное объяснение? Суммы не нужны.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny",
+      "spicy"
+    ],
+    "art": {
+      "key": "hard_018",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_018.webp"
+    }
+  },
+  {
+    "id": "hard_019",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "story",
+    "title": "Публичный сбой",
+    "prompt": "Расскажи о моменте, когда твоё желание выглядеть крутым дало обратный эффект. Выбери историю, над которой уже можешь смеяться.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "hard_019",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_019.webp"
+    }
+  },
+  {
+    "id": "hard_020",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "story",
+    "title": "Лишний раунд",
+    "prompt": "Вспомни спор, в котором ты продолжал побеждать уже после того, как понял, что победа ничего не даст.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_020",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_020.webp"
+    }
+  },
+  {
+    "id": "hard_021",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "story",
+    "title": "Не по сценарию",
+    "prompt": "Когда в 2026-м кто-то увидел тебя в совершенно непривычной роли? Расскажи, чем это закончилось.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "spicy",
+      "funny"
+    ],
+    "art": {
+      "key": "hard_021",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_021.webp"
+    }
+  },
+  {
+    "id": "hard_022",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "story",
+    "title": "Момент трезвости",
+    "prompt": "Вспомни момент, когда понял: проблема не в обстоятельствах или других людях, а в твоём собственном выборе. Что сделал после?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_022",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_022.webp"
+    }
+  },
+  {
+    "id": "hard_023",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "dilemma",
+    "title": "Правда с процентами",
+    "prompt": "Узнать все неприятные, но полезные отзывы о себе за год или никогда не узнать, что люди недоговаривали, зато жить спокойнее?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "spicy"
+    ],
+    "art": {
+      "key": "hard_023",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_023.webp"
+    }
+  },
+  {
+    "id": "hard_024",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "dilemma",
+    "title": "Богатый или свободный",
+    "prompt": "Получить в 2027-м вдвое больше денег, но вдвое меньше свободного времени, или наоборот? Что для тебя сейчас дороже?",
+    "type": "all",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_024",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_024.webp"
+    }
+  },
+  {
+    "id": "hard_025",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "dilemma",
+    "title": "Патч репутации",
+    "prompt": "Исправить одно своё решение, о котором никто не знает, или один чужой ошибочный вывод о тебе? Что важнее и почему?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_025",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_025.webp"
+    }
+  },
+  {
+    "id": "hard_026",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "dilemma",
+    "title": "Вечный правый",
+    "prompt": "Всегда знать, что ты прав, но не уметь убедить окружающих, или легко убеждать всех, но иногда ошибаться и не знать об этом?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "spicy"
+    ],
+    "art": {
+      "key": "hard_026",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_026.webp"
+    }
+  },
+  {
+    "id": "hard_027",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "dilemma",
+    "title": "Год без понтов",
+    "prompt": "На год лишиться возможности хвастаться достижениями или жаловаться на свои проблемы? Что сложнее?",
+    "type": "all",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny",
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_027",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_027.webp"
+    }
+  },
+  {
+    "id": "hard_028",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "dilemma",
+    "title": "Кнопка «не хочу»",
+    "prompt": "Научиться без вины отказывать всем или наконец просить помощь без стыда? Что полезнее после 2026-го?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_028",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_028.webp"
+    }
+  },
+  {
+    "id": "hard_029",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "dilemma",
+    "title": "Честный бонус",
+    "prompt": "Получить идеальную работу, которую никому нельзя описать, или идеальный образ жизни в соцсетях при совершенно обычной реальности?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "spicy"
+    ],
+    "art": {
+      "key": "hard_029",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_029.webp"
+    }
+  },
+  {
+    "id": "hard_030",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "dilemma",
+    "title": "Голый календарь",
+    "prompt": "Пусть близкие узнают, на что ты реально тратил время, или ты узнаешь, чего они от тебя ожидали, но не говорили? Что выберешь?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "spicy"
+    ],
+    "art": {
+      "key": "hard_030",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_030.webp"
+    }
+  },
+  {
+    "id": "hard_031",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "dilemma",
+    "title": "Разрыв шаблона",
+    "prompt": "В 2027-м потерять одну привычную гарантию ради важной мечты или отказаться от мечты ради стабильности? Назови условие, от которого зависит выбор.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_031",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_031.webp"
+    }
+  },
+  {
+    "id": "hard_032",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "nomination",
+    "title": "Министр самооправдания",
+    "prompt": "Кто из присутствующих мог бы убедительно защитить абсурдное решение в суде? Голосуем, затем он приводит пример своего безобидного решения.",
+    "type": "vote",
+    "instruction": "Не назначайте человеку реальный проступок; он выбирает пример сам.",
+    "intensity": 3,
+    "mood": [
+      "funny",
+      "spicy"
+    ],
+    "art": {
+      "key": "hard_032",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_032.webp"
+    }
+  },
+  {
+    "id": "hard_033",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "nomination",
+    "title": "Агент здравого смысла",
+    "prompt": "Кому из компании ты доверил бы сказать тебе неприятную правду, не устраивая спектакль? Объясни, почему именно ему.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "warm",
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_033",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_033.webp"
+    }
+  },
+  {
+    "id": "hard_034",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "nomination",
+    "title": "Король катастроф",
+    "prompt": "Кто вероятнее всех импровизирует, когда сорвался план? Покажите одновременно, затем названный игрок рассказывает, как спасал ситуацию.",
+    "type": "vote",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "hard_034",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_034.webp"
+    }
+  },
+  {
+    "id": "hard_035",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "nomination",
+    "title": "Оффлайн-версия",
+    "prompt": "Кому из присутствующих ты бы в 2027-м подарил неделю без обязательств? Скажи, что хорошего хотел бы ему этим дать.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "hard_035",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_035.webp"
+    }
+  },
+  {
+    "id": "hard_036",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "nomination",
+    "title": "Смена амплуа",
+    "prompt": "Выбери человека и назови качество, которое у него проявилось за год и удивило тебя в хорошем смысле.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "hard_036",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_036.webp"
+    }
+  },
+  {
+    "id": "hard_037",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "nomination",
+    "title": "Холодная голова",
+    "prompt": "Кого из компании ты позвал бы на сложный разговор как независимого советника? Объясни, какое его качество тебе помогло бы.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_037",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_037.webp"
+    }
+  },
+  {
+    "id": "hard_038",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "nomination",
+    "title": "Талант без монетизации",
+    "prompt": "Назови человека здесь, у которого есть смешной или полезный талант, способный стать совершенно нелепым бизнесом. Предложи ему концепцию.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "hard_038",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_038.webp"
+    }
+  },
+  {
+    "id": "hard_039",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "nomination",
+    "title": "Взрослый в комнате",
+    "prompt": "Кто из присутствующих чаще всего способен признать ошибку и не превращать это в трагедию? Голосуйте и назовите конкретное доброе наблюдение.",
+    "type": "vote",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "warm",
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_039",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_039.webp"
+    }
+  },
+  {
+    "id": "hard_040",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "roast",
+    "title": "Персональный редфлаг",
+    "prompt": "Придумай себе шуточный редфлаг, основанный на безобидной привычке года, и объясни, почему с ним всё-таки можно жить.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny",
+      "spicy"
+    ],
+    "art": {
+      "key": "hard_040",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_040.webp"
+    }
+  },
+  {
+    "id": "hard_041",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "roast",
+    "title": "Отдел кадров ада",
+    "prompt": "Составь вслух резюме на должность, в которой твоя самая нелепая черта 2026-го была бы ключевой компетенцией.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "hard_041",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_041.webp"
+    }
+  },
+  {
+    "id": "hard_042",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "roast",
+    "title": "Капитализация херни",
+    "prompt": "Выбери напарника: каждый называет одну свою безобидную отмазку года, второй продаёт её как дорогой консалтинг. Затем поменяйтесь.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny",
+      "spicy"
+    ],
+    "art": {
+      "key": "hard_042",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_042.webp"
+    }
+  },
+  {
+    "id": "hard_043",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "roast",
+    "title": "Пять стадий пиздеца",
+    "prompt": "Опиши свой типичный способ справляться с сорванным планом как пять стадий абсолютно неофициальной психологической теории.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "hard_043",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_043.webp"
+    }
+  },
+  {
+    "id": "hard_044",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "roast",
+    "title": "Собеседование у себя",
+    "prompt": "Сыграй за январскую версию себя, которая устраивает декабрьской собеседование на должность взрослого человека. Задай себе два неудобных вопроса и ответь.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny",
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_044",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_044.webp"
+    }
+  },
+  {
+    "id": "hard_045",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "roast",
+    "title": "Бренд-амбассадор хаоса",
+    "prompt": "Назови безобидную привычку человека справа, которую он сам считает смешной. Придумай для неё рекламную кампанию, а он утверждает или редактирует слоган.",
+    "type": "neighbor",
+    "instruction": "Если не знаешь такой привычки, прорекламируй свою.",
+    "intensity": 3,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "hard_045",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_045.webp"
+    }
+  },
+  {
+    "id": "hard_046",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "roast",
+    "title": "Антигуру",
+    "prompt": "Произнеси мини-лекцию «Как гарантированно всё усложнить» на основе одной собственной ошибки 2026-го.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny",
+      "spicy"
+    ],
+    "art": {
+      "key": "hard_046",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_046.webp"
+    }
+  },
+  {
+    "id": "hard_047",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "roast",
+    "title": "Три звезды из пяти",
+    "prompt": "Оцени не себя, а одну свою привычку года как услугу: плюсы, минусы и почему поддержка клиентов не отвечает.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "hard_047",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_047.webp"
+    }
+  },
+  {
+    "id": "hard_048",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "task",
+    "title": "Перекрёстный допрос",
+    "prompt": "Выбери игрока: он задаёт тебе два уточняющих вопроса про один безобидный фейл, который ты сам назовёшь. Отвечай как подозреваемый в детективной комедии.",
+    "type": "choose",
+    "instruction": "Любой вопрос можно пропустить.",
+    "intensity": 3,
+    "mood": [
+      "funny",
+      "spicy"
+    ],
+    "art": {
+      "key": "hard_048",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_048.webp"
+    }
+  },
+  {
+    "id": "hard_049",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "task",
+    "title": "Без корпоративного языка",
+    "prompt": "Назови одну проблему года так, как объяснил бы её на совещании. Теперь повтори максимально человеческим языком, без оправданий.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny",
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_049",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_049.webp"
+    }
+  },
+  {
+    "id": "hard_050",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "task",
+    "title": "Секретный режиссёр",
+    "prompt": "Выбери игрока: пусть назовёт свою странную привычку. Твоя задача — за 20 секунд изобразить её как трейлер психологического триллера без личных выпадов.",
+    "type": "choose",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "hard_050",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_050.webp"
+    }
+  },
+  {
+    "id": "hard_051",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "task",
+    "title": "Сделка с собой",
+    "prompt": "Назови одно обещание, которое нарушал весь год. За 30 секунд предложи себе реалистичную сделку на январь вместо громкого обещания.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_051",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_051.webp"
+    }
+  },
+  {
+    "id": "hard_052",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "task",
+    "title": "Неприлично хороший комплимент",
+    "prompt": "Выбери человека и скажи, какое его реальное качество вызывает у тебя уважение, даже если ты редко это признаёшь. Без «но» и сарказма.",
+    "type": "choose",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "hard_052",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_052.webp"
+    }
+  },
+  {
+    "id": "hard_053",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "task",
+    "title": "Драма без бюджета",
+    "prompt": "Выберите с напарником по одной своей мелкой претензии к 2026-му и сыграйте пафосную сцену, будто обсуждаете конец вселенной.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "chaotic",
+      "funny"
+    ],
+    "art": {
+      "key": "hard_053",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_053.webp"
+    }
+  },
+  {
+    "id": "hard_054",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "task",
+    "title": "Угадай мой косяк",
+    "prompt": "Назови три правдоподобных безобидных промаха, два выдуманных и один настоящий. Компания угадывает реальный, затем ты раскрываешь его.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "hard_054",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_054.webp"
+    }
+  },
+  {
+    "id": "hard_055",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "task",
+    "title": "Минутный камбэк",
+    "prompt": "Расскажи о неудаче, а затем за 20 секунд озвучь её как мотивационный спич настолько самоуверенного коуча, что самому смешно.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny",
+      "spicy"
+    ],
+    "art": {
+      "key": "hard_055",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_055.webp"
+    }
+  },
+  {
+    "id": "hard_056",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "all",
+    "title": "Доза кринжа",
+    "prompt": "Каждый называет одно модное явление, в которое втянулся в 2026-м, хотя сначала над ним смеялся.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "hard_056",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_056.webp"
+    }
+  },
+  {
+    "id": "hard_057",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "all",
+    "title": "Неудобный апгрейд",
+    "prompt": "По кругу: какую правду о себе вы поняли за год и теперь не сможете развидеть? Каждый выбирает комфортную тему.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_057",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_057.webp"
+    }
+  },
+  {
+    "id": "hard_058",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "all",
+    "title": "Ложная экономия",
+    "prompt": "Каждый называет одну попытку сэкономить время, деньги или нервы, которая в итоге стоила больше, чем прямое решение.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny",
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_058",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_058.webp"
+    }
+  },
+  {
+    "id": "hard_059",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "all",
+    "title": "Нахуй идеальность",
+    "prompt": "Что каждый из вас перестал делать идеально и обнаружил, что мир от этого не рухнул?",
+    "type": "all",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny",
+      "warm"
+    ],
+    "art": {
+      "key": "hard_059",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_059.webp"
+    }
+  },
+  {
+    "id": "hard_060",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "all",
+    "title": "Сраный алгоритм",
+    "prompt": "Какую вещь вы делали по инерции, будто алгоритм решал за вас? Каждый называет один пример и вариант поинтереснее.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_060",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_060.webp"
+    }
+  },
+  {
+    "id": "hard_061",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "all",
+    "title": "Разговор, которого не было",
+    "prompt": "Каждый называет тему, о которой хотел бы чаще говорить с близкими в 2027-м. Раскрывать личные подробности не нужно.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "warm",
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_061",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_061.webp"
+    }
+  },
+  {
+    "id": "hard_062",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "all",
+    "title": "Своя цена успеха",
+    "prompt": "Каждый называет одну вещь, которую больше не готов приносить в жертву ради достижений.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_062",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_062.webp"
+    }
+  },
+  {
+    "id": "hard_063",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "future",
+    "title": "Радикальный отказ",
+    "prompt": "От какого добровольного обязательства ты готов отказаться в 2027-м, если перестанешь бояться выглядеть плохим человеком?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_063",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_063.webp"
+    }
+  },
+  {
+    "id": "hard_064",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "future",
+    "title": "План без пиздежа",
+    "prompt": "Назови одно действие, которое сделаешь в январе вместо очередного обещания «с понедельника всё изменится». Какой самый маленький первый шаг?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_064",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_064.webp"
+    }
+  },
+  {
+    "id": "hard_065",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "future",
+    "title": "Прогноз от циника",
+    "prompt": "Предскажи, какая твоя нынешняя уверенность через год окажется смешной. Что может заставить тебя поменять мнение?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "funny",
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_065",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_065.webp"
+    }
+  },
+  {
+    "id": "hard_066",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "future",
+    "title": "Роскошь быть собой",
+    "prompt": "Какой неудобный для окружающих, но здоровый для тебя выбор ты хотел бы позволить себе в следующем году?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_066",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_066.webp"
+    }
+  },
+  {
+    "id": "hard_067",
+    "edition": 2026,
+    "deck": "hard",
+    "category": "future",
+    "title": "Закрытие сезона",
+    "prompt": "Каждый говорит одну вещь, за которую прощает себя в 2026-м, и одну, за которую хочет себе сказать спасибо. Можно ответить только на вторую.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 3,
+    "mood": [
+      "warm",
+      "reflective"
+    ],
+    "art": {
+      "key": "hard_067",
+      "brief": null,
+      "sheet": null,
+      "row": null,
+      "column": null,
+      "src": "assets/cards/hard/hard_067.webp"
+    }
+  }
+]
