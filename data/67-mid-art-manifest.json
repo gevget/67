@@ -1,0 +1,554 @@
+{
+  "edition": 2026,
+  "deck": "mid",
+  "grid": {
+    "rows": 3,
+    "columns": 3
+  },
+  "sheets": [
+    {
+      "id": "mid_sheet_01",
+      "cells": [
+        {
+          "id": "mid_001",
+          "row": 1,
+          "column": 1,
+          "brief": "A smug brain mascot lecturing from a sofa while ignoring its own instruction manual",
+          "src": "assets/cards/mid/mid_001.webp"
+        },
+        {
+          "id": "mid_002",
+          "row": 1,
+          "column": 2,
+          "brief": "A tiny proud trophy wearing a huge medal and oversized boots",
+          "src": "assets/cards/mid/mid_002.webp"
+        },
+        {
+          "id": "mid_003",
+          "row": 1,
+          "column": 3,
+          "brief": "A wallet mascot hugging a ridiculous glittery rubber duck as banknotes flutter",
+          "src": "assets/cards/mid/mid_003.webp"
+        },
+        {
+          "id": "mid_004",
+          "row": 2,
+          "column": 1,
+          "brief": "A calendar mascot feeding its pages into a hungry clock with teeth",
+          "src": "assets/cards/mid/mid_004.webp"
+        },
+        {
+          "id": "mid_005",
+          "row": 2,
+          "column": 2,
+          "brief": "A nervous battery mascot lifting a gigantic barbell shaped like a lightning bolt",
+          "src": "assets/cards/mid/mid_005.webp"
+        },
+        {
+          "id": "mid_006",
+          "row": 2,
+          "column": 3,
+          "brief": "A brain mascot with a miniature tornado in a transparent thought bubble and one bored eye",
+          "src": "assets/cards/mid/mid_006.webp"
+        },
+        {
+          "id": "mid_007",
+          "row": 3,
+          "column": 1,
+          "brief": "A relaxed mirror mascot dropping a heavy tangled ball of worries",
+          "src": "assets/cards/mid/mid_007.webp"
+        },
+        {
+          "id": "mid_008",
+          "row": 3,
+          "column": 2,
+          "brief": "A smiling slipper mascot hugging a tiny glowing sun",
+          "src": "assets/cards/mid/mid_008.webp"
+        },
+        {
+          "id": "mid_009",
+          "row": 3,
+          "column": 3,
+          "brief": "A remote control mascot proudly displaying a crooked oversized button without lettering",
+          "src": "assets/cards/mid/mid_009.webp"
+        }
+      ]
+    },
+    {
+      "id": "mid_sheet_02",
+      "cells": [
+        {
+          "id": "mid_010",
+          "row": 1,
+          "column": 1,
+          "brief": "A heroic toothbrush mascot posing on a bathroom pedestal with a dramatic cape",
+          "src": "assets/cards/mid/mid_010.webp"
+        },
+        {
+          "id": "mid_011",
+          "row": 1,
+          "column": 2,
+          "brief": "A suitcase mascot gently releasing a balloon shaped like a distant castle",
+          "src": "assets/cards/mid/mid_011.webp"
+        },
+        {
+          "id": "mid_012",
+          "row": 1,
+          "column": 3,
+          "brief": "A two-headed mushroom mascot arguing with its own miniature reflection",
+          "src": "assets/cards/mid/mid_012.webp"
+        },
+        {
+          "id": "mid_013",
+          "row": 2,
+          "column": 1,
+          "brief": "A panicking television mascot tangled in a curling film reel",
+          "src": "assets/cards/mid/mid_013.webp"
+        },
+        {
+          "id": "mid_014",
+          "row": 2,
+          "column": 2,
+          "brief": "A blueprint mascot watching a tiny cardboard rocket collapse",
+          "src": "assets/cards/mid/mid_014.webp"
+        },
+        {
+          "id": "mid_015",
+          "row": 2,
+          "column": 3,
+          "brief": "A shy streetlamp mascot offering a flower to a passing little boot",
+          "src": "assets/cards/mid/mid_015.webp"
+        },
+        {
+          "id": "mid_016",
+          "row": 3,
+          "column": 1,
+          "brief": "A telephone handset mascot with one eye twitching and a knotted cord",
+          "src": "assets/cards/mid/mid_016.webp"
+        },
+        {
+          "id": "mid_017",
+          "row": 3,
+          "column": 2,
+          "brief": "A grocery bag mascot navigating a tiny maze of shopping carts",
+          "src": "assets/cards/mid/mid_017.webp"
+        },
+        {
+          "id": "mid_018",
+          "row": 3,
+          "column": 3,
+          "brief": "A cassette mascot cradling a tiny glowing diorama of friends around a table",
+          "src": "assets/cards/mid/mid_018.webp"
+        }
+      ]
+    },
+    {
+      "id": "mid_sheet_03",
+      "cells": [
+        {
+          "id": "mid_019",
+          "row": 1,
+          "column": 1,
+          "brief": "A triumphant wrench mascot standing atop a defeated tangled hose",
+          "src": "assets/cards/mid/mid_019.webp"
+        },
+        {
+          "id": "mid_020",
+          "row": 1,
+          "column": 2,
+          "brief": "A grinning domino mascot accidentally toppling a miniature tower",
+          "src": "assets/cards/mid/mid_020.webp"
+        },
+        {
+          "id": "mid_021",
+          "row": 1,
+          "column": 3,
+          "brief": "A sleepy pillow mascot stepping through a doorway into an exuberant tiny party",
+          "src": "assets/cards/mid/mid_021.webp"
+        },
+        {
+          "id": "mid_022",
+          "row": 2,
+          "column": 1,
+          "brief": "A tiny shoe mascot standing beside a branching track of enormous footprints",
+          "src": "assets/cards/mid/mid_022.webp"
+        },
+        {
+          "id": "mid_023",
+          "row": 2,
+          "column": 2,
+          "brief": "A gamepad mascot balancing a rewind spool and a hammock on a seesaw",
+          "src": "assets/cards/mid/mid_023.webp"
+        },
+        {
+          "id": "mid_024",
+          "row": 2,
+          "column": 3,
+          "brief": "A cassette and a noodle bowl mascot competing in an absurd musical duel",
+          "src": "assets/cards/mid/mid_024.webp"
+        },
+        {
+          "id": "mid_025",
+          "row": 3,
+          "column": 1,
+          "brief": "A phone mascot hiding behind a brain mascot holding a megaphone",
+          "src": "assets/cards/mid/mid_025.webp"
+        },
+        {
+          "id": "mid_026",
+          "row": 3,
+          "column": 2,
+          "brief": "A three-armed battery mascot offering an hourglass, a coin and a tangled nerve-like spring",
+          "src": "assets/cards/mid/mid_026.webp"
+        },
+        {
+          "id": "mid_027",
+          "row": 3,
+          "column": 3,
+          "brief": "A mirror mascot choosing between a cracked lens and a hidden gold star",
+          "src": "assets/cards/mid/mid_027.webp"
+        }
+      ]
+    },
+    {
+      "id": "mid_sheet_04",
+      "cells": [
+        {
+          "id": "mid_028",
+          "row": 1,
+          "column": 1,
+          "brief": "A film projector mascot holding two little scenes, solitary sunshine and friends under a cloud",
+          "src": "assets/cards/mid/mid_028.webp"
+        },
+        {
+          "id": "mid_029",
+          "row": 1,
+          "column": 2,
+          "brief": "A three-faced service bell mascot wearing a chef hat, driving cap and headset",
+          "src": "assets/cards/mid/mid_029.webp"
+        },
+        {
+          "id": "mid_030",
+          "row": 1,
+          "column": 3,
+          "brief": "An embarrassed eraser mascot shielding its face from a crowd of blank-eyed ghosts",
+          "src": "assets/cards/mid/mid_030.webp"
+        },
+        {
+          "id": "mid_031",
+          "row": 2,
+          "column": 1,
+          "brief": "A future doorway mascot holding two sealed envelopes with abstract symbols only",
+          "src": "assets/cards/mid/mid_031.webp"
+        },
+        {
+          "id": "mid_032",
+          "row": 2,
+          "column": 2,
+          "brief": "A trophy mascot in a crooked tie smiling as its tiny stage falls apart",
+          "src": "assets/cards/mid/mid_032.webp"
+        },
+        {
+          "id": "mid_033",
+          "row": 2,
+          "column": 3,
+          "brief": "A heart mascot charging a second little heart through a bright curly cable",
+          "src": "assets/cards/mid/mid_033.webp"
+        },
+        {
+          "id": "mid_034",
+          "row": 3,
+          "column": 1,
+          "brief": "A suitcase mascot riding a runaway shopping cart with a loaf of bread",
+          "src": "assets/cards/mid/mid_034.webp"
+        },
+        {
+          "id": "mid_035",
+          "row": 3,
+          "column": 2,
+          "brief": "A modest little star mascot receiving a giant spotlight from a friendly lamp",
+          "src": "assets/cards/mid/mid_035.webp"
+        },
+        {
+          "id": "mid_036",
+          "row": 3,
+          "column": 3,
+          "brief": "A frantic toolbox mascot wearing a tiny superhero cape and juggling bandages",
+          "src": "assets/cards/mid/mid_036.webp"
+        }
+      ]
+    },
+    {
+      "id": "mid_sheet_05",
+      "cells": [
+        {
+          "id": "mid_037",
+          "row": 1,
+          "column": 1,
+          "brief": "Two boot mascots peeking at a mysterious colorful open door",
+          "src": "assets/cards/mid/mid_037.webp"
+        },
+        {
+          "id": "mid_038",
+          "row": 1,
+          "column": 2,
+          "brief": "A laughing phone mascot with a rubbery face reflected in a crowd of smaller screens",
+          "src": "assets/cards/mid/mid_038.webp"
+        },
+        {
+          "id": "mid_039",
+          "row": 1,
+          "column": 3,
+          "brief": "A caterpillar mascot proudly admiring its newly sprouted roller-skate wings",
+          "src": "assets/cards/mid/mid_039.webp"
+        },
+        {
+          "id": "mid_040",
+          "row": 2,
+          "column": 1,
+          "brief": "A television mascot wearing a director beret and holding a tiny clapperboard without text",
+          "src": "assets/cards/mid/mid_040.webp"
+        },
+        {
+          "id": "mid_041",
+          "row": 2,
+          "column": 2,
+          "brief": "A glitchy robot mascot with a new shiny arm and one comically mismatched wheel",
+          "src": "assets/cards/mid/mid_041.webp"
+        },
+        {
+          "id": "mid_042",
+          "row": 2,
+          "column": 3,
+          "brief": "Two screaming newspaper mascots with blank graphic blocks and oversized microphones",
+          "src": "assets/cards/mid/mid_042.webp"
+        },
+        {
+          "id": "mid_043",
+          "row": 3,
+          "column": 1,
+          "brief": "A battered delivery box mascot holding crooked stars and a tiny torn ribbon",
+          "src": "assets/cards/mid/mid_043.webp"
+        },
+        {
+          "id": "mid_044",
+          "row": 3,
+          "column": 2,
+          "brief": "A sock mascot and a coffee mug mascot striking absurd superhero poses",
+          "src": "assets/cards/mid/mid_044.webp"
+        },
+        {
+          "id": "mid_045",
+          "row": 3,
+          "column": 3,
+          "brief": "A tiny bent spoon mascot displayed inside a grand museum glass case",
+          "src": "assets/cards/mid/mid_045.webp"
+        }
+      ]
+    },
+    {
+      "id": "mid_sheet_06",
+      "cells": [
+        {
+          "id": "mid_046",
+          "row": 1,
+          "column": 1,
+          "brief": "A perfume bottle mascot emitting tiny clouds shaped like coffee, chaos and a pillow",
+          "src": "assets/cards/mid/mid_046.webp"
+        },
+        {
+          "id": "mid_047",
+          "row": 1,
+          "column": 2,
+          "brief": "A sleepy alarm clock mascot in a lawyer wig presenting a tiny blanket as evidence",
+          "src": "assets/cards/mid/mid_047.webp"
+        },
+        {
+          "id": "mid_048",
+          "row": 1,
+          "column": 3,
+          "brief": "A wallet mascot wearing a flashy founder turtleneck pitching a ridiculous spring-loaded banana",
+          "src": "assets/cards/mid/mid_048.webp"
+        },
+        {
+          "id": "mid_049",
+          "row": 2,
+          "column": 1,
+          "brief": "A sports microphone mascot with wild eyes and a tiny waving flag without symbols",
+          "src": "assets/cards/mid/mid_049.webp"
+        },
+        {
+          "id": "mid_050",
+          "row": 2,
+          "column": 2,
+          "brief": "A camera mascot ejecting a surreal snapshot of a chair wearing sunglasses",
+          "src": "assets/cards/mid/mid_050.webp"
+        },
+        {
+          "id": "mid_051",
+          "row": 2,
+          "column": 3,
+          "brief": "Two mismatched speech bubble mascots exchanging tangled abstract shapes without letters",
+          "src": "assets/cards/mid/mid_051.webp"
+        },
+        {
+          "id": "mid_052",
+          "row": 3,
+          "column": 1,
+          "brief": "A rubber-hose mime mascot acting out a battle with a stubborn alarm clock",
+          "src": "assets/cards/mid/mid_052.webp"
+        },
+        {
+          "id": "mid_053",
+          "row": 3,
+          "column": 2,
+          "brief": "A heart mascot presenting a gift box with a miniature hammock popping out",
+          "src": "assets/cards/mid/mid_053.webp"
+        },
+        {
+          "id": "mid_054",
+          "row": 3,
+          "column": 3,
+          "brief": "Two cassette mascots sharing a microphone beside a tiny film projector",
+          "src": "assets/cards/mid/mid_054.webp"
+        }
+      ]
+    },
+    {
+      "id": "mid_sheet_07",
+      "cells": [
+        {
+          "id": "mid_055",
+          "row": 1,
+          "column": 1,
+          "brief": "A dancing cassette mascot with a miniature glowing memory scene inside its window",
+          "src": "assets/cards/mid/mid_055.webp"
+        },
+        {
+          "id": "mid_056",
+          "row": 1,
+          "column": 2,
+          "brief": "A gang of tiny pillow mascots lounging on a conveyor belt",
+          "src": "assets/cards/mid/mid_056.webp"
+        },
+        {
+          "id": "mid_057",
+          "row": 1,
+          "column": 3,
+          "brief": "A deflating balloon mascot with a comically oversized crown",
+          "src": "assets/cards/mid/mid_057.webp"
+        },
+        {
+          "id": "mid_058",
+          "row": 2,
+          "column": 1,
+          "brief": "An open umbrella mascot catching tiny glowing gifts from a cloud",
+          "src": "assets/cards/mid/mid_058.webp"
+        },
+        {
+          "id": "mid_059",
+          "row": 2,
+          "column": 2,
+          "brief": "A remote control mascot smashing a comically annoying squeaky toy with a tiny stop paddle",
+          "src": "assets/cards/mid/mid_059.webp"
+        },
+        {
+          "id": "mid_060",
+          "row": 2,
+          "column": 3,
+          "brief": "A satellite dish mascot catching a tiny floating heart signal",
+          "src": "assets/cards/mid/mid_060.webp"
+        },
+        {
+          "id": "mid_061",
+          "row": 3,
+          "column": 1,
+          "brief": "A friendly creature with six arms offering a book, headphones, a shoe and a tiny plant",
+          "src": "assets/cards/mid/mid_061.webp"
+        },
+        {
+          "id": "mid_062",
+          "row": 3,
+          "column": 2,
+          "brief": "A calendar mascot swapping a shiny crown for a cozy cup",
+          "src": "assets/cards/mid/mid_062.webp"
+        },
+        {
+          "id": "mid_063",
+          "row": 3,
+          "column": 3,
+          "brief": "A suitcase mascot kicking an unwanted heavy brick out of its open lid",
+          "src": "assets/cards/mid/mid_063.webp"
+        }
+      ]
+    },
+    {
+      "id": "mid_sheet_08",
+      "cells": [
+        {
+          "id": "mid_064",
+          "row": 1,
+          "column": 1,
+          "brief": "A crystal ball mascot with a delighted face showing tiny friends riding a ridiculous giant snail",
+          "src": "assets/cards/mid/mid_064.webp"
+        },
+        {
+          "id": "mid_065",
+          "row": 1,
+          "column": 2,
+          "brief": "A happy battery mascot relaxing in a hammock between two little palms",
+          "src": "assets/cards/mid/mid_065.webp"
+        },
+        {
+          "id": "mid_066",
+          "row": 1,
+          "column": 3,
+          "brief": "A smiling doorway mascot holding a little heart-shaped party horn and a sparkling glass of water",
+          "src": "assets/cards/mid/mid_066.webp"
+        },
+        {
+          "id": "mid_067",
+          "row": 2,
+          "column": 1,
+          "brief": "A group of mismatched heart, mushroom, cassette and boot mascots stepping into a bright future doorway",
+          "src": "assets/cards/mid/mid_067.webp"
+        },
+        {
+          "id": null,
+          "row": 2,
+          "column": 2,
+          "brief": null,
+          "src": null
+        },
+        {
+          "id": null,
+          "row": 2,
+          "column": 3,
+          "brief": null,
+          "src": null
+        },
+        {
+          "id": null,
+          "row": 3,
+          "column": 1,
+          "brief": null,
+          "src": null
+        },
+        {
+          "id": null,
+          "row": 3,
+          "column": 2,
+          "brief": null,
+          "src": null
+        },
+        {
+          "id": null,
+          "row": 3,
+          "column": 3,
+          "brief": null,
+          "src": null
+        }
+      ]
+    }
+  ]
+}

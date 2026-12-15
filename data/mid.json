@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "mid_001",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "personal",
+    "title": "Диванный эксперт",
+    "prompt": "Какой совет ты раздавал весь 2026-й, хотя сам ему ни разу не последовал?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny",
+      "reflective"
+    ],
+    "art": {
+      "key": "mid_001",
+      "brief": "A smug brain mascot lecturing from a sofa while ignoring its own instruction manual",
+      "sheet": "mid_sheet_01",
+      "row": 1,
+      "column": 1,
+      "src": "assets/cards/mid/mid_001.webp"
+    }
+  },
+  {
+    "id": "mid_002",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "personal",
+    "title": "Тихая победа",
+    "prompt": "За что ты бы вручил себе медаль, хотя для остальных это вообще не достижение?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective",
+      "warm"
+    ],
+    "art": {
+      "key": "mid_002",
+      "brief": "A tiny proud trophy wearing a huge medal and oversized boots",
+      "sheet": "mid_sheet_01",
+      "row": 1,
+      "column": 2,
+      "src": "assets/cards/mid/mid_002.webp"
+    }
+  },
+  {
+    "id": "mid_003",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "personal",
+    "title": "Деньги на ветер",
+    "prompt": "Какая твоя покупка года выглядит как финансовая ошибка, но ты всё равно готов её защищать?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "mid_003",
+      "brief": "A wallet mascot hugging a ridiculous glittery rubber duck as banknotes flutter",
+      "sheet": "mid_sheet_01",
+      "row": 1,
+      "column": 3,
+      "src": "assets/cards/mid/mid_003.webp"
+    }
+  },
+  {
+    "id": "mid_004",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "personal",
+    "title": "Бесплатная подписка",
+    "prompt": "Кому или чему ты весь год бесплатно отдавал своё время, хотя давно пора было отменить подписку?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "mid_004",
+      "brief": "A calendar mascot feeding its pages into a hungry clock with teeth",
+      "sheet": "mid_sheet_01",
+      "row": 2,
+      "column": 1,
+      "src": "assets/cards/mid/mid_004.webp"
+    }
+  },
+  {
+    "id": "mid_005",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "personal",
+    "title": "Я вообще-то могу",
+    "prompt": "Что ты сделал в этом году, хотя январская версия тебя была уверена, что не справится?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm",
+      "reflective"
+    ],
+    "art": {
+      "key": "mid_005",
+      "brief": "A nervous battery mascot lifting a gigantic barbell shaped like a lightning bolt",
+      "sheet": "mid_sheet_01",
+      "row": 2,
+      "column": 2,
+      "src": "assets/cards/mid/mid_005.webp"
+    }
+  },
+  {
+    "id": "mid_006",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "personal",
+    "title": "Нейрослоп в голове",
+    "prompt": "Какую мысль ты в этом году разогнал до масштабов катастрофы, а в реальности всё оказалось хернёй?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny",
+      "chaotic"
+    ],
+    "art": {
+      "key": "mid_006",
+      "brief": "A brain mascot with a miniature tornado in a transparent thought bubble and one bored eye",
+      "sheet": "mid_sheet_01",
+      "row": 2,
+      "column": 3,
+      "src": "assets/cards/mid/mid_006.webp"
+    }
+  },
+  {
+    "id": "mid_007",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "personal",
+    "title": "Перестало ебать",
+    "prompt": "О чём ты раньше сильно переживал, а в этом году наконец перестал? Что изменилось?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "mid_007",
+      "brief": "A relaxed mirror mascot dropping a heavy tangled ball of worries",
+      "sheet": "mid_sheet_01",
+      "row": 3,
+      "column": 1,
+      "src": "assets/cards/mid/mid_007.webp"
+    }
+  },
+  {
+    "id": "mid_008",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "personal",
+    "title": "Мелочь, а живу",
+    "prompt": "Какая маленькая вещь или привычка неожиданно сделала твою жизнь приятнее?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "mid_008",
+      "brief": "A smiling slipper mascot hugging a tiny glowing sun",
+      "sheet": "mid_sheet_01",
+      "row": 3,
+      "column": 2,
+      "src": "assets/cards/mid/mid_008.webp"
+    }
+  },
+  {
+    "id": "mid_009",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "personal",
+    "title": "Заводские настройки",
+    "prompt": "Какую черту своего характера ты пытался исправить, а потом понял, что она тебе вообще-то помогает?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "mid_009",
+      "brief": "A remote control mascot proudly displaying a crooked oversized button without lettering",
+      "sheet": "mid_sheet_01",
+      "row": 3,
+      "column": 3,
+      "src": "assets/cards/mid/mid_009.webp"
+    }
+  },
+  {
+    "id": "mid_010",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "personal",
+    "title": "Синдром главного героя",
+    "prompt": "В какой совершенно обычной ситуации ты в этом году ощущал себя невероятно крутым?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "mid_010",
+      "brief": "A heroic toothbrush mascot posing on a bathroom pedestal with a dramatic cape",
+      "sheet": "mid_sheet_02",
+      "row": 1,
+      "column": 1,
+      "src": "assets/cards/mid/mid_010.webp"
+    }
+  },
+  {
+    "id": "mid_011",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "personal",
+    "title": "Не мой сезон",
+    "prompt": "От какой мечты, цели или ожидания ты отказался в этом году — и почему это оказалось нормальным решением?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective",
+      "warm"
+    ],
+    "art": {
+      "key": "mid_011",
+      "brief": "A suitcase mascot gently releasing a balloon shaped like a distant castle",
+      "sheet": "mid_sheet_02",
+      "row": 1,
+      "column": 2,
+      "src": "assets/cards/mid/mid_011.webp"
+    }
+  },
+  {
+    "id": "mid_012",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "personal",
+    "title": "Непопулярное мнение",
+    "prompt": "В чём ты за этот год настолько поменял мнение, что прежняя версия тебя начала бы с тобой сраться?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "spicy",
+      "reflective"
+    ],
+    "art": {
+      "key": "mid_012",
+      "brief": "A two-headed mushroom mascot arguing with its own miniature reflection",
+      "sheet": "mid_sheet_02",
+      "row": 1,
+      "column": 3,
+      "src": "assets/cards/mid/mid_012.webp"
+    }
+  },
+  {
+    "id": "mid_013",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "story",
+    "title": "Сценаристы перегнули",
+    "prompt": "Расскажи про случай, когда события пошли настолько нелепо, что ты бы не поверил в такой сюжет фильма.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny",
+      "chaotic"
+    ],
+    "art": {
+      "key": "mid_013",
+      "brief": "A panicking television mascot tangled in a curling film reel",
+      "sheet": "mid_sheet_02",
+      "row": 2,
+      "column": 1,
+      "src": "assets/cards/mid/mid_013.webp"
+    }
+  },
+  {
+    "id": "mid_014",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "story",
+    "title": "План был охуенный",
+    "prompt": "Вспомни план, который казался безупречным ровно до того момента, как ты начал его выполнять.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "mid_014",
+      "brief": "A blueprint mascot watching a tiny cardboard rocket collapse",
+      "sheet": "mid_sheet_02",
+      "row": 2,
+      "column": 2,
+      "src": "assets/cards/mid/mid_014.webp"
+    }
+  },
+  {
+    "id": "mid_015",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "story",
+    "title": "Добрый NPC",
+    "prompt": "Какой случайный человек в этом году неожиданно сделал твой день лучше? Расскажи, что произошло.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "mid_015",
+      "brief": "A shy streetlamp mascot offering a flower to a passing little boot",
+      "sheet": "mid_sheet_02",
+      "row": 2,
+      "column": 3,
+      "src": "assets/cards/mid/mid_015.webp"
+    }
+  },
+  {
+    "id": "mid_016",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "story",
+    "title": "Служба поддержки",
+    "prompt": "Расскажи про самый абсурдный диалог года, после которого ты не знал, смеяться или перезагрузиться.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "mid_016",
+      "brief": "A telephone handset mascot with one eye twitching and a knotted cord",
+      "sheet": "mid_sheet_02",
+      "row": 3,
+      "column": 1,
+      "src": "assets/cards/mid/mid_016.webp"
+    }
+  },
+  {
+    "id": "mid_017",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "story",
+    "title": "Сайд-квест",
+    "prompt": "Какое обычное дело превратилось в приключение на полдня или дольше? Как ты вообще туда попал?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "chaotic",
+      "funny"
+    ],
+    "art": {
+      "key": "mid_017",
+      "brief": "A grocery bag mascot navigating a tiny maze of shopping carts",
+      "sheet": "mid_sheet_02",
+      "row": 3,
+      "column": 2,
+      "src": "assets/cards/mid/mid_017.webp"
+    }
+  },
+  {
+    "id": "mid_018",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "story",
+    "title": "День без монтажа",
+    "prompt": "Какой момент 2026-го ты хотел бы сохранить целиком, со всеми мелочами, а не только на фото?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm",
+      "reflective"
+    ],
+    "art": {
+      "key": "mid_018",
+      "brief": "A cassette mascot cradling a tiny glowing diorama of friends around a table",
+      "sheet": "mid_sheet_02",
+      "row": 3,
+      "column": 3,
+      "src": "assets/cards/mid/mid_018.webp"
+    }
+  },
+  {
+    "id": "mid_019",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "story",
+    "title": "Босс повержен",
+    "prompt": "Расскажи о бытовой проблеме, которая отняла подозрительно много нервов, но ты всё-таки её победил.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "mid_019",
+      "brief": "A triumphant wrench mascot standing atop a defeated tangled hose",
+      "sheet": "mid_sheet_03",
+      "row": 1,
+      "column": 1,
+      "src": "assets/cards/mid/mid_019.webp"
+    }
+  },
+  {
+    "id": "mid_020",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "story",
+    "title": "Опа, поворот",
+    "prompt": "Вспомни случай, когда ты сказал «да ладно, ничего не случится», а вселенная решила иначе.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny",
+      "chaotic"
+    ],
+    "art": {
+      "key": "mid_020",
+      "brief": "A grinning domino mascot accidentally toppling a miniature tower",
+      "sheet": "mid_sheet_03",
+      "row": 1,
+      "column": 2,
+      "src": "assets/cards/mid/mid_020.webp"
+    }
+  },
+  {
+    "id": "mid_021",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "story",
+    "title": "Хорошо, что пошёл",
+    "prompt": "Вспомни встречу, прогулку или затею, на которую не хотелось идти, но в итоге ты был рад, что согласился.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective",
+      "warm"
+    ],
+    "art": {
+      "key": "mid_021",
+      "brief": "A sleepy pillow mascot stepping through a doorway into an exuberant tiny party",
+      "sheet": "mid_sheet_03",
+      "row": 1,
+      "column": 3,
+      "src": "assets/cards/mid/mid_021.webp"
+    }
+  },
+  {
+    "id": "mid_022",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "story",
+    "title": "Маленькая развилка",
+    "prompt": "Какое вроде бы незначительное решение в 2026-м привело к неожиданно большим последствиям?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "mid_022",
+      "brief": "A tiny shoe mascot standing beside a branching track of enormous footprints",
+      "sheet": "mid_sheet_03",
+      "row": 2,
+      "column": 1,
+      "src": "assets/cards/mid/mid_022.webp"
+    }
+  },
+  {
+    "id": "mid_023",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "dilemma",
+    "title": "Загрузка сейва",
+    "prompt": "Вернуться в январь с нынешним опытом или оставить всё как есть и получить дополнительный месяц отдыха в 2027-м? Почему?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "mid_023",
+      "brief": "A gamepad mascot balancing a rewind spool and a hammock on a seesaw",
+      "sheet": "mid_sheet_03",
+      "row": 2,
+      "column": 2,
+      "src": "assets/cards/mid/mid_023.webp"
+    }
+  },
+  {
+    "id": "mid_024",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "dilemma",
+    "title": "Вечный реплей",
+    "prompt": "Целый год слушать только свой самый заезженный трек 2026-го или есть только самое частое блюдо года? Что выбираешь?",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "mid_024",
+      "brief": "A cassette and a noodle bowl mascot competing in an absurd musical duel",
+      "sheet": "mid_sheet_03",
+      "row": 2,
+      "column": 3,
+      "src": "assets/cards/mid/mid_024.webp"
+    }
+  },
+  {
+    "id": "mid_025",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "dilemma",
+    "title": "Публичный доступ",
+    "prompt": "Пусть друзья увидят историю твоих поисковых запросов за год или услышат твой внутренний монолог за один обычный день? Что менее страшно?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "mid_025",
+      "brief": "A phone mascot hiding behind a brain mascot holding a megaphone",
+      "sheet": "mid_sheet_03",
+      "row": 3,
+      "column": 1,
+      "src": "assets/cards/mid/mid_025.webp"
+    }
+  },
+  {
+    "id": "mid_026",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "dilemma",
+    "title": "Дефицит ресурсов",
+    "prompt": "В 2027-м можно вернуть себе один ресурс, который просрал в 2026-м: время, деньги или нервы. Что берёшь и на что потратишь?",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "mid_026",
+      "brief": "A three-armed battery mascot offering an hourglass, a coin and a tangled nerve-like spring",
+      "sheet": "mid_sheet_03",
+      "row": 3,
+      "column": 2,
+      "src": "assets/cards/mid/mid_026.webp"
+    }
+  },
+  {
+    "id": "mid_027",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "dilemma",
+    "title": "Честный патч",
+    "prompt": "Узнать, в чём ты весь год ошибался, или узнать, где тебя недооценивали? Выбери и объясни.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "spicy",
+      "reflective"
+    ],
+    "art": {
+      "key": "mid_027",
+      "brief": "A mirror mascot choosing between a cracked lens and a hidden gold star",
+      "sheet": "mid_sheet_03",
+      "row": 3,
+      "column": 3,
+      "src": "assets/cards/mid/mid_027.webp"
+    }
+  },
+  {
+    "id": "mid_028",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "dilemma",
+    "title": "Режиссёрская версия",
+    "prompt": "Прожить лучший день года ещё раз в одиночку или провести совершенно новый день с теми, кто был рядом тогда? Почему?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "mid_028",
+      "brief": "A film projector mascot holding two little scenes, solitary sunshine and friends under a cloud",
+      "sheet": "mid_sheet_04",
+      "row": 1,
+      "column": 1,
+      "src": "assets/cards/mid/mid_028.webp"
+    }
+  },
+  {
+    "id": "mid_029",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "dilemma",
+    "title": "Бесплатный DLC",
+    "prompt": "На месяц получить личного повара, водителя или ассистента, который решает всю твою бытовуху. Кто нужнее после этого года?",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny",
+      "chaotic"
+    ],
+    "art": {
+      "key": "mid_029",
+      "brief": "A three-faced service bell mascot wearing a chef hat, driving cap and headset",
+      "sheet": "mid_sheet_04",
+      "row": 1,
+      "column": 2,
+      "src": "assets/cards/mid/mid_029.webp"
+    }
+  },
+  {
+    "id": "mid_030",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "dilemma",
+    "title": "Пропустить кат-сцену",
+    "prompt": "Удалить самый неловкий эпизод года из своей памяти или сделать так, чтобы никто, кроме тебя, его не помнил? Почему?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "mid_030",
+      "brief": "An embarrassed eraser mascot shielding its face from a crowd of blank-eyed ghosts",
+      "sheet": "mid_sheet_04",
+      "row": 1,
+      "column": 3,
+      "src": "assets/cards/mid/mid_030.webp"
+    }
+  },
+  {
+    "id": "mid_031",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "dilemma",
+    "title": "Письмо из будущего",
+    "prompt": "Получить из 2027-го один честный ответ о своём будущем или услышать одну фразу, которая утешила бы тебя в трудный момент 2026-го? Что выбираешь?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm",
+      "reflective"
+    ],
+    "art": {
+      "key": "mid_031",
+      "brief": "A future doorway mascot holding two sealed envelopes with abstract symbols only",
+      "sheet": "mid_sheet_04",
+      "row": 2,
+      "column": 1,
+      "src": "assets/cards/mid/mid_031.webp"
+    }
+  },
+  {
+    "id": "mid_032",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "nomination",
+    "title": "Золотой импровизатор",
+    "prompt": "На счёт три покажите на того, кто лучше всех умеет делать вид, что всё идёт по плану. Обладатель большинства рассказывает, когда это его спасло в 2026-м.",
+    "type": "vote",
+    "instruction": "При ничьей отвечают желающие.",
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "mid_032",
+      "brief": "A trophy mascot in a crooked tie smiling as its tiny stage falls apart",
+      "sheet": "mid_sheet_04",
+      "row": 2,
+      "column": 2,
+      "src": "assets/cards/mid/mid_032.webp"
+    }
+  },
+  {
+    "id": "mid_033",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "nomination",
+    "title": "Человек-подзарядка",
+    "prompt": "Кому из присутствующих ты бы выдал звание «Вернул мне веру в нормальных людей»? Расскажи, за что.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "mid_033",
+      "brief": "A heart mascot charging a second little heart through a bright curly cable",
+      "sheet": "mid_sheet_04",
+      "row": 2,
+      "column": 3,
+      "src": "assets/cards/mid/mid_033.webp"
+    }
+  },
+  {
+    "id": "mid_034",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "nomination",
+    "title": "Мастер сайд-квестов",
+    "prompt": "Кто из компании с наибольшей вероятностью вышел бы за хлебом, а вернулся с новой историей на час? Голосуем, затем победитель вспоминает реальный пример за год.",
+    "type": "vote",
+    "instruction": "При ничьей отвечают желающие.",
+    "intensity": 2,
+    "mood": [
+      "funny",
+      "chaotic"
+    ],
+    "art": {
+      "key": "mid_034",
+      "brief": "A suitcase mascot riding a runaway shopping cart with a loaf of bread",
+      "sheet": "mid_sheet_04",
+      "row": 3,
+      "column": 1,
+      "src": "assets/cards/mid/mid_034.webp"
+    }
+  },
+  {
+    "id": "mid_035",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "nomination",
+    "title": "Недооценённый герой",
+    "prompt": "Выбери человека здесь, чьё усилие или достижение за год, по-твоему, заслуживает гораздо больше внимания. Расскажи о нём.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm",
+      "reflective"
+    ],
+    "art": {
+      "key": "mid_035",
+      "brief": "A modest little star mascot receiving a giant spotlight from a friendly lamp",
+      "sheet": "mid_sheet_04",
+      "row": 3,
+      "column": 2,
+      "src": "assets/cards/mid/mid_035.webp"
+    }
+  },
+  {
+    "id": "mid_036",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "nomination",
+    "title": "Антикризисный отдел",
+    "prompt": "Кого из компании вы бы первым позвали, если бы всё пошло по пизде? На счёт три покажите на своего кандидата и объясните выбор.",
+    "type": "vote",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "mid_036",
+      "brief": "A frantic toolbox mascot wearing a tiny superhero cape and juggling bandages",
+      "sheet": "mid_sheet_04",
+      "row": 3,
+      "column": 3,
+      "src": "assets/cards/mid/mid_036.webp"
+    }
+  },
+  {
+    "id": "mid_037",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "nomination",
+    "title": "Каст мечты",
+    "prompt": "С кем из присутствующих ты бы хотел в 2027-м впервые попробовать что-то новое? Предложи конкретную авантюру, которую вы оба могли бы захотеть.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "mid_037",
+      "brief": "Two boot mascots peeking at a mysterious colorful open door",
+      "sheet": "mid_sheet_05",
+      "row": 1,
+      "column": 1,
+      "src": "assets/cards/mid/mid_037.webp"
+    }
+  },
+  {
+    "id": "mid_038",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "nomination",
+    "title": "Человек-мем",
+    "prompt": "У кого в компании был самый узнаваемый прикол, жест или выражение в этом году? Покажите на него, затем вспомните этот мем вместе.",
+    "type": "vote",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "mid_038",
+      "brief": "A laughing phone mascot with a rubbery face reflected in a crowd of smaller screens",
+      "sheet": "mid_sheet_05",
+      "row": 1,
+      "column": 2,
+      "src": "assets/cards/mid/mid_038.webp"
+    }
+  },
+  {
+    "id": "mid_039",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "nomination",
+    "title": "Вот это апгрейд",
+    "prompt": "В ком из присутствующих ты заметил хорошую перемену за год? Скажи человеку, что именно стало иначе.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm",
+      "reflective"
+    ],
+    "art": {
+      "key": "mid_039",
+      "brief": "A caterpillar mascot proudly admiring its newly sprouted roller-skate wings",
+      "sheet": "mid_sheet_05",
+      "row": 1,
+      "column": 3,
+      "src": "assets/cards/mid/mid_039.webp"
+    }
+  },
+  {
+    "id": "mid_040",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "roast",
+    "title": "Netflix отказался",
+    "prompt": "Придумай название сериала про 2026-й человека справа и короткий синопсис. Пусть он поправит тебя, если сценаристы наврали.",
+    "type": "neighbor",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "mid_040",
+      "brief": "A television mascot wearing a director beret and holding a tiny clapperboard without text",
+      "sheet": "mid_sheet_05",
+      "row": 2,
+      "column": 1,
+      "src": "assets/cards/mid/mid_040.webp"
+    }
+  },
+  {
+    "id": "mid_041",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "roast",
+    "title": "Обновление вышло",
+    "prompt": "Озвучь три пункта патчноута самого себя за 2026-й: что улучшили, что сломали и какой старый баг так и не исправили.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "mid_041",
+      "brief": "A glitchy robot mascot with a new shiny arm and one comically mismatched wheel",
+      "sheet": "mid_sheet_05",
+      "row": 2,
+      "column": 2,
+      "src": "assets/cards/mid/mid_041.webp"
+    }
+  },
+  {
+    "id": "mid_042",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "roast",
+    "title": "Жёлтая пресса",
+    "prompt": "Выбери напарника. Пусть он назовёт безобидное событие своего года, а ты преврати его в максимально сенсационный заголовок. Затем поменяйтесь.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny",
+      "chaotic"
+    ],
+    "art": {
+      "key": "mid_042",
+      "brief": "Two screaming newspaper mascots with blank graphic blocks and oversized microphones",
+      "sheet": "mid_sheet_05",
+      "row": 2,
+      "column": 3,
+      "src": "assets/cards/mid/mid_042.webp"
+    }
+  },
+  {
+    "id": "mid_043",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "roast",
+    "title": "Отзыв на маркетплейсе",
+    "prompt": "Представь, что 2026-й — товар, который тебе доставили. Поставь ему от одной до пяти звёзд и оставь вслух самый едкий, но справедливый отзыв.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "mid_043",
+      "brief": "A battered delivery box mascot holding crooked stars and a tiny torn ribbon",
+      "sheet": "mid_sheet_05",
+      "row": 3,
+      "column": 1,
+      "src": "assets/cards/mid/mid_043.webp"
+    }
+  },
+  {
+    "id": "mid_044",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "roast",
+    "title": "Дикая суперсила",
+    "prompt": "Выбери игрока и придумай ему суперспособность на основе забавной привычки этого года. Он придумывает тебе способность в ответ.",
+    "type": "choose",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "mid_044",
+      "brief": "A sock mascot and a coffee mug mascot striking absurd superhero poses",
+      "sheet": "mid_sheet_05",
+      "row": 3,
+      "column": 2,
+      "src": "assets/cards/mid/mid_044.webp"
+    }
+  },
+  {
+    "id": "mid_045",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "roast",
+    "title": "Музей херни",
+    "prompt": "Каждый называет предмет, который заслуживает отдельной выставки в музее его 2026-го, и произносит пафосное музейное описание.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "mid_045",
+      "brief": "A tiny bent spoon mascot displayed inside a grand museum glass case",
+      "sheet": "mid_sheet_05",
+      "row": 3,
+      "column": 3,
+      "src": "assets/cards/mid/mid_045.webp"
+    }
+  },
+  {
+    "id": "mid_046",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "roast",
+    "title": "Товар года",
+    "prompt": "Представь, что человек справа выпустил парфюм, передающий его 2026-й. Придумай название и три максимально смешные ноты аромата. Пусть он добавит четвёртую.",
+    "type": "neighbor",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "mid_046",
+      "brief": "A perfume bottle mascot emitting tiny clouds shaped like coffee, chaos and a pillow",
+      "sheet": "mid_sheet_06",
+      "row": 1,
+      "column": 1,
+      "src": "assets/cards/mid/mid_046.webp"
+    }
+  },
+  {
+    "id": "mid_047",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "roast",
+    "title": "Адвокат дьявола",
+    "prompt": "Назови свою самую нелепую привычку года и объясни, почему это на самом деле гениальная стратегия выживания.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny",
+      "reflective"
+    ],
+    "art": {
+      "key": "mid_047",
+      "brief": "A sleepy alarm clock mascot in a lawyer wig presenting a tiny blanket as evidence",
+      "sheet": "mid_sheet_06",
+      "row": 1,
+      "column": 2,
+      "src": "assets/cards/mid/mid_047.webp"
+    }
+  },
+  {
+    "id": "mid_048",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "task",
+    "title": "Стартап на миллион",
+    "prompt": "За 20 секунд продай компании свой самый сомнительный, но безобидный поступок года как инновационный бизнес. Пусть друзья зададут один вопрос инвестора.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "mid_048",
+      "brief": "A wallet mascot wearing a flashy founder turtleneck pitching a ridiculous spring-loaded banana",
+      "sheet": "mid_sheet_06",
+      "row": 1,
+      "column": 3,
+      "src": "assets/cards/mid/mid_048.webp"
+    }
+  },
+  {
+    "id": "mid_049",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "task",
+    "title": "Миссия выдана",
+    "prompt": "Выбери игрока и назови безопасное событие из его 2026-го, которое вы оба помните. Его задача — пересказать его как комментатор финала чемпионата мира.",
+    "type": "choose",
+    "instruction": "Если общего события нет, игрок выбирает своё.",
+    "intensity": 2,
+    "mood": [
+      "funny",
+      "chaotic"
+    ],
+    "art": {
+      "key": "mid_049",
+      "brief": "A sports microphone mascot with wild eyes and a tiny waving flag without symbols",
+      "sheet": "mid_sheet_06",
+      "row": 2,
+      "column": 1,
+      "src": "assets/cards/mid/mid_049.webp"
+    }
+  },
+  {
+    "id": "mid_050",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "task",
+    "title": "Архив не найден",
+    "prompt": "Покажи одну фотографию 2026-го, которая выглядит без контекста максимально странно. Друзья предлагают версии, потом ты раскрываешь правду.",
+    "type": "single",
+    "instruction": "Можно описать фото, не показывая его.",
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "mid_050",
+      "brief": "A camera mascot ejecting a surreal snapshot of a chair wearing sunglasses",
+      "sheet": "mid_sheet_06",
+      "row": 2,
+      "column": 2,
+      "src": "assets/cards/mid/mid_050.webp"
+    }
+  },
+  {
+    "id": "mid_051",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "task",
+    "title": "Переводчик с человеческого",
+    "prompt": "Выбери напарника. Ты произносишь три фразы, которые часто говорил в этом году, а он переводит их на язык того, что ты на самом деле имел в виду. Затем наоборот.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny",
+      "chaotic"
+    ],
+    "art": {
+      "key": "mid_051",
+      "brief": "Two mismatched speech bubble mascots exchanging tangled abstract shapes without letters",
+      "sheet": "mid_sheet_06",
+      "row": 2,
+      "column": 3,
+      "src": "assets/cards/mid/mid_051.webp"
+    }
+  },
+  {
+    "id": "mid_052",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "task",
+    "title": "Немой свидетель",
+    "prompt": "Без слов изобрази свою самую частую бытовую ситуацию 2026-го. Остальные угадывают, что происходит, а ты рассказываешь, почему это твой личный мем.",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "mid_052",
+      "brief": "A rubber-hose mime mascot acting out a battle with a stubborn alarm clock",
+      "sheet": "mid_sheet_06",
+      "row": 3,
+      "column": 1,
+      "src": "assets/cards/mid/mid_052.webp"
+    }
+  },
+  {
+    "id": "mid_053",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "task",
+    "title": "Подарок без чека",
+    "prompt": "Выбери человека и подари ему воображаемый предмет, который сделал бы его 2027-й лучше. Он объясняет, почему подарок в точку или вообще мимо.",
+    "type": "choose",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "mid_053",
+      "brief": "A heart mascot presenting a gift box with a miniature hammock popping out",
+      "sheet": "mid_sheet_06",
+      "row": 3,
+      "column": 2,
+      "src": "assets/cards/mid/mid_053.webp"
+    }
+  },
+  {
+    "id": "mid_054",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "task",
+    "title": "Трейлер без бюджета",
+    "prompt": "Выбери напарника. Каждый называет один реальный эпизод года, а потом вместе озвучьте трейлер фильма, в который каким-то образом попали оба эпизода.",
+    "type": "duo",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny",
+      "warm"
+    ],
+    "art": {
+      "key": "mid_054",
+      "brief": "Two cassette mascots sharing a microphone beside a tiny film projector",
+      "sheet": "mid_sheet_06",
+      "row": 3,
+      "column": 3,
+      "src": "assets/cards/mid/mid_054.webp"
+    }
+  },
+  {
+    "id": "mid_055",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "task",
+    "title": "Диджей воспоминаний",
+    "prompt": "Назови песню, которая возвращает тебя в конкретный момент 2026-го. Расскажи, куда именно. Если хочется, включи её на несколько секунд.",
+    "type": "single",
+    "instruction": "Музыка необязательна.",
+    "intensity": 2,
+    "mood": [
+      "warm",
+      "reflective"
+    ],
+    "art": {
+      "key": "mid_055",
+      "brief": "A dancing cassette mascot with a miniature glowing memory scene inside its window",
+      "sheet": "mid_sheet_07",
+      "row": 1,
+      "column": 1,
+      "src": "assets/cards/mid/mid_055.webp"
+    }
+  },
+  {
+    "id": "mid_056",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "all",
+    "title": "Год на минималках",
+    "prompt": "Каждый называет одну вещь, которую в 2026-м делал настолько лениво, что это уже можно считать отдельной методологией.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "mid_056",
+      "brief": "A gang of tiny pillow mascots lounging on a conveyor belt",
+      "sheet": "mid_sheet_07",
+      "row": 1,
+      "column": 2,
+      "src": "assets/cards/mid/mid_056.webp"
+    }
+  },
+  {
+    "id": "mid_057",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "all",
+    "title": "Не окупилось",
+    "prompt": "На что вы в этом году возлагали слишком большие надежды, а оно вообще не оправдало хайпа? По одному примеру от каждого.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "mid_057",
+      "brief": "A deflating balloon mascot with a comically oversized crown",
+      "sheet": "mid_sheet_07",
+      "row": 1,
+      "column": 3,
+      "src": "assets/cards/mid/mid_057.webp"
+    }
+  },
+  {
+    "id": "mid_058",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "all",
+    "title": "Халява от вселенной",
+    "prompt": "У каждого в этом году было что-то хорошее, чего он не планировал. Назовите по одному такому подарку судьбы.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "mid_058",
+      "brief": "An open umbrella mascot catching tiny glowing gifts from a cloud",
+      "sheet": "mid_sheet_07",
+      "row": 2,
+      "column": 1,
+      "src": "assets/cards/mid/mid_058.webp"
+    }
+  },
+  {
+    "id": "mid_059",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "all",
+    "title": "Локальный запрет",
+    "prompt": "Какую бытовую мелочь каждый из вас с удовольствием запретил бы в своей личной вселенной после 2026-го? И за что именно?",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny"
+    ],
+    "art": {
+      "key": "mid_059",
+      "brief": "A remote control mascot smashing a comically annoying squeaky toy with a tiny stop paddle",
+      "sheet": "mid_sheet_07",
+      "row": 2,
+      "column": 2,
+      "src": "assets/cards/mid/mid_059.webp"
+    }
+  },
+  {
+    "id": "mid_060",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "all",
+    "title": "Мимо радара",
+    "prompt": "О чём важном для себя вы в этом году почти не говорили с друзьями, хотя могли бы? Каждый выбирает комфортную тему.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "mid_060",
+      "brief": "A satellite dish mascot catching a tiny floating heart signal",
+      "sheet": "mid_sheet_07",
+      "row": 2,
+      "column": 3,
+      "src": "assets/cards/mid/mid_060.webp"
+    }
+  },
+  {
+    "id": "mid_061",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "all",
+    "title": "Рекомендация от души",
+    "prompt": "Каждый рекомендует остальным одну находку 2026-го: место, привычку, занятие, произведение или что угодно, что реально стоило времени.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "mid_061",
+      "brief": "A friendly creature with six arms offering a book, headphones, a shoe and a tiny plant",
+      "sheet": "mid_sheet_07",
+      "row": 3,
+      "column": 1,
+      "src": "assets/cards/mid/mid_061.webp"
+    }
+  },
+  {
+    "id": "mid_062",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "all",
+    "title": "Смена приоритетов",
+    "prompt": "Закончите по кругу фразу: «В январе я считал, что мне обязательно нужно ___, а теперь мне гораздо важнее ___».",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny",
+      "reflective"
+    ],
+    "art": {
+      "key": "mid_062",
+      "brief": "A calendar mascot swapping a shiny crown for a cozy cup",
+      "sheet": "mid_sheet_07",
+      "row": 3,
+      "column": 2,
+      "src": "assets/cards/mid/mid_062.webp"
+    }
+  },
+  {
+    "id": "mid_063",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "future",
+    "title": "Не тащим дальше",
+    "prompt": "Что из 2026-го ты сознательно не хочешь переносить в следующий год? Как поймёшь, что действительно оставил это позади?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "reflective"
+    ],
+    "art": {
+      "key": "mid_063",
+      "brief": "A suitcase mascot kicking an unwanted heavy brick out of its open lid",
+      "sheet": "mid_sheet_07",
+      "row": 3,
+      "column": 3,
+      "src": "assets/cards/mid/mid_063.webp"
+    }
+  },
+  {
+    "id": "mid_064",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "future",
+    "title": "Безумный спойлер",
+    "prompt": "Каждый предсказывает одно совершенно дикое, но теоретически возможное событие для вашей компании в 2027-м.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "funny",
+      "chaotic"
+    ],
+    "art": {
+      "key": "mid_064",
+      "brief": "A crystal ball mascot with a delighted face showing tiny friends riding a ridiculous giant snail",
+      "sheet": "mid_sheet_08",
+      "row": 1,
+      "column": 1,
+      "src": "assets/cards/mid/mid_064.webp"
+    }
+  },
+  {
+    "id": "mid_065",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "future",
+    "title": "Без ебучего KPI",
+    "prompt": "Как бы выглядел твой хороший обычный день в 2027-м, если бы не надо было никому ничего доказывать?",
+    "type": "single",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "mid_065",
+      "brief": "A happy battery mascot relaxing in a hammock between two little palms",
+      "sheet": "mid_sheet_08",
+      "row": 1,
+      "column": 2,
+      "src": "assets/cards/mid/mid_065.webp"
+    }
+  },
+  {
+    "id": "mid_066",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "future",
+    "title": "Тост из будущего",
+    "prompt": "Выбери человека и произнеси короткий тост из декабря 2027-го, будто с ним уже случилось что-то по-настоящему хорошее. Что именно — придумай, исходя из того, что ему важно.",
+    "type": "choose",
+    "instruction": "Напитки не нужны.",
+    "intensity": 2,
+    "mood": [
+      "warm"
+    ],
+    "art": {
+      "key": "mid_066",
+      "brief": "A smiling doorway mascot holding a little heart-shaped party horn and a sparkling glass of water",
+      "sheet": "mid_sheet_08",
+      "row": 1,
+      "column": 3,
+      "src": "assets/cards/mid/mid_066.webp"
+    }
+  },
+  {
+    "id": "mid_067",
+    "edition": 2026,
+    "deck": "mid",
+    "category": "future",
+    "title": "Увидимся в сиквеле",
+    "prompt": "Каждый называет одну вещь, которую хочет чаще делать вместе с этой компанией в 2027-м. Найдите хотя бы одну идею, которая нравится нескольким людям.",
+    "type": "all",
+    "instruction": null,
+    "intensity": 2,
+    "mood": [
+      "warm",
+      "reflective"
+    ],
+    "art": {
+      "key": "mid_067",
+      "brief": "A group of mismatched heart, mushroom, cassette and boot mascots stepping into a bright future doorway",
+      "sheet": "mid_sheet_08",
+      "row": 2,
+      "column": 1,
+      "src": "assets/cards/mid/mid_067.webp"
+    }
+  }
+]

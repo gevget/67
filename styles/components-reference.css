@@ -1,0 +1,25 @@
+/* Reference CSS, adapt component class names to actual implementation. */
+@import './tokens.css';
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--font-body);font-size:16px;line-height:1.45}
+.app{width:100%;max-width:var(--content-max);min-height:100vh;min-height:100dvh;margin-inline:auto;padding: max(12px,env(safe-area-inset-top)) var(--page-pad) 0;display:flex;flex-direction:column;isolation:isolate;position:relative}
+.app:before,.card-face:before{content:'';position:absolute;inset:0;pointer-events:none;z-index:-1;background:url('../assets/textures/grain-light.png') repeat;opacity:.38;border-radius:inherit}
+.brand-number{font:900 clamp(100px,40vw,188px)/.82 var(--font-brand);letter-spacing:-.07em;color:var(--lime);transform:rotate(-5deg);margin:0}
+.game-header{min-height:48px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.progress-track{height:5px;border-radius:999px;background:#414141;overflow:hidden}
+.progress-fill{height:100%;background:var(--deck-accent);transition:width var(--duration) var(--ease)}
+.card-face{position:relative;isolation:isolate;padding:var(--card-pad);border:2px solid var(--ink);border-radius:var(--radius-card);box-shadow:4px 5px 0 #000;background:var(--card-color);color:var(--ink);display:flex;flex-direction:column;gap:12px;margin:12px 0;overflow-wrap:anywhere}
+.card-face:before{background-image:url('../assets/textures/grain-dark.png');opacity:.32}
+.card-art{display:block;width:100%;height:clamp(144px,26vh,236px);height:clamp(144px,26dvh,236px);object-fit:contain;object-position:center}
+.card-title{font:400 clamp(22px,6.15vw,26px)/1.12 var(--font-display);margin:0;letter-spacing:-.015em}
+.card-question{font:600 clamp(20px,5.4vw,22px)/1.35 var(--font-body);margin:0}
+.card-instruction{font:400 15px/1.45 var(--font-body);margin:0}
+.category-tag,.participation-tag{background:var(--ink);color:var(--paper);font:800 12px/1.2 var(--font-body);letter-spacing:.035em;text-transform:uppercase;padding:7px 10px;border-radius:5px;max-width:100%;align-self:flex-start}
+.participation-tag{align-self:stretch;text-align:center;padding:11px}
+.game-nav{position:sticky;bottom:0;background:var(--ink);margin-top:auto;padding:12px 0 max(12px,env(safe-area-inset-bottom));z-index:2;display:grid;grid-template-columns:56px 1fr;gap:8px}
+button{font:800 17px/1.2 var(--font-body);cursor:pointer;min-height:var(--tap-min);border-radius:var(--radius-button);border:2px solid transparent;color:inherit;background:transparent}
+.primary{background:var(--lime);color:var(--ink);border-color:#000;min-height:var(--nav-height);box-shadow:0 3px 0 #000}
+.secondary{border-color:#777;min-height:var(--nav-height)}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:0s!important;transition-duration:0s!important}}

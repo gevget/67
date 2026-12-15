@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#171717"><meta name="description" content="67. БЫЛО И БЫЛО. Карточная игра для компании.">
+  <title>67. БЫЛО И БЫЛО.</title><link rel="stylesheet" href="styles/app.css">
+</head>
+<body data-deck="mid">
+  <main class="app" id="app">
+    <header class="topbar"><a class="wordmark" href="#home" aria-label="На главную">67<span>.</span></a><span class="edition">2026 · ИГРА ДЛЯ КОМПАНИИ</span><button class="icon-button" id="settingsOpen" aria-label="Настройки">☰</button></header>
+    <section class="screen" id="home" aria-labelledby="heroTitle">
+      <div class="hero"><div class="hero-stamp">ГОД<br>БЫЛ<br>НЕПРОСТОЙ</div><h1 id="heroTitle"><span>67.</span><br>БЫЛО<br>И БЫЛО.</h1><p class="hero-copy">Вспоминаем, спорим, смеёмся.<br>И вытягиваем ещё одну.</p><div class="hero-scribble" aria-hidden="true">↘</div></div>
+      <div class="deck-panel"><div class="panel-kicker">ВЫБЕРИ КОЛОДУ</div><button class="deck-choice selected" data-select-deck="mid"><span class="deck-index">02</span><span><b>КАК ЭТО БЫЛО</b><small>Основная колода · 67 карточек</small></span><i>↗</i></button><button class="deck-choice unavailable" disabled><span class="deck-index">01</span><span><b>ЛАЙТ</b><small>Скоро появится</small></span><i>—</i></button><button class="deck-choice unavailable" disabled><span class="deck-index">03</span><span><b>ХАРД</b><small>Скоро появится</small></span><i>—</i></button><div class="home-actions"><button class="primary" id="startGame">Начать игру <span>→</span></button><button class="text-button" data-route="rules">Как играть <span>↗</span></button></div><div class="saved-line" id="savedLine"></div></div>
+      <footer class="home-footer"><span>СОБРАНО ИЗ ВОСПОМИНАНИЙ</span><span>67 / 2026</span></footer>
+    </section>
+    <section class="screen hidden" id="game" aria-label="Игра">
+      <div class="game-head"><button class="back-link" data-route="home">← <span>Домой</span></button><span class="session-label">КОЛОДА MID</span><button class="icon-button" id="settingsGame" aria-label="Настройки">•••</button></div>
+      <div class="progress-row"><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div><strong id="progressCount">0 / 67</strong></div>
+      <div class="card-stage" id="cardStage"><article class="card-face" id="cardFace" data-category="personal" aria-live="polite">
+        <div class="card-meta"><span class="category-tag" id="categoryTag">ЛИЧНОЕ</span><span class="card-number" id="cardNumber">№ 01</span></div><img class="card-art" id="cardArt" src="assets/cards/mid/mid_001.webp" alt="">
+        <h2 class="card-title" id="cardTitle"></h2><p class="card-question" id="cardPrompt"></p><p class="card-instruction hidden" id="cardInstruction"></p>
+        <div class="participation-tag" id="participationTag">ОТВЕЧАЕТ КАЖДЫЙ</div>
+      </article></div>
+      <div class="game-stats"><span id="passedStat">ПРОЙДЕНО: 0</span><span id="remainingStat">ОСТАЛОСЬ: 67</span></div>
+      <nav class="game-nav" aria-label="Навигация по карточкам"><button class="secondary" id="prevCard" aria-label="Предыдущая карточка">←</button><button class="primary" id="nextCard">Показать первую <span>→</span></button><button class="skip-button" id="skipCard">Пропустить ↗</button></nav>
+    </section>
+    <section class="screen hidden" id="rules" aria-labelledby="rulesTitle"><div class="simple-head"><button class="back-link" data-route="home">← <span>Назад</span></button><span class="edition">67 · ПРАВИЛА</span></div><div class="rules-content"><div class="panel-kicker">ВСЁ ПРОСТО</div><h2 id="rulesTitle">Вспоминайте.<br>Не стесняйтесь.</h2><p>Сядьте компанией и передавайте телефон по кругу. На каждой карточке — вопрос, номинация или небольшое задание.</p><ol><li><b>Откройте карточку.</b> Читайте вслух и отвечайте по очереди.</li><li><b>Листайте дальше.</b> Можно вернуться к предыдущей карточке.</li><li><b>Не ваша тема?</b> Пропустите карточку — она не вернётся в этой игре.</li></ol><p>Ответы остаются между вами. Игра сохраняет только порядок карточек и прогресс на этом устройстве.</p><button class="primary" data-route="home">Понятно <span>→</span></button></div></section>
+    <section class="screen hidden" id="end" aria-labelledby="endTitle"><div class="end-mark">67!</div><div class="panel-kicker">ФИНИШ</div><h2 id="endTitle">Вот это<br>было.</h2><p>Вы прошли всю колоду. Самые смешные ответы, конечно, останутся легендой.</p><div class="end-stats" id="endStats"></div><button class="primary" id="playAgain">Сыграть ещё раз <span>↻</span></button><button class="text-button" data-route="home">На главную</button></section>
+    <div class="scrim hidden" id="scrim"></div><aside class="settings-sheet hidden" id="settingsSheet" role="dialog" aria-modal="true" aria-labelledby="settingsTitle"><div class="sheet-handle"></div><div class="sheet-top"><h2 id="settingsTitle">Пауза</h2><button class="icon-button" id="settingsClose" aria-label="Закрыть">×</button></div><a class="sheet-link" href="#rules" data-route="rules">Как играть <span>↗</span></a><label class="motion-control">Анимации <input id="motionToggle" type="checkbox" checked><span class="switch"></span></label><p class="sheet-note">Прогресс сохраняется автоматически на этом устройстве.</p><button class="danger-button" id="resetOpen">Начать заново</button></aside>
+    <div class="dialog-wrap hidden" id="resetDialog" role="dialog" aria-modal="true" aria-labelledby="resetTitle"><div class="dialog"><span class="panel-kicker">СБРОС ИГРЫ</span><h2 id="resetTitle">Точно начать заново?</h2><p>Прогресс этой колоды будет сброшен. Порядок карточек перемешается.</p><div class="dialog-actions"><button class="secondary" id="resetCancel">Оставить</button><button class="danger-button" id="resetConfirm">Начать заново</button></div></div></div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </main><script type="module" src="scripts/app.js"></script>
+</body></html>
