@@ -64,35 +64,56 @@ body[data-design="game"] .primary,
 body[data-design="game"] .secondary,
 body[data-design="game"] .danger-button,
 body[data-design="game"] .skip-button {
+  position: relative;
+  transform: none;
   border: 0;
+  border-radius: 0;
+  box-shadow: none;
   background-color: transparent;
   background-image: var(--game-button-atlas);
   background-repeat: no-repeat;
   background-size: 100% var(--game-button-row);
-  filter: drop-shadow(0 4px 0 #08070c);
+  filter: drop-shadow(0 3px 0 #08070c);
 }
+body[data-design="game"] .primary::before,
+body[data-design="game"] .secondary::before,
+body[data-design="game"] .danger-button::before,
+body[data-design="game"] .skip-button::before { content: none; display: none; }
 body[data-design="game"] .primary { background-position: 0 0; color: var(--game-ink); }
 body[data-design="game"] .secondary { background-position: 0 20%; color: var(--game-paper); }
 body[data-design="game"] .danger-button { background-position: 0 60%; color: var(--game-ink); }
 body[data-design="game"] .skip-button { background-position: 0 80%; color: var(--game-paper); }
-body[data-design="game"] button:hover:not(:disabled) { filter: brightness(1.12) drop-shadow(0 5px 0 #08070c); }
-body[data-design="game"] button:active:not(:disabled) { transform: translateY(2px) scale(.99); }
-body[data-design="game"] button:disabled { background-position: 0 100%; filter: grayscale(.75) opacity(.68); }
+body[data-design="game"] .primary:hover:not(:disabled),
+body[data-design="game"] .secondary:hover:not(:disabled),
+body[data-design="game"] .danger-button:hover:not(:disabled),
+body[data-design="game"] .skip-button:hover:not(:disabled) { filter: brightness(1.08) drop-shadow(0 4px 0 #08070c); }
+body[data-design="game"] .primary:active:not(:disabled),
+body[data-design="game"] .secondary:active:not(:disabled),
+body[data-design="game"] .danger-button:active:not(:disabled),
+body[data-design="game"] .skip-button:active:not(:disabled) { transform: translateY(2px); }
+body[data-design="game"] .primary:disabled,
+body[data-design="game"] .secondary:disabled,
+body[data-design="game"] .danger-button:disabled,
+body[data-design="game"] .skip-button:disabled { background-position: 0 100%; filter: grayscale(.25); opacity: .82; }
+body[data-design="game"] .game-nav .skip-button { width: min(100%, 252px); min-height: 42px; aspect-ratio: 6 / 1; padding: 5px 22px; }
 body[data-design="game"] .primary span,
 body[data-design="game"] #prevCard,
 body[data-design="game"] .deck-choice i,
 body[data-design="game"] #settingsOpen { font-size: 0; }
-body[data-design="game"] .primary span { display: inline-block; width: var(--game-icon-size); height: var(--game-icon-size); background-image: var(--game-utility-atlas); background-size: 300% 300%; background-position: 50% 100%; background-repeat: no-repeat; }
-body[data-design="game"] #nextCard[data-action="back"] span { background-position: 100% 100%; }
-body[data-design="game"] #nextCard[data-action="finish"] span { background-position: 100% 50%; }
-body[data-design="game"] #prevCard { position: relative; background: transparent; border: 1px solid #7363a0; }
+body[data-design="game"] .primary span { display: inline-block; width: var(--game-icon-size); height: var(--game-icon-size); margin-left: 8px; padding: 0; border: 0; border-radius: 0; color: transparent; background-color: transparent; box-shadow: none; background-image: var(--game-utility-atlas); background-size: 300% 300%; background-position: 50% 100%; background-repeat: no-repeat; }
+body[data-design="game"] #nextCard[data-action="forward"] span { background-position: 100% 100%; }
+body[data-design="game"] #nextCard[data-action="finish"] span { background-image: var(--game-icon-atlas); background-position: 50% 100%; }
+body[data-design="game"] #prevCard { width: 54px; min-height: 54px; padding: 0; place-self: center; display: grid; place-items: center; background: transparent; border: 0; border-radius: 0; box-shadow: none; color: transparent; }
 body[data-design="game"] #prevCard::before { display: block; content: ''; width: var(--game-icon-size); height: var(--game-icon-size); background: var(--game-utility-atlas) 100% 100%/300% 300% no-repeat; }
-body[data-design="game"] #settingsOpen { background: var(--game-utility-atlas) 0 0/300% 300% no-repeat; }
+body[data-design="game"] #prevCard:disabled { opacity: .5; filter: none; }
+body[data-design="game"] #settingsOpen { border: 0; border-radius: 0; box-shadow: none; padding: 0; background: var(--game-utility-atlas) 0 0/300% 300% no-repeat; }
+body[data-design="game"] #settingsClose { border: 0; border-radius: 0; box-shadow: none; padding: 0; background: transparent; }
 body[data-design="game"] #settingsClose .close-x { color: transparent; font-size: 0; background: var(--game-utility-atlas) 50% 0/300% 300% no-repeat; }
 body[data-design="game"] .deck-choice i { width: var(--game-icon-size); height: var(--game-icon-size); background-image: var(--game-utility-atlas); background-size: 300% 300%; background-repeat: no-repeat; }
-body[data-design="game"] .deck-choice[aria-pressed="true"] i { background-position: 100% 50%; }
+body[data-design="game"] .deck-choice[aria-pressed="true"] i { background-image: var(--game-icon-atlas); background-position: 50% 100%; background-size: 300% 300%; }
 body[data-design="game"] .deck-choice[aria-pressed="false"] i { background-position: 50% 100%; }
-body[data-design="game"] .text-button { color: #d8d1ec; }
+body[data-design="game"] .text-button { min-height: 38px; padding: 5px 14px; border: 0; border-radius: 0; box-shadow: none; color: #f7f3ff; background-color: transparent; background-image: var(--game-tag-atlas); background-size: var(--game-tag-columns) var(--game-tag-rows); background-position: 0 66.667%; background-repeat: no-repeat; }
+body[data-design="game"] .text-button span { display: inline-block; width: 22px; height: 22px; margin-left: 5px; font-size: 0; vertical-align: middle; background: var(--game-utility-atlas) 50% 100%/300% 300% no-repeat; }
 body[data-design="game"] .progress-track { height: 16px; border: 0; border-radius: 999px; background: var(--game-progress-atlas) 0 29%/100% 560% no-repeat; box-shadow: none; }
 body[data-design="game"] .progress-fill { border: 0; border-radius: inherit; background: var(--game-progress-atlas) 0 56%/100% 560% no-repeat; filter: drop-shadow(0 0 5px #bd75ff); }
 body[data-design="game"] .progress-fill:after { content: ''; width: 20px; height: 20px; top: -4px; background: var(--game-utility-atlas) 0 100%/300% 300% no-repeat; }
@@ -102,7 +123,17 @@ body[data-design="game"] .card-number { color: #c2b9db; }
 body[data-design="game"] .card-face:after { content: ''; position: absolute; inset: 0; z-index: 1; background: var(--game-card-frame) center/100% 100% no-repeat; pointer-events: none; }
 body[data-design="game"] .card-face > * { position: relative; z-index: 2; }
 body[data-design="game"] .category-tag,
-body[data-design="game"] .participation-tag { border: 0; border-radius: 0; color: var(--game-ink); background-image: var(--game-tag-atlas); background-size: var(--game-tag-columns) var(--game-tag-rows); background-repeat: no-repeat; filter: none; }
+body[data-design="game"] .participation-tag { border: 0; border-radius: 0; color: var(--game-ink); background-color: transparent; background-image: var(--game-tag-atlas); background-size: var(--game-tag-columns) var(--game-tag-rows); background-repeat: no-repeat; filter: drop-shadow(0 2px 0 #08070c); clip-path: none; transform: none; box-shadow: none; }
+body[data-design="game"] .category-tag { display: grid; place-items: center; width: max-content; max-width: 100%; min-height: 34px; padding: 0 12px; aspect-ratio: 3 / 1; font-size: 10px; line-height: 1; white-space: nowrap; }
+body[data-design="game"] .participation-tag { display: flex; place-self: center; align-items: center; justify-content: center; gap: 6px; width: max-content; max-width: 100%; min-height: 42px; padding: 6px 12px; aspect-ratio: 3 / 1; font-size: 10px; line-height: 1.1; text-align: center; }
+body[data-design="game"] .participation-tag::before { display: block; content: ''; flex: 0 0 20px; width: 20px; height: 20px; background-image: var(--game-icon-atlas); background-size: 300% 300%; background-repeat: no-repeat; }
+body[data-design="game"] .card-face[data-type="single"] .participation-tag::before,
+body[data-design="game"] .card-face[data-type="neighbor"] .participation-tag::before { background-position: 50% 50%; }
+body[data-design="game"] .card-face[data-type="all"] .participation-tag::before { background-position: 100% 50%; }
+body[data-design="game"] .card-face[data-type="duo"] .participation-tag::before { background-position: 0 100%; }
+body[data-design="game"] .card-face[data-type="vote"] .participation-tag::before,
+body[data-design="game"] .card-face[data-type="choose"] .participation-tag::before { background-position: 50% 100%; }
+body[data-design="game"] .card-face[data-type="none"] .participation-tag::before { display: none; }
 body[data-design="game"] .card-face[data-category="story"] .category-tag { background-position: 0 0; }
 body[data-design="game"] .card-face[data-category="dilemma"] .category-tag { background-position: 100% 0; }
 body[data-design="game"] .card-face[data-category="personal"] .category-tag { background-position: 0 33.333%; }
@@ -116,13 +147,14 @@ body[data-design="game"] .card-face[data-type="all"] .participation-tag { backgr
 body[data-design="game"] .card-face[data-type="duo"] .participation-tag { background-position: 100% 100%; }
 body[data-design="game"] .card-face[data-type="vote"] .participation-tag { background-position: 0 33.333%; }
 body[data-design="game"] .card-face[data-type="choose"] .participation-tag { background-position: 100% 0; }
-body[data-design="game"] .card-face[data-type="neighbor"] .participation-tag { background-position: 0 66.667%; }
-body[data-design="game"] .deck-art { background-image: var(--game-icon-atlas); background-size: 300% 300%; background-repeat: no-repeat; }
-body[data-design="game"] .deck-choice[data-select-deck="lite"] .deck-art { background-position: 0 0; }
-body[data-design="game"] .deck-choice[data-select-deck="mid"] .deck-art { background-position: 50% 0; }
-body[data-design="game"] .deck-choice[data-select-deck="hard"] .deck-art { background-position: 100% 0; }
-body[data-design="game"] .deck-choice[data-select-deck="couple"] .deck-art { background-position: 0 50%; }
-body[data-design="game"] .deck-mode { padding: 5px 9px; color: var(--game-ink); background-image: var(--game-tag-atlas); background-size: var(--game-tag-columns) var(--game-tag-rows); }
+body[data-design="classic"] .deck-art-game { display: none; }
+body[data-design="game"] .deck-art-classic { display: none; }
+body[data-design="game"] .deck-art-game { width: 76px; height: 76px; display: block; background-image: var(--game-icon-atlas); background-size: 300% 300%; background-repeat: no-repeat; filter: drop-shadow(2px 3px 0 #08070c); }
+body[data-design="game"] .deck-choice[data-select-deck="lite"] .deck-art-game { background-position: 0 0; }
+body[data-design="game"] .deck-choice[data-select-deck="mid"] .deck-art-game { background-position: 50% 0; }
+body[data-design="game"] .deck-choice[data-select-deck="hard"] .deck-art-game { background-position: 100% 0; }
+body[data-design="game"] .deck-choice[data-select-deck="couple"] .deck-art-game { background-position: 0 50%; }
+body[data-design="game"] .deck-mode { width: max-content; min-height: 22px; padding: 3px 9px; color: var(--game-ink); background-color: transparent; background-image: var(--game-tag-atlas); background-size: var(--game-tag-columns) var(--game-tag-rows); border: 0; border-radius: 0; box-shadow: none; filter: none; aspect-ratio: 3 / 1; }
 body[data-design="game"] .deck-choice[data-select-deck="lite"] .deck-mode { background-position: 0 0; }
 body[data-design="game"] .deck-choice[data-select-deck="mid"] .deck-mode { background-position: 100% 0; }
 body[data-design="game"] .deck-choice[data-select-deck="hard"] .deck-mode { background-position: 0 33.333%; }
@@ -130,6 +162,12 @@ body[data-design="game"] .deck-choice[data-select-deck="couple"] .deck-mode { ba
 body[data-design="game"] #skipCard { font-size: 0; display: flex; align-items: center; justify-content: center; gap: 8px; }
 body[data-design="game"] #skipCard::before { content: 'Пропустить'; font: 900 12px/1 var(--font-body); }
 body[data-design="game"] #skipCard::after { content: ''; display: inline-block; width: 26px; height: 26px; background: var(--game-icon-atlas) 100% 100%/300% 300% no-repeat; }
+body[data-design="game"] .back-link { display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 4px 11px; color: var(--game-ink); text-decoration: none; background: var(--game-tag-atlas) 100% 66.667%/200% 400% no-repeat; }
+body[data-design="game"] .back-link::before { content: ''; width: 20px; height: 20px; background: var(--game-utility-atlas) 100% 100%/300% 300% no-repeat; }
+body[data-design="game"] .back-link > span { font-size: 12px; }
+body[data-design="game"] .back-link { font-size: 0; }
+body[data-design="game"] .settings-sheet .sheet-top .icon-button { background-color: transparent; }
+body[data-design="game"] .progress-fill { animation: none; }
 body[data-design="game"] .rules-content li b { color: #caff4e; }
 body[data-design="game"] .end-stats { border-color: #51476f; color: #63e9ff; }
 body[data-design="game"] .settings-sheet { background-color: #211e34; background-image: url('../assets/textures/grain-dark.png'); color: #f7f3ff; border-color: #7763ae; }
@@ -147,9 +185,10 @@ body[data-design="game"] .switch { background: #51476f; }
 body[data-design="game"] .motion-control input:checked + .switch { background: #9e72ff; }
 body[data-design="game"] .dialog { background: #211e34; color: #f7f3ff; border-color: #7763ae; }
 body[data-design="game"] .dialog-actions .secondary { color: #f7f3ff; }
+body[data-design="game"] .dialog-actions .secondary { background: var(--game-tag-atlas) 100% 66.667%/200% 400% no-repeat; color: var(--game-ink); filter: drop-shadow(0 2px 0 #08070c); }
+body[data-design="game"] .dialog-actions .danger-button { background: var(--game-tag-atlas) 0 33.333%/200% 400% no-repeat; color: var(--game-ink); filter: drop-shadow(0 2px 0 #08070c); }
 body[data-design="game"] .toast { background: #caff4e; }
 @media (prefers-reduced-motion:no-preference) {
-  body[data-design="game"] .progress-fill { background-size: 180% 100%; animation: gameCharge 2.8s linear infinite; }
   body[data-design="game"] .deck-choice.selected { animation: gameSelect .35s ease-out both; }
 }
 @keyframes gameCharge { to { background-position: -180% 0; } }
