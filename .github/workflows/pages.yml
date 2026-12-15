@@ -25,7 +25,7 @@ jobs:
           cp -r assets/textures/* _site/assets/textures/
           cp data/mid.json _site/data/
           cp scripts/app.js _site/scripts/
-          cp styles/app.css _site/styles/
+          cp styles/app.css styles/tokens.css _site/styles/
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
