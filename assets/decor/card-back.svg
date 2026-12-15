@@ -1,1 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect x="3" y="3" width="94" height="94" rx="8" fill="#171717" stroke="#FFF5E1" stroke-width="2"/><path d="M50 7 56 38 80 19 68 43 94 50 68 57 80 81 56 64 50 93 43 64 19 81 32 57 7 50 32 43 19 19 43 38Z" fill="#DDF568"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 500" role="img" aria-labelledby="title">
+  <title id="title">Рубашка карты 67</title>
+  <defs>
+    <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#FFF5E1" opacity=".26"/>
+    </pattern>
+    <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <path d="M0 0v12" stroke="#171717" stroke-width="2" opacity=".2"/>
+    </pattern>
+    <path id="burst" d="m180 70 17 45 39-28-14 48 53-6-39 34 47 20-52 10 34 44-50-19 2 52-37-38-22 49-9-52-43 31 18-51-52 9 40-35-47-21 54-7-29-45 47 21 5-53 34 41Z"/>
+    <clipPath id="card"><path d="M31 8 328 13 352 39 347 459 326 488 29 492 8 470 13 31Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <path d="M31 8 328 13 352 39 347 459 326 488 29 492 8 470 13 31Z" fill="#171717"/>
+    <path d="M31 8 328 13 352 39 347 459 326 488 29 492 8 470 13 31Z" fill="url(#dots)"/>
+    <path d="M28 27 332 31 331 40 26 36ZM28 460 331 464 330 474 27 470Z" fill="#FFF5E1" opacity=".85"/>
+    <path d="m31 8 297 5 24 26-5 420-21 29-297 4-21-22L13 31Z" fill="none" stroke="#FFF5E1" stroke-width="5"/>
+    <path d="m180 47 5 18m-91 29 17 10m156-9-18 12M69 248l18 1m196 1-19 2M91 397l17-10m147 11-17-10" fill="none" stroke="#FF57C8" stroke-width="5" stroke-linecap="round"/>
+    <use href="#burst" fill="#FFF5E1" stroke="#050505" stroke-width="7" stroke-linejoin="round" transform="translate(0 13)"/>
+    <use href="#burst" fill="#DDF568" stroke="#171717" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M66 248c14-80 69-139 137-139 43 0 75 22 94 60" fill="none" stroke="url(#hatch)" stroke-width="25" opacity=".6"/>
+    <path d="M169 202c-22 8-36 28-36 52 0 24 13 39 34 39 21 0 34-15 34-36 0-19-12-31-29-31-10 0-19 4-25 12 4-15 13-25 27-31Z" fill="#171717" stroke="#FFF5E1" stroke-width="3" stroke-linejoin="round"/>
+    <ellipse cx="168" cy="255" rx="11" ry="14" fill="#DDF568"/>
+    <path d="M190 213h55l-4 18h-27l-9 20h24l-5 18h-27l-8 22h-21l14-38-11-6 7-14 10 5 8-17h-10Z" fill="#171717" stroke="#FFF5E1" stroke-width="3" stroke-linejoin="round"/>
+    <path d="m180 340 9 22 23 3-17 16 4 23-19-11-20 11 4-23-17-16 23-3Z" fill="#FF57C8" stroke="#171717" stroke-width="5" stroke-linejoin="round"/>
+    <text x="180" y="438" text-anchor="middle" fill="#FFF5E1" font-family="Arial, sans-serif" font-size="12" font-weight="900" letter-spacing="1">ГОД БЫЛ. ВОПРОСЫ ОСТАЛИСЬ.</text>
+  </g>
+  <path d="M31 8 328 13 352 39 347 459 326 488 29 492 8 470 13 31Z" fill="none" stroke="#050505" stroke-width="8" stroke-linejoin="round"/>
+</svg>
