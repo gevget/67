@@ -34,3 +34,4 @@ $('#startGame').addEventListener('click',()=>route('game'));$('#nextCard').addEv
 
 
 
+
